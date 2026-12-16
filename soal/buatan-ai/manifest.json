@@ -1,0 +1,53 @@
+{
+  "created_on": "2026-12-16",
+  "description": "Khusus materi buatan AI (asisten). Jalur berkas relatif terhadap akar workspace. Sumber eksternal dicatat terpisah di soal/manifest-unduhan.json.",
+  "items": [
+    {
+      "creator": "AI (asisten)",
+      "kind": "assistant_authored_questions",
+      "status": "created_locally",
+      "created_on": "2026-12-16",
+      "question_count": 30,
+      "composition": {"TWK": 10, "TIU": 10, "TKP": 10},
+      "local_paths": [
+        "soal/buatan-ai/latihan-dasar/latihan-dasar-30-soal.md",
+        "soal/buatan-ai/latihan-dasar/latihan-dasar-30-soal.pdf"
+      ],
+      "notes": [
+        "Soal orisinal buatan AI, bukan hasil scraping atau unduhan soal penyedia.",
+        "Paket pengantar ini bukan simulasi SKD penuh dan tidak digunakan untuk menilai kelulusan."
+      ]
+    },
+    {
+      "creator": "AI (asisten)",
+      "kind": "assistant_authored_answer_key_and_explanations",
+      "status": "created_locally",
+      "created_on": "2026-12-16",
+      "for_question_count": 30,
+      "question_source": "soal/buatan-ai/latihan-dasar/latihan-dasar-30-soal.md",
+      "local_paths": [
+        "soal/buatan-ai/latihan-dasar/kunci-dan-pembahasan.md",
+        "soal/buatan-ai/latihan-dasar/kunci-dan-pembahasan.pdf"
+      ],
+      "notes": ["Kunci, pembahasan, dan bobot TKP disusun AI untuk latihan, bukan penilaian resmi."]
+    },
+    {
+      "creator": "AI (asisten)",
+      "kind": "assistant_authored_explanations_for_external_questions",
+      "status": "created_locally",
+      "created_on": "2026-12-16",
+      "for_question_count": 11,
+      "question_source": "soal/sumber-eksternal/alfaiz/alfaiz-latihan-perbandingan-11-soal.pdf",
+      "original_source": "soal/sumber-eksternal/alfaiz/alfaiz-skd-2024-part-25.pdf",
+      "source_post": "https://x.com/Privatalfaiz/status/1812071892469370969",
+      "local_paths": [
+        "soal/buatan-ai/pembahasan-alfaiz/pembahasan-pendamping.md",
+        "soal/buatan-ai/pembahasan-alfaiz/pembahasan-pendamping.pdf"
+      ],
+      "notes": [
+        "Soal berasal dari Alfaiz, sedangkan pembahasan disusun AI; bukan kunci resmi penyedia.",
+        "Pembahasan ini tidak menambah jumlah soal orisinal AI."
+      ]
+    }
+  ]
+}

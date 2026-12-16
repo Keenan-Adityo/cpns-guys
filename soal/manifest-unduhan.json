@@ -1,0 +1,65 @@
+{
+  "checked_on": "2026-12-16",
+  "description": "Khusus sumber eksternal: unduhan, ekstraksi halaman, dan tautan berkas penyedia. Materi AI dicatat terpisah di soal/buatan-ai/manifest.json.",
+  "items": [
+    {
+      "provider": "Privat Al Faiz",
+      "kind": "downloaded_original",
+      "status": "downloaded_and_opened",
+      "local_path": "soal/sumber-eksternal/alfaiz/alfaiz-skd-2024-part-25.pdf",
+      "checked_on": "2026-12-16",
+      "material_year": 2024,
+      "source_post": "https://x.com/Privatalfaiz/status/1812071892469370969",
+      "source_short_url": "https://t.co/4ew7ew3f6O",
+      "source_file_url": "https://drive.google.com/file/d/1RS-HPY4-ZJN1z2C-2h3xoGzbT5r8dEoQ/view",
+      "download_url": "https://drive.google.com/uc?export=download&id=1RS-HPY4-ZJN1z2C-2h3xoGzbT5r8dEoQ",
+      "bytes": 2806824,
+      "sha256": "b874f9949cdeab0ce4814e1265e8b2b57b45c8f40fe1843fa674e0c32d7dfe17",
+      "pages": 9,
+      "question_count": 11,
+      "question_pages_1_based": [8, 9],
+      "contains_official_answer_key": false,
+      "notes": [
+        "Tautan modul dibagikan publik oleh akun penyedia dan dapat diunduh tanpa login.",
+        "Nama berkas sumber menyebut PART 25; header halaman menyebut TIU SKD 2024 PART 15.",
+        "Halaman 1–7 berisi testimoni bergambar. Soal perbandingan berada di halaman 8–9.",
+        "Soal bimbel, bukan bank soal resmi BKN."
+      ]
+    },
+    {
+      "provider": "Privat Al Faiz",
+      "kind": "page_extract",
+      "status": "created_from_downloaded_original",
+      "local_path": "soal/sumber-eksternal/alfaiz/alfaiz-latihan-perbandingan-11-soal.pdf",
+      "derived_from": "soal/sumber-eksternal/alfaiz/alfaiz-skd-2024-part-25.pdf",
+      "source_post": "https://x.com/Privatalfaiz/status/1812071892469370969",
+      "checked_on": "2026-12-16",
+      "material_year": 2024,
+      "sha256": "73c01dfc1df0fe80c630d254e26154515827b19fceba64462d9377355bc0b9fc",
+      "source_pages_1_based": [8, 9],
+      "pages": 2,
+      "question_count": 11,
+      "notes": ["Salinan halaman tanpa perubahan isi soal atau identitas penyedia."]
+    },
+    {
+      "provider": "VIRACUN",
+      "kind": "public_file_link",
+      "status": "link_found_download_not_available_via_public_web_page",
+      "local_path": null,
+      "checked_on": "2026-12-16",
+      "material_year": 2023,
+      "title": "TIU PERBANDINGAN YT.pdf",
+      "displayed_size": "368.3 KB",
+      "source_post_date": "2023-08-02",
+      "source_post": "https://t.me/viracunid/18",
+      "discussion_post": "https://t.me/viracunid/19",
+      "explanation_video": "https://www.youtube.com/watch?v=FyVHYLt4jqI",
+      "contents_verified": false,
+      "notes": [
+        "Nama dan ukuran ditemukan pada kanal Telegram yang menyatakan diri sebagai kanal resmi Viracun.",
+        "Halaman publik mengarahkan tombol berkas kembali ke postingan tanpa URL unduhan langsung.",
+        "Berkas PDF belum tersimpan lokal. Petunjuk unduh manual ada di soal/sumber-eksternal/viracun/README.md."
+      ]
+    }
+  ]
+}
