@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kuis interaktif — latihan dasar buatan AI</title><style>
+:root{--bg:#f6f8fa;--kartu:#fff;--teks:#16324a;--redup:#5b7083;--garis:#d5e0e8;--aksen:#14707a;
+--aksen-muda:#e3f2f3;--benar:#1d7a46;--benar-muda:#e4f5ea;--salah:#b3261e;--salah-muda:#fbe9e7;--kuning:#8a6100;--kuning-muda:#fdf3dc}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1820;--kartu:#16232e;--teks:#e3ecf2;--redup:#9fb2c1;--garis:#2b3d4c;
+--aksen:#5cc3cc;--aksen-muda:#15353a;--benar:#6fd39a;--benar-muda:#16352455;--salah:#ff8a80;--salah-muda:#4a1d1a55;--kuning:#f2c46b;--kuning-muda:#3d321655}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--teks);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:20px 16px 80px}
+h1{font-size:1.6rem;line-height:1.25;margin:.4em 0}h2{font-size:1.2rem;margin:1.6em 0 .5em}
+a{color:var(--aksen)}
+.asal{background:var(--aksen-muda);border-left:4px solid var(--aksen);padding:10px 14px;border-radius:8px;font-size:.92rem}
+.asal.ai{background:var(--kuning-muda);border-color:var(--kuning)}
+.kartu{background:var(--kartu);border:1px solid var(--garis);border-radius:12px;padding:16px 18px;margin:12px 0}
+button,.tombol{font:inherit;border-radius:10px;border:1px solid var(--garis);background:var(--kartu);color:var(--teks);
+padding:9px 16px;cursor:pointer;text-decoration:none;display:inline-block}
+button.utama,.tombol.utama{background:var(--aksen);border-color:var(--aksen);color:#fff;font-weight:600}
+@media (prefers-color-scheme:dark){button.utama,.tombol.utama{color:#06221f}}
+button:disabled{opacity:.45;cursor:default}
+.redup{color:var(--redup);font-size:.9rem}
+table{border-collapse:collapse;max-width:100%}td,th{border:1px solid var(--garis);padding:5px 9px}
+svg,img{max-width:100%;height:auto;vertical-align:middle}
+
+.chip{border-radius:999px;padding:5px 14px;font-size:.92rem}.chip.aktif{background:var(--aksen);border-color:var(--aksen);color:#fff}
+.paket{display:flex;gap:10px;align-items:flex-start;padding:9px 4px;border-bottom:1px solid var(--garis)}
+.paket:last-child{border-bottom:0}.paket label{flex:1;cursor:pointer}.paket input{margin-top:6px;width:18px;height:18px}
+.lencana{font-size:.75rem;font-weight:700;border-radius:6px;padding:1px 7px;background:var(--aksen-muda);color:var(--aksen);margin-right:6px}
+.atur{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));align-items:center}
+.atur label{display:flex;gap:8px;align-items:center}
+.baris-tombol{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--garis)}
+.bar .isi{flex:1;min-width:0}.bar .jam{font-variant-numeric:tabular-nums;font-weight:700}
+.kemajuan{height:5px;background:var(--garis);border-radius:5px;overflow:hidden;margin-top:4px}.kemajuan div{height:100%;background:var(--aksen)}
+.soal .qs,.soal .dp-rich{margin-bottom:6px}.topik{font-weight:700;color:var(--redup);font-size:.9rem;margin:0}
+.fseq,.fopts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.opsi{display:flex;flex-direction:column;gap:9px;margin-top:14px}
+.opsi button{display:flex;gap:12px;text-align:left;align-items:flex-start;padding:11px 14px;width:100%}
+.opsi button .h{font-weight:700;min-width:1.4em}.opsi button .x{flex:1}.opsi button .skor{font-weight:700;font-size:.85rem}
+.opsi button:hover:not(:disabled){border-color:var(--aksen)}
+.opsi button.pilih{border:2px solid var(--aksen);background:var(--aksen-muda)}
+.opsi button.benar{border:2px solid var(--benar);background:var(--benar-muda)}
+.opsi button.salah{border:2px solid var(--salah);background:var(--salah-muda)}
+.opsi button:disabled{opacity:1;cursor:default}
+.umpan{font-weight:700;margin:14px 0 4px}.umpan.ok{color:var(--benar)}.umpan.no{color:var(--salah)}.umpan.mid{color:var(--kuning)}
+.bahas{background:var(--bg);border:1px solid var(--garis);border-radius:10px;padding:10px 14px;margin-top:10px}
+.bahas .dp-result{display:none}.bahas .dp-key-scores{display:flex;gap:10px;flex-wrap:wrap}.bahas .dp-explanation-title{font-weight:700}
+.kisi{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.kisi button{width:42px;padding:6px 0;font-size:.85rem}
+.kisi button.sudah{background:var(--aksen-muda);border-color:var(--aksen)}.kisi button.kini{outline:2px solid var(--aksen)}
+.ringkas{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.ringkas .kartu{margin:0;text-align:center}.ringkas b{display:block;font-size:1.6rem}
+details.hasil{border-bottom:1px solid var(--garis);padding:8px 0}details.hasil summary{cursor:pointer}
+.ok{color:var(--benar)}.no{color:var(--salah)}.mid{color:var(--kuning)}
+.kbd{font-size:.8rem;color:var(--redup)}
+</style></head>
+<body><main>
+<p class="redup"><a href="../../../belajar.html">← Halaman belajar</a></p>
+<h1>Kuis interaktif — latihan dasar buatan AI</h1>
+<div class="asal ai"><b>Buatan AI (asisten).</b> 30 soal latihan dasar beserta kunci, pembahasan, dan bobot TKP disusun AI. Bukan soal resmi BKN, bukan hasil scraping, dan bukan kunci resmi penyedia mana pun.</div>
+<div id="app"><p>Memuat… Jika tulisan ini tidak hilang, aktifkan JavaScript di browser.</p></div>
+</main><script>
+const BANK = {"id":"ai-latihan-dasar","sets":[{"id":"ai/twk","penyedia":"Buatan AI","kat":"TWK","judul":"Latihan dasar TWK","url":"","diperiksa":"","rel":"soal/buatan-ai/latihan-dasar/latihan-dasar-30-soal","qs":[{"n":1,"q":"<p class='topik'>Negara hukum<\/p><p>Sebuah izin ditolak karena pemohon mengkritik kebijakan pemerintah, padahal seluruh persyaratan telah dipenuhi. Perbaikan yang paling sesuai dengan prinsip negara hukum adalah ...<\/p>","o":["Mengabulkan izin hanya jika kritik ditarik.","Menyerahkan keputusan kepada kelompok warga yang paling banyak mendukung.","Menilai ulang izin berdasarkan aturan dan alasan yang dapat dipertanggungjawabkan, disertai akses keberatan.","Mengabaikan semua persyaratan agar kritik segera berhenti.","Menunda keputusan sampai perhatian publik mereda."],"t":"b","k":2,"s":null,"p":"<p><b>Kunci (buatan AI): C<\/b><\/p><p>Keputusan izin harus berdasarkan aturan dan alasan yang dapat diuji; kritik bukan alasan menolak izin yang memenuhi syarat. Prinsip negara hukum dinyatakan dalam Pasal 1 ayat (3) UUD NRI 1945.<\/p>","u":""},{"n":2,"q":"<p class='topik'>Musyawarah<\/p><p>Warga berbeda pendapat tentang penggunaan dana lingkungan. Langkah yang paling mencerminkan sila keempat Pancasila adalah ...<\/p>","o":["Membuka pembahasan kebutuhan dan anggaran, mendengar alasan tiap pihak, lalu mencari kesepakatan sesuai tata cara yang disetujui.","Langsung mengikuti usulan warga yang menyumbang paling besar.","Membiarkan ketua memilih tanpa mendengar warga.","Menunda seluruh kegiatan sampai semua orang mempunyai kebutuhan yang sama.","Menganggap pihak yang berbeda pendapat tidak mendukung lingkungan."],"t":"b","k":0,"s":null,"p":"<p><b>Kunci (buatan AI): A<\/b><\/p><p>Musyawarah memberi ruang membahas alasan dan kepentingan bersama melalui tata cara yang disepakati, bukan dominasi kekayaan atau jabatan.<\/p>","u":""},{"n":3,"q":"<p class='topik'>Integritas<\/p><p>Dalam seleksi penerima bantuan, seorang pejabat meminta nama kerabatnya diprioritaskan meskipun tidak memenuhi syarat. Tindakan yang menunjukkan integritas adalah ...<\/p>","o":["Memasukkan nama kerabat demi menjaga hubungan kerja.","Meminta kerabat membuat dokumen pendukung yang tidak sesuai keadaan.","Menghapus seluruh penerima bantuan agar tidak timbul konflik.","Tetap menerapkan kriteria yang sama, mendokumentasikan proses, dan menangani intervensi melalui mekanisme yang berlaku.","Memprioritaskan kerabat asalkan jumlah bantuan dikurangi."],"t":"b","k":3,"s":null,"p":"<p><b>Kunci (buatan AI): D<\/b><\/p><p>Integritas menuntut kriteria yang konsisten, dokumentasi, dan penanganan intervensi melalui mekanisme yang berlaku.<\/p>","u":""},{"n":4,"q":"<p class='topik'>Bhinneka Tunggal Ika<\/p><p>Tim dari berbagai daerah akan menyusun kegiatan bersama. Penerapan Bhinneka Tunggal Ika yang paling tepat adalah ...<\/p>","o":["Mewajibkan semua anggota meninggalkan kebiasaan daerahnya.","Menyepakati tujuan bersama sambil menghormati perbedaan dan memberi kesempatan berkontribusi secara setara.","Memberi hak keputusan hanya kepada kelompok terbesar.","Membagi pekerjaan sepenuhnya menurut suku anggota.","Menghindari kerja sama agar tidak terjadi perbedaan pendapat."],"t":"b","k":1,"s":null,"p":"<p><b>Kunci (buatan AI): B<\/b><\/p><p>Persatuan dapat dibangun dengan tujuan bersama tanpa menghapus keragaman atau mengurangi kesempatan kelompok tertentu.<\/p>","u":""},{"n":5,"q":"<p class='topik'>Kesetaraan dalam pelayanan<\/p><p>Sebuah kantor hanya menerima pengajuan melalui loket di lantai atas tanpa akses yang dapat digunakan pemohon berkursi roda. Perbaikan yang paling mendukung kesetaraan adalah ...<\/p>","o":["Meminta pemohon membawa bantuan sendiri sebagai syarat layanan.","Menghapus kewajiban verifikasi hanya untuk pemohon tersebut.","Menolak permohonan sampai pemohon mampu naik tangga.","Membatasi layanan bagi seluruh pemohon agar perlakuannya sama.","Menyediakan akses atau cara pelayanan yang layak dengan tetap memenuhi persyaratan verifikasi yang berlaku."],"t":"b","k":4,"s":null,"p":"<p><b>Kunci (buatan AI): E<\/b><\/p><p>Kesetaraan akses memerlukan penyesuaian pelayanan yang layak; syarat verifikasi tetap dipenuhi. Perlakuan identik belum tentu memberikan akses yang setara.<\/p>","u":""},{"n":6,"q":"<p class='topik'>Bela negara dalam kehidupan sehari-hari<\/p><p>Contoh kontribusi warga sipil terhadap bela negara adalah ...<\/p>","o":["Menyebarkan semua pesan berlabel nasionalisme tanpa memeriksa isinya.","Menganggap kritik terhadap pelayanan publik selalu sebagai ancaman negara.","Mengembangkan kompetensi, menaati hukum, dan berkontribusi pada keselamatan serta kepentingan masyarakat sesuai perannya.","Mengambil alih kewenangan aparat ketika tidak setuju dengan keputusan mereka.","Menilai kecintaan kepada negara hanya dari banyaknya slogan yang dipasang."],"t":"b","k":2,"s":null,"p":"<p><b>Kunci (buatan AI): C<\/b><\/p><p>Kontribusi warga terhadap kepentingan dan keselamatan bersama dapat dilakukan melalui peran serta kompetensi masing-masing secara taat hukum.<\/p>","u":""},{"n":7,"q":"<p class='topik'>Hak dan kewajiban dalam pendidikan<\/p><p>Menurut Pasal 31 ayat (2) UUD NRI Tahun 1945, setiap warga negara wajib mengikuti pendidikan dasar dan ...<\/p>","o":["Biayanya menjadi tanggung jawab penuh setiap keluarga.","Pemerintah wajib membiayainya.","Pembiayaannya hanya menjadi tanggung jawab organisasi sosial.","Kewajiban pemerintah terbatas pada penyediaan ujian.","Pendidikan dasar hanya diperuntukkan bagi warga yang mampu membayar."],"t":"b","k":1,"s":null,"p":"<p><b>Kunci (buatan AI): B<\/b><\/p><p>Pasal 31 ayat (2): “Setiap warga negara wajib mengikuti pendidikan dasar dan pemerintah wajib membiayainya.”<\/p>","u":""},{"n":8,"q":"<p class='topik'>Kritik yang bertanggung jawab<\/p><p>Warga menemukan layanan publik yang tidak sesuai standar. Cara menyampaikan kritik yang paling bertanggung jawab adalah ...<\/p>","o":["Menyebarkan identitas pribadi petugas dan keluarganya.","Membuat tuduhan tambahan agar keluhan lebih cepat viral.","Mengajak orang menghalangi semua layanan kantor tersebut.","Menyampaikan fakta dan bukti melalui kanal pengaduan, menyebut perbaikan yang diharapkan, dan menghormati hak pihak lain.","Menyimpulkan seluruh pegawai bersalah tanpa pemeriksaan."],"t":"b","k":3,"s":null,"p":"<p><b>Kunci (buatan AI): D<\/b><\/p><p>Kritik yang bertanggung jawab menggunakan fakta, kanal pengaduan, dan usulan perbaikan sambil menghormati hak orang lain.<\/p>","u":""},{"n":9,"q":"<p class='topik'>Lambang negara<\/p><p>Menurut Pasal 36A UUD NRI Tahun 1945, lambang negara adalah ...<\/p>","o":["Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika.","Bendera Merah Putih dengan semboyan Tut Wuri Handayani.","Peta Nusantara dengan semboyan Bhinneka Tunggal Ika.","Garuda Pancasila dengan semboyan Ing Ngarsa Sung Tuladha.","Bendera Merah Putih dengan semboyan Indonesia Raya."],"t":"b","k":0,"s":null,"p":"<p><b>Kunci (buatan AI): A<\/b><\/p><p>Pasal 36A menetapkan Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika sebagai lambang negara.<\/p>","u":""},{"n":10,"q":"<p class='topik'>Persatuan dan kepentingan bersama<\/p><p>Dua wilayah berbatasan berselisih tentang penggunaan sumber air. Pendekatan yang paling mendukung persatuan adalah ...<\/p>","o":["Memberi seluruh akses kepada wilayah yang penduduknya lebih banyak.","Membiarkan kelompok yang paling kuat menguasai sumber air.","Menghentikan komunikasi sampai pihak lain mengalah.","Menolak data kebutuhan wilayah lain karena berasal dari luar kelompok sendiri.","Membahas data kebutuhan dan aturan yang berlaku bersama pihak terkait untuk mencari pembagian yang adil dan dapat diawasi."],"t":"b","k":4,"s":null,"p":"<p><b>Kunci (buatan AI): E<\/b><\/p><p>Pembahasan berbasis kebutuhan, aturan, dan pengawasan bersama mendukung penyelesaian adil serta menjaga hubungan antarwilayah.<\/p>","u":""}]},{"id":"ai/tiu","penyedia":"Buatan AI","kat":"TIU","judul":"Latihan dasar TIU","url":"","diperiksa":"","rel":"soal/buatan-ai/latihan-dasar/latihan-dasar-30-soal","qs":[{"n":11,"q":"<p class='topik'>Pecahan<\/p><p>Hasil dari 3/4 + 2/5 adalah ...<\/p>","o":["5/9","7/20","23/20","6/20","13/20"],"t":"b","k":2,"s":null,"p":"<p><b>Kunci (buatan AI): C<\/b><\/p><p>Samakan penyebut menjadi 20: 3/4 + 2/5 = 15/20 + 8/20 = 23/20.<\/p>","u":""},{"n":12,"q":"<p class='topik'>Diskon bertingkat<\/p><p>Sebuah barang berharga Rp250.000 diberi diskon 20%, kemudian diskon tambahan 10% dari harga setelah diskon pertama. Harga akhirnya adalah ...<\/p>","o":["Rp175.000","Rp180.000","Rp185.000","Rp200.000","Rp225.000"],"t":"b","k":1,"s":null,"p":"<p><b>Kunci (buatan AI): B<\/b><\/p><p>Rp250.000 × 80% × 90% = Rp180.000. Diskon berurutan tidak langsung dijumlah menjadi 30%.<\/p>","u":""},{"n":13,"q":"<p class='topik'>Perbandingan<\/p><p>Perbandingan banyak buku Rani dan Dito adalah 6 : 4. Jika Rani memiliki 54 buku, banyak buku Dito adalah ...<\/p>","o":["24","30","32","36","40"],"t":"b","k":3,"s":null,"p":"<p><b>Kunci (buatan AI): D<\/b><\/p><p>Satu bagian = 54/6 = 9 buku. Dito = 4 × 9 = 36 buku.<\/p>","u":""},{"n":14,"q":"<p class='topik'>Pekerjaan<\/p><p>Suatu pekerjaan diselesaikan 12 pekerja dalam 15 hari. Dengan kemampuan tiap pekerja sama dan volume pekerjaan tetap, jumlah pekerja agar selesai dalam 10 hari adalah ...<\/p>","o":["18","16","15","20","24"],"t":"b","k":0,"s":null,"p":"<p><b>Kunci (buatan AI): A<\/b><\/p><p>Beban kerja = 12 × 15 = 180 orang-hari. Pekerja = 180/10 = 18 orang.<\/p>","u":""},{"n":15,"q":"<p class='topik'>Deret angka<\/p><p>Angka berikutnya dari deret 4, 7, 13, 25, 49, ... adalah ...<\/p>","o":["73","85","95","96","97"],"t":"b","k":4,"s":null,"p":"<p><b>Kunci (buatan AI): E<\/b><\/p><p>Selisihnya 3, 6, 12, 24; berikutnya 48. Maka 49 + 48 = 97. Setara dengan pola suku berikutnya = 2 × suku sebelumnya − 1.<\/p>","u":""},{"n":16,"q":"<p class='topik'>Analogi<\/p><p>TERMOMETER : SUHU = TIMBANGAN : ...<\/p>","o":["Panjang","Massa","Waktu","Kecepatan","Volume"],"t":"b","k":1,"s":null,"p":"<p><b>Kunci (buatan AI): B<\/b><\/p><p>Hubungannya alat ukur dengan besaran yang diukur: termometer mengukur suhu, timbangan mengukur massa.<\/p>","u":""},{"n":17,"q":"<p class='topik'>Silogisme<\/p><p>Semua analis di kantor X adalah pegawai kantor X. Sebagian pegawai kantor X adalah peneliti. Kesimpulan yang pasti benar adalah ...<\/p>","o":["Semua analis adalah peneliti.","Tidak ada analis yang menjadi peneliti.","Semua peneliti adalah analis.","Premis belum cukup untuk memastikan apakah ada analis yang juga peneliti.","Sebagian analis pasti bukan pegawai kantor X."],"t":"b","k":3,"s":null,"p":"<p><b>Kunci (buatan AI): D<\/b><\/p><p>Ada pegawai yang merupakan peneliti, tetapi tidak diketahui apakah mereka termasuk analis. Tidak ada premis yang memastikan irisan analis dan peneliti.<\/p>","u":""},{"n":18,"q":"<p class='topik'>Rata-rata<\/p><p>Rata-rata nilai enam peserta adalah 72. Nilai peserta ketujuh adalah 86. Rata-rata ketujuh peserta tersebut adalah ...<\/p>","o":["72","73","74","75","76"],"t":"b","k":2,"s":null,"p":"<p><b>Kunci (buatan AI): C<\/b><\/p><p>Jumlah enam nilai = 6 × 72 = 432. Rata-rata baru = (432 + 86)/7 = 518/7 = 74.<\/p>","u":""},{"n":19,"q":"<p class='topik'>Perbandingan kuantitatif<\/p><p>Diketahui 2a + 3 = 17 dan b = 45/9. Hubungan a dan b adalah ...<\/p>","o":["a &gt; b","a &lt; b","a = b","2a = b","Hubungan tidak dapat ditentukan."],"t":"b","k":0,"s":null,"p":"<p><b>Kunci (buatan AI): A<\/b><\/p><p>2a = 14 sehingga a = 7. b = 45/9 = 5. Jadi a &gt; b.<\/p>","u":""},{"n":20,"q":"<p class='topik'>Urutan<\/p><p>Empat dokumen A, B, C, dan D diproses satu per satu. A diproses sebelum B, C setelah B, dan D sebelum A. Urutan yang memenuhi semua ketentuan adalah ...<\/p>","o":["A–D–B–C","D–B–A–C","D–A–C–B","C–D–A–B","D–A–B–C"],"t":"b","k":4,"s":null,"p":"<p><b>Kunci (buatan AI): E<\/b><\/p><p>Syarat membentuk rantai D sebelum A, A sebelum B, B sebelum C; urutannya D–A–B–C.<\/p>","u":""}]},{"id":"ai/tkp","penyedia":"Buatan AI","kat":"TKP","judul":"Latihan dasar TKP","url":"","diperiksa":"","rel":"soal/buatan-ai/latihan-dasar/latihan-dasar-30-soal","qs":[{"n":21,"q":"<p class='topik'>Rekan tertinggal menjelang tenggat<\/p><p>Tugasmu sudah selesai. Rekan satu tim tertinggal karena menemui kendala teknis, sedangkan hasil tim harus diserahkan sore ini. Kamu belum mengetahui bagian mana yang bermasalah. Kamu akan ...<\/p>","o":["Langsung mengambil alih seluruh pekerjaannya tanpa berdiskusi.","Menyarankan ia membaca panduan, lalu kembali menunggu.","Menanyakan kendala, menyepakati bantuan yang diperlukan, dan berkoordinasi agar hasil tetap diperiksa sebelum tenggat.","Mengumumkan kepada tim bahwa rekan tersebut penyebab keterlambatan.","Mengirim panduan terkait dan menawarkan pemeriksaan singkat setelah ia mencoba."],"t":"s","k":2,"s":[3,2,5,1,4],"p":"<p><b>Bobot latihan (buatan AI):<\/b> A = 3, B = 2, C = 5, D = 1, E = 4. Pilihan tertinggi: <b>C<\/b>.<\/p><p>C paling lengkap karena memeriksa kendala, menyepakati bantuan, dan menjaga pemeriksaan hasil. E membantu secara terbatas. A berinisiatif tetapi mengambil alih tanpa memahami kendala. B hanya memberi saran umum. D menyalahkan rekan tanpa menyelesaikan masalah.<\/p>","u":""},{"n":22,"q":"<p class='topik'>Kesalahan pada laporan terkirim<\/p><p>Kamu menemukan kesalahan angka pada laporan yang baru dikirim dan mungkin digunakan untuk keputusan besok. Prosedur kantor menyediakan mekanisme koreksi. Kamu akan ...<\/p>","o":["Memeriksa dampaknya, segera memberi tahu pihak terkait, dan mengirim koreksi yang terlacak sesuai prosedur.","Mengganti berkas diam-diam agar tidak terlihat pernah salah.","Menunggu apakah ada orang yang menyadari kesalahan tersebut.","Menyiapkan perhitungan benar lalu memberi tahu atasan, tetapi menunda proses koreksi sampai besok meski mekanismenya tersedia.","Mengirim pesan bahwa angka mungkin salah tanpa memeriksa atau menindaklanjuti."],"t":"s","k":0,"s":[5,1,2,4,3],"p":"<p><b>Bobot latihan (buatan AI):<\/b> A = 5, B = 1, C = 2, D = 4, E = 3. Pilihan tertinggi: <b>A<\/b>.<\/p><p>A memadukan verifikasi dampak, pemberitahuan, dan koreksi terlacak. D sudah menyiapkan perbaikan tetapi menunda padahal keputusan bisa menggunakan angka yang salah. E memberi peringatan tanpa memastikan kesalahan dan tindak lanjut. C membiarkan risiko. B menghilangkan transparansi kesalahan.<\/p>","u":""},{"n":23,"q":"<p class='topik'>Pemohon kesulitan menggunakan aplikasi<\/p><p>Seorang pemohon lanjut usia kesulitan mengisi formulir digital. Tersedia mekanisme pendampingan, dan antrean sedang berjalan. Kamu akan ...<\/p>","o":["Meminta ia pulang dan mencari keluarga yang bisa membantu.","Memberi penjelasan singkat yang mudah dipahami dan menunjukkan petugas pendamping, tetapi tidak memastikan ia berhasil terhubung.","Menyerahkan brosur umum tanpa menjelaskan bagian yang membingungkan.","Menjelaskan dengan sabar dan menghubungkannya dengan layanan pendampingan agar pengajuan terbantu serta antrean tetap tertib.","Mengarahkan ke meja informasi tanpa menjelaskan kebutuhannya kepada petugas di sana."],"t":"s","k":3,"s":[1,4,2,5,3],"p":"<p><b>Bobot latihan (buatan AI):<\/b> A = 1, B = 4, C = 2, D = 5, E = 3. Pilihan tertinggi: <b>D<\/b>.<\/p><p>D memanfaatkan mekanisme pendampingan sambil menjaga antrean. B memberi bantuan tetapi belum memastikan pengalihan berhasil. E mengarahkan tanpa penjelasan kebutuhan. C terlalu umum untuk kendala konkret. A memindahkan tanggung jawab pendampingan yang sebenarnya tersedia.<\/p>","u":""},{"n":24,"q":"<p class='topik'>Perbedaan kebiasaan dalam tim<\/p><p>Anggota tim memiliki kebiasaan komunikasi yang berbeda. Beberapa orang merasa kurang didengar, dan belum ada kesepakatan kerja bersama. Kamu akan ...<\/p>","o":["Meminta semua orang memakai kebiasaan kelompok mayoritas.","Memisahkan anggota berdasarkan asal daerah agar tidak berdebat.","Mendengarkan pihak yang keberatan dan mencoba menyesuaikan cara komunikasimu sendiri.","Menyampaikan persoalan kepada ketua tim agar difasilitasi, tanpa mengajak anggota membahas usulan kesepakatan.","Mengajak tim membicarakan kebutuhan komunikasi dan menyepakati aturan yang memberi ruang setara untuk berkontribusi."],"t":"s","k":4,"s":[2,1,4,3,5],"p":"<p><b>Bobot latihan (buatan AI):<\/b> A = 2, B = 1, C = 4, D = 3, E = 5. Pilihan tertinggi: <b>E<\/b>.<\/p><p>E mengatasi masalah pada tingkat tim dan memberi ruang setara. C menghargai orang lain tetapi perubahan hanya pada diri sendiri. D mencari fasilitasi, namun belum menyertakan pembahasan kebutuhan bersama. A memaksakan mayoritas. B mengelompokkan berdasarkan asal dan menghambat kerja sama.<\/p>","u":""},{"n":25,"q":"<p class='topik'>Tautan mencurigakan<\/p><p>Kamu menerima pesan mengatasnamakan dukungan TI yang meminta kata sandi melalui tautan tidak dikenal. Tidak ada pemberitahuan resmi tentang verifikasi itu. Kamu akan ...<\/p>","o":["Tidak membuka tautan dan menyarankan rekan berhati-hati, tetapi tidak melaporkannya.","Tidak memasukkan data, memverifikasi melalui kanal TI resmi, dan melaporkan pesan sesuai prosedur keamanan.","Memasukkan kata sandi agar akun tidak diblokir.","Meneruskan tautan ke grup tanpa penjelasan agar semua mencoba.","Mengabaikan pesan tanpa membuka tautan atau melakukan verifikasi."],"t":"s","k":1,"s":[4,5,1,2,3],"p":"<p><b>Bobot latihan (buatan AI):<\/b> A = 4, B = 5, C = 1, D = 2, E = 3. Pilihan tertinggi: <b>B<\/b>.<\/p><p>B menghindari pengisian data, memverifikasi melalui kanal resmi, dan melaporkan potensi insiden. A membantu kewaspadaan rekan tetapi belum melaporkan. E menjaga diri namun tidak membantu verifikasi atau penanganan. D memperluas paparan tautan. C langsung menyerahkan kredensial.<\/p>","u":""},{"n":26,"q":"<p class='topik'>Hadiah dari pihak berkepentingan<\/p><p>Saat terlibat dalam evaluasi penawaran, kamu ditawari hadiah pribadi oleh salah satu calon penyedia. Kantor memiliki prosedur penanganan gratifikasi. Kamu akan ...<\/p>","o":["Menerima lalu berjanji tetap objektif.","Menolak secara pribadi, tetapi tidak melakukan pencatatan atau pelaporan yang diwajibkan prosedur.","Menolak, menjaga independensi penilaian, dan menindaklanjuti pencatatan/pelaporan sesuai prosedur.","Meminta pihak tersebut menunda hadiah sampai evaluasi selesai.","Menolak dan segera berkonsultasi dengan unit terkait untuk menjalankan prosedur yang tepat."],"t":"s","k":2,"s":[1,3,5,2,4],"p":"<p><b>Bobot latihan (buatan AI):<\/b> A = 1, B = 3, C = 5, D = 2, E = 4. Pilihan tertinggi: <b>C<\/b>.<\/p><p>C menolak dan menjalankan tindak lanjut yang berlaku. E menolak serta mencari arahan prosedur, tetapi tindak lanjut belum dinyatakan selesai. B menolak namun mengabaikan kewajiban pencatatan/pelaporan yang disebutkan dalam opsi. D menunda penerimaan tanpa menyelesaikan konflik kepentingan. A menerima hadiah dari pihak yang sedang dinilai.<\/p>","u":""},{"n":27,"q":"<p class='topik'>Kerja sama lintas unit<\/p><p>Usulan jadwal proyekmu ditolak unit lain karena bertabrakan dengan pekerjaan prioritas mereka. Proyek tetap harus selesai, dan kamu boleh mengusulkan penyesuaian. Kamu akan ...<\/p>","o":["Meminta pimpinan memaksa unit lain mengikuti jadwalmu tanpa menelaah kendalanya.","Membahas ulang tenggat dengan koordinator proyek sambil meminta unit lain mengirimkan batasan waktunya secara tertulis.","Mengirim kembali jadwal yang sama sampai unit lain menyetujui.","Membahas kebutuhan dan keterbatasan bersama, menyusun alternatif pembagian waktu, lalu menyepakati jadwal yang realistis.","Menunda seluruh proyek tanpa mengabari pihak terkait."],"t":"s","k":3,"s":[3,4,2,5,1],"p":"<p><b>Bobot latihan (buatan AI):<\/b> A = 3, B = 4, C = 2, D = 5, E = 1. Pilihan tertinggi: <b>D<\/b>.<\/p><p>D mencari jadwal realistis berdasarkan kebutuhan kedua unit. B sudah mengumpulkan batasan dan melibatkan koordinator, tetapi belum membahas alternatif bersama. A melakukan eskalasi tanpa menelaah kendala. C mengulang usulan tanpa adaptasi. E menghentikan proyek tanpa koordinasi.<\/p>","u":""},{"n":28,"q":"<p class='topik'>Keluhan antrean<\/p><p>Pemohon mengeluhkan antrean yang terasa tidak jelas. Sistem nomor antrean sedang terganggu, tetapi kantor memiliki prosedur antrean manual. Kamu akan ...<\/p>","o":["Meminta semua orang bersabar tanpa memberi informasi lain.","Menjelaskan gangguan, menjalankan antrean manual yang transparan sesuai prosedur, dan memberi pembaruan informasi.","Mendahulukan orang yang paling keras mengeluh agar suasana tenang.","Meminta penanggung jawab mengaktifkan prosedur manual dan membantu menjelaskan urutan kepada pemohon.","Menutup loket tanpa pengumuman sampai sistem kembali normal."],"t":"s","k":1,"s":[3,5,2,4,1],"p":"<p><b>Bobot latihan (buatan AI):<\/b> A = 3, B = 5, C = 2, D = 4, E = 1. Pilihan tertinggi: <b>B<\/b>.<\/p><p>B langsung menjalankan prosedur yang tersedia, menjaga urutan transparan, dan memperbarui informasi. D mendukung pelaksanaan melalui penanggung jawab. A hanya meminta sabar. C merusak keadilan antrean. E menghentikan layanan tanpa penjelasan.<\/p>","u":""},{"n":29,"q":"<p class='topik'>Tugas mendesak dan pekerjaan yang sedang berjalan<\/p><p>Atasan memberi tugas mendesak dengan tenggat yang bertabrakan dengan pekerjaanmu saat ini. Keduanya penting, dan perubahan prioritas memerlukan koordinasi. Kamu akan ...<\/p>","o":["Menjelaskan beban dan tenggat, meminta penetapan prioritas, lalu menyepakati penyesuaian jadwal atau pembagian tugas.","Mengerjakan tugas baru dan membiarkan pekerjaan lama terlambat tanpa pemberitahuan.","Menyusun pilihan rencana dan mengusulkannya kepada atasan, tetapi belum mengklarifikasi prioritas sebelum mulai.","Menolak tugas baru karena pekerjaan lama belum selesai.","Mencoba mengerjakan keduanya sambil menunggu apakah benar-benar terlambat."],"t":"s","k":0,"s":[5,1,4,2,3],"p":"<p><b>Bobot latihan (buatan AI):<\/b> A = 5, B = 1, C = 4, D = 2, E = 3. Pilihan tertinggi: <b>A<\/b>.<\/p><p>A mengklarifikasi benturan dan meminta keputusan prioritas disertai solusi jadwal/pembagian tugas. C menyediakan pilihan, tetapi belum mengklarifikasi prioritas sebelum mulai. E mencoba tanpa menyelesaikan benturan yang sudah diketahui. D menolak tanpa koordinasi. B membiarkan keterlambatan tanpa pemberitahuan.<\/p>","u":""},{"n":30,"q":"<p class='topik'>Informasi layanan yang belum terverifikasi<\/p><p>Dalam grup kerja beredar pesan bahwa syarat suatu layanan berubah mulai besok. Pesan tidak memuat sumber resmi, dan warga mulai bertanya. Kamu akan ...<\/p>","o":["Menyarankan rekan menunggu pengumuman resmi, tetapi tidak mencari klarifikasi lebih lanjut.","Meneruskan pesan ke warga dengan keterangan “belum tentu benar”.","Menghapus pertanyaan warga tanpa penjelasan.","Memeriksa kanal resmi yang tersedia dan menjawab berdasarkan informasi terakhir yang terverifikasi sambil mencari kepastian perubahan.","Memverifikasi kepada penanggung jawab/kanal resmi, menyampaikan informasi yang sudah dipastikan, dan memperbarui pemberitahuan bila ada perubahan."],"t":"s","k":4,"s":[3,2,1,4,5],"p":"<p><b>Bobot latihan (buatan AI):<\/b> A = 3, B = 2, C = 1, D = 4, E = 5. Pilihan tertinggi: <b>E<\/b>.<\/p><p>E memverifikasi, menjawab dengan informasi pasti, dan menjaga pembaruan. D sudah menggunakan sumber terverifikasi, tetapi kepastian perubahan masih dicari. A menahan penyebaran tanpa aktif mengklarifikasi. B tetap menyebarkan pesan yang belum dipastikan. C menghapus pertanyaan tanpa pelayanan informasi.<\/p>","u":""}]}]};
+const $ = s => document.querySelector(s);
+const HURUF = 'ABCDE';
+const KUNCI_SALAH = 'kuis:' + BANK.id + ':salah', KUNCI_RIWAYAT = 'kuis:' + BANK.id + ':riwayat';
+const simpanan = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch (e) { return d } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)) } catch (e) {} }
+};
+const semuaSoal = {};
+BANK.sets.forEach(p => p.qs.forEach(q => { q.id = p.id + '#' + q.n; q.paket = p; semuaSoal[q.id] = q }));
+
+let filterKat = 'Semua', sesi = null, detik = null;
+
+function acak(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]] } return a }
+function fmtWaktu(s) { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0') }
+function poin(q, j) { if (j == null) return 0; return q.t === 's' ? q.s[j] : (j === q.k ? 5 : 0) }
+function terbaik(q, j) { return j != null && (q.t === 's' ? q.s[j] === Math.max(...q.s) : j === q.k) }
+
+// ------------------------------------------------------------ menu
+function menu() {
+  hentikanJam(); sesi = null;
+  const salah = Object.keys(simpanan.get(KUNCI_SALAH, {})).filter(id => semuaSoal[id]);
+  const riwayat = simpanan.get(KUNCI_RIWAYAT, []);
+  const kats = ['Semua', ...new Set(BANK.sets.map(p => p.kat))];
+  const terakhir = {};
+  riwayat.forEach(r => (r.paket || []).forEach(id => { if (!terakhir[id]) terakhir[id] = r }));
+  const daftar = BANK.sets.filter(p => filterKat === 'Semua' || p.kat === filterKat).map(p => {
+    const r = terakhir[p.id];
+    const info = r && r.paket.length === 1 ? ` · terakhir: ${r.nilai}/${r.maks}` : '';
+    return `<div class="paket"><input type="checkbox" id="p-${p.id}" value="${p.id}">
+      <label for="p-${p.id}"><span class="lencana">${p.kat}</span>${p.judul}
+      <div class="redup">${p.penyedia} · ${p.qs.length} soal${info}</div></label></div>`
+  }).join('');
+  $('#app').innerHTML = `
+  <h2>1. Pilih paket</h2>
+  <div class="baris-tombol" style="margin-top:0">${kats.map(k => `<button class="chip ${k === filterKat ? 'aktif' : ''}" data-kat="${k}">${k}</button>`).join('')}</div>
+  <div class="kartu">
+    <div class="paket"><input type="checkbox" id="semua"><label for="semua"><b>Pilih semua yang tampil</b></label></div>
+    ${daftar}
+  </div>
+  <h2>2. Atur latihan</h2>
+  <div class="kartu atur">
+    <label><input type="radio" name="mode" value="latihan" checked> <span><b>Latihan</b><br><span class="redup">Pembahasan muncul setelah menjawab</span></span></label>
+    <label><input type="radio" name="mode" value="ujian"> <span><b>Simulasi berwaktu</b><br><span class="redup">1 menit/soal, nilai di akhir</span></span></label>
+    <label><input type="checkbox" id="acak"> Acak urutan soal</label>
+    <label>Maksimal <input type="number" id="maks" min="1" placeholder="semua" style="width:90px;font:inherit;padding:4px 8px"> soal</label>
+  </div>
+  <div class="baris-tombol">
+    <button class="utama" id="mulai">Mulai</button>
+    <button id="ulang-salah" ${salah.length ? '' : 'disabled'}>Ulangi soal yang pernah salah (${salah.length})</button>
+  </div>
+  <p class="redup" id="pesan"></p>
+  ${riwayat.length ? `<h2>Riwayat</h2><div class="kartu">${riwayat.slice(0, 12).map(r =>
+    `<div>${r.tgl} · ${r.mode === 'ujian' ? 'Simulasi' : 'Latihan'} · ${r.judul} — <b>${r.benar}/${r.jumlah}</b> terbaik, nilai ${r.nilai}/${r.maks}, ${fmtWaktu(r.durasi)}</div>`).join('')}
+    <div class="baris-tombol"><button id="hapus-riwayat">Hapus riwayat &amp; catatan salah</button></div></div>` : ''}`;
+  document.querySelectorAll('.chip').forEach(b => b.onclick = () => { filterKat = b.dataset.kat; menu() });
+  $('#semua').onchange = e => document.querySelectorAll('.paket input[value]').forEach(c => c.checked = e.target.checked);
+  $('#mulai').onclick = () => {
+    const ids = [...document.querySelectorAll('.paket input[value]:checked')].map(c => c.value);
+    if (!ids.length) { $('#pesan').textContent = 'Pilih minimal satu paket dulu.'; return }
+    let qs = BANK.sets.filter(p => ids.includes(p.id)).flatMap(p => p.qs);
+    mulai(qs, ids, ids.length === 1 ? BANK.sets.find(p => p.id === ids[0]).judul : ids.length + ' paket');
+  };
+  $('#ulang-salah').onclick = () => mulai(salah.map(id => semuaSoal[id]), [], 'Soal yang pernah salah');
+  const h = $('#hapus-riwayat');
+  if (h) h.onclick = () => { simpanan.set(KUNCI_RIWAYAT, []); simpanan.set(KUNCI_SALAH, {}); menu() };
+  window.scrollTo(0, 0);
+}
+
+function mulai(qs, paket, judul, opsi) {
+  const mode = opsi?.mode ?? document.querySelector('input[name=mode]:checked')?.value ?? 'latihan';
+  qs = [...qs];
+  if (opsi?.acak ?? $('#acak')?.checked) acak(qs);
+  const maks = parseInt(opsi?.maks ?? $('#maks')?.value);
+  if (maks > 0) qs = qs.slice(0, maks);
+  sesi = { qs, jawab: qs.map(() => null), i: 0, mode, paket, judul, mulai: Date.now(), batas: qs.length * 60 };
+  if (mode === 'ujian') mulaiJam();
+  tampilSoal();
+}
+
+// ------------------------------------------------------------ jam
+function mulaiJam() { hentikanJam(); detik = setInterval(() => { perbaruiJam(); if (sisa() <= 0) selesai() }, 1000) }
+function hentikanJam() { if (detik) clearInterval(detik); detik = null }
+function terpakai() { return (Date.now() - sesi.mulai) / 1000 }
+function sisa() { return sesi.batas - terpakai() }
+function perbaruiJam() { const j = $('#jam'); if (j) j.textContent = sesi.mode === 'ujian' ? '⏱ ' + fmtWaktu(sisa()) : fmtWaktu(terpakai()) }
+
+// ------------------------------------------------------------ soal
+function tampilSoal() {
+  const { qs, i, mode } = sesi, q = qs[i], j = sesi.jawab[i];
+  const dijawab = sesi.jawab.filter(x => x != null).length;
+  const latihanSelesai = mode === 'latihan' && j != null;
+  const opsi = q.o.map((o, n) => {
+    let kls = '', skor = '';
+    if (latihanSelesai) {
+      if (q.t === 's') { kls = n === q.k ? 'benar' : (n === j ? 'pilih' : ''); skor = `<span class="skor">${q.s[n]}</span>` }
+      else kls = n === q.k ? 'benar' : (n === j ? 'salah' : '');
+    } else if (n === j) kls = 'pilih';
+    return `<button data-n="${n}" class="${kls}" ${latihanSelesai ? 'disabled' : ''}><span class="h">${HURUF[n]}</span><span class="x">${o}</span>${skor}</button>`
+  }).join('');
+  let umpan = '';
+  if (latihanSelesai) {
+    const p = poin(q, j);
+    const [kls, teks] = q.t === 's'
+      ? (p === Math.max(...q.s) ? ['ok', `Pilihan terbaik! Skor ${p}/5`] : [p >= 3 ? 'mid' : 'no', `Skor ${p}/5 — pilihan terbaik: ${HURUF[q.k]}`])
+      : (j === q.k ? ['ok', 'Benar! +5'] : ['no', `Kurang tepat. Jawaban: ${HURUF[q.k]}`]);
+    umpan = `<p class="umpan ${kls}">${teks}</p><div class="bahas">${q.p}${q.u ? `<p class="redup"><a href="${q.u}" target="_blank" rel="noopener">Lihat di sumber asli</a></p>` : ''}</div>`;
+  }
+  const akhir = i === qs.length - 1;
+  $('#app').innerHTML = `
+  <div class="bar"><div class="isi"><b>Soal ${i + 1}/${qs.length}</b> <span class="redup">· <span class="lencana">${q.paket.kat}</span>${q.paket.penyedia} — ${q.paket.judul} no. ${q.n}</span>
+    <div class="kemajuan"><div style="width:${100 * dijawab / qs.length}%"></div></div></div>
+    <span class="jam" id="jam"></span><button id="akhiri">Akhiri</button></div>
+  <div class="kartu soal">${q.q}<div class="opsi">${opsi}</div>${umpan}</div>
+  <div class="baris-tombol">
+    <button id="mundur" ${i === 0 ? 'disabled' : ''}>← Sebelumnya</button>
+    ${mode === 'latihan'
+      ? `<button class="utama" id="maju" ${j == null ? 'disabled' : ''}>${akhir ? 'Lihat hasil' : 'Berikutnya →'}</button>`
+      : (akhir ? `<button class="utama" id="selesai">Selesai &amp; nilai</button>` : `<button class="utama" id="maju">Berikutnya →</button>`)}
+  </div>
+  ${mode === 'ujian' ? `<div class="kisi">${qs.map((_, n) => `<button data-ke="${n}" class="${sesi.jawab[n] != null ? 'sudah' : ''} ${n === i ? 'kini' : ''}">${n + 1}</button>`).join('')}</div>` : ''}
+  <p class="kbd">Pintasan: tombol A–E untuk menjawab, → / Enter untuk lanjut, ← untuk kembali.</p>`;
+  perbaruiJam();
+  if (mode === 'latihan' && !detik) detik = setInterval(perbaruiJam, 1000);
+  document.querySelectorAll('.opsi button').forEach(b => b.onclick = () => jawab(+b.dataset.n));
+  document.querySelectorAll('.kisi button').forEach(b => b.onclick = () => pindah(+b.dataset.ke));
+  $('#mundur').onclick = () => pindah(i - 1);
+  const maju = $('#maju'); if (maju) maju.onclick = () => akhir ? selesai() : pindah(i + 1);
+  const sel = $('#selesai'); if (sel) sel.onclick = () => selesai();
+  $('#akhiri').onclick = () => selesai();
+  window.scrollTo(0, 0);
+}
+
+function jawab(n) {
+  if (sesi.mode === 'latihan' && sesi.jawab[sesi.i] != null) return;
+  sesi.jawab[sesi.i] = n;
+  if (sesi.mode === 'latihan') catatSalah(sesi.qs[sesi.i], n);
+  tampilSoal();
+}
+function pindah(i) { if (i >= 0 && i < sesi.qs.length) { sesi.i = i; tampilSoal() } }
+
+function catatSalah(q, j) {
+  const salah = simpanan.get(KUNCI_SALAH, {});
+  if (terbaik(q, j)) delete salah[q.id]; else salah[q.id] = 1;
+  simpanan.set(KUNCI_SALAH, salah);
+}
+
+// ------------------------------------------------------------ hasil
+function selesai() {
+  if (!sesi) return;
+  hentikanJam();
+  const { qs, jawab, mode } = sesi;
+  const durasi = Math.min(terpakai(), mode === 'ujian' ? sesi.batas : Infinity);
+  if (mode === 'ujian') qs.forEach((q, n) => catatSalah(q, jawab[n]));
+  const perKat = {};
+  let benar = 0, nilai = 0;
+  qs.forEach((q, n) => {
+    const k = perKat[q.paket.kat] ??= { jumlah: 0, benar: 0, nilai: 0, dijawab: 0 };
+    k.jumlah++; k.nilai += poin(q, jawab[n]); if (jawab[n] != null) k.dijawab++;
+    if (terbaik(q, jawab[n])) { k.benar++; benar++ }
+    nilai += poin(q, jawab[n]);
+  });
+  const maks = qs.length * 5;
+  const riwayat = simpanan.get(KUNCI_RIWAYAT, []);
+  riwayat.unshift({ tgl: new Date().toLocaleString('id-ID', { dateStyle: 'medium', timeStyle: 'short' }), mode, judul: sesi.judul,
+    paket: sesi.paket, benar, jumlah: qs.length, nilai, maks, durasi: Math.round(durasi) });
+  simpanan.set(KUNCI_RIWAYAT, riwayat.slice(0, 50));
+
+  const salahSesi = qs.filter((q, n) => !terbaik(q, jawab[n]));
+  $('#app').innerHTML = `
+  <h2>Hasil: ${sesi.judul}</h2>
+  <div class="ringkas">
+    <div class="kartu"><b>${benar}/${qs.length}</b>jawaban terbaik</div>
+    <div class="kartu"><b>${nilai}/${maks}</b>nilai</div>
+    <div class="kartu"><b>${fmtWaktu(durasi)}</b>waktu</div>
+  </div>
+  <div class="kartu">${Object.entries(perKat).map(([k, v]) =>
+    `<div><span class="lencana">${k}</span>${k === 'TKP' ? `nilai ${v.nilai}/${v.jumlah * 5} (${v.benar} pilihan terbaik)` : `${v.benar}/${v.jumlah} benar (nilai ${v.nilai})`}${v.dijawab < v.jumlah ? ` · ${v.jumlah - v.dijawab} tidak dijawab` : ''}</div>`).join('')}
+    <p class="redup">Nilai di sini hanya untuk latihan: benar TWK/TIU = 5, TKP = bobot pilihan 1–5 dari sumber soal. Bukan perkiraan nilai SKD resmi.</p></div>
+  <div class="baris-tombol">
+    ${salahSesi.length ? `<button class="utama" id="ulang">Ulangi ${salahSesi.length} soal yang belum tepat</button>` : ''}
+    <button id="menu">Kembali ke menu</button>
+  </div>
+  <h2>Pembahasan per soal</h2>
+  <div class="kartu">${qs.map((q, n) => {
+    const j = jawab[n], ok = terbaik(q, j);
+    const st = j == null ? '<span class="no">— tidak dijawab</span>' : ok ? '<span class="ok">✓</span>' : '<span class="no">✗</span>';
+    const rinci = q.t === 's' ? `jawabanmu ${j == null ? '-' : HURUF[j] + ' (skor ' + q.s[j] + ')'}, terbaik ${HURUF[q.k]}` : `jawabanmu ${j == null ? '-' : HURUF[j]}, kunci ${HURUF[q.k]}`;
+    return `<details class="hasil" ${ok ? '' : ''}><summary>${st} <b>${n + 1}.</b> <span class="lencana">${q.paket.kat}</span>${q.paket.judul} no. ${q.n} <span class="redup">— ${rinci}</span></summary>
+      <div class="soal">${q.q}<ol type="A">${q.o.map((o, m) => `<li class="${m === q.k ? 'ok' : (m === j ? 'no' : '')}">${o}${q.t === 's' ? ` <b>(${q.s[m]})</b>` : ''}</li>`).join('')}</ol></div>
+      <div class="bahas">${q.p}</div></details>`
+  }).join('')}</div>`;
+  const u = $('#ulang'); if (u) u.onclick = () => mulai(salahSesi, sesi.paket, 'Ulangan: ' + sesi.judul, { mode: sesi.mode, acak: false });
+  $('#menu').onclick = menu;
+  sesi.selesai = true;
+  window.scrollTo(0, 0);
+}
+
+document.addEventListener('keydown', e => {
+  if (!sesi || sesi.selesai || e.target.matches?.('input,textarea') || e.metaKey || e.ctrlKey || e.altKey) return;
+  const n = HURUF.indexOf(e.key.toUpperCase());
+  if (n >= 0 && n < sesi.qs[sesi.i].o.length) { jawab(n); return }
+  if (e.key === 'ArrowRight' || e.key === 'Enter') { const m = $('#maju') || $('#selesai'); if (m && !m.disabled) m.click() }
+  if (e.key === 'ArrowLeft') pindah(sesi.i - 1);
+});
+
+const awal = decodeURIComponent((location.hash.match(/set=([^&]+)/) || [])[1] || '');
+const paketAwal = BANK.sets.find(p => p.id === awal);
+if (paketAwal) mulai(paketAwal.qs, [paketAwal.id], paketAwal.judul, { mode: 'latihan', acak: false }); else menu();
+</script></body></html>
