@@ -1,0 +1,167 @@
+{
+  "provider": "jadiasn",
+  "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/profesionalisme/",
+  "checked_on": "2026-12-16",
+  "questions": [
+    {
+      "number": 1,
+      "source_id": "soal-1",
+      "question_html": "<div class=\"qs\">Kamu menerima dua tugas dengan tenggat yang sama dari dua atasan berbeda dan tidak mungkin menyelesaikan keduanya tepat waktu. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Mengerjakan keduanya sebisa mungkin meski hasilnya kurang</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mengerjakan tugas dari atasan yang jabatannya lebih tinggi</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Meminta kedua atasan menyepakati prioritas di antara tugasmu</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Meminta rekan mengerjakan salah satu tugas tersebut</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Mengerjakan tugas yang paling mudah terlebih dahulu</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 4, B = 3, C = 5, D = 2, E = 1. Jawaban terbaik: <b>C</b>.</p><p>Komunikasi terbuka tentang prioritas mencegah kegagalan kedua tugas.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/profesionalisme/#soal-1",
+      "fingerprint": "0d2c893864dc47e23f5f88ac4d25e14b8b8e40fb893385bfffe75f95f96b2fda"
+    },
+    {
+      "number": 2,
+      "source_id": "soal-2",
+      "question_html": "<div class=\"qs\">Hasil kerjamu dikritik pimpinan di depan rapat, dan menurutmu sebagian kritik itu kurang tepat. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Diam saja dan tidak menanggapi kritik tersebut</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menerima kritik, lalu membahasnya secara pribadi</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Memperbaiki semua bagian sesuai kritik meski kamu tidak setuju</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menjelaskan bagian yang keliru saat itu juga di dalam rapat</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Membicarakan kritik itu dengan rekan setelah rapat</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 2, B = 5, C = 4, D = 3, E = 1. Jawaban terbaik: <b>B</b>.</p><p>Menerima kritik lalu berdiskusi dengan data secara pribadi adalah sikap profesional.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/profesionalisme/#soal-2",
+      "fingerprint": "54d939b7880536cdc79d5002c86b47a200dc37a7a6ed00b350360974b83ba112"
+    },
+    {
+      "number": 3,
+      "source_id": "soal-3",
+      "question_html": "<div class=\"qs\">Kamu menyadari ada kesalahan pada laporan yang sudah dikirim ke instansi lain atas namamu. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Memperbaikinya pada laporan periode berikutnya</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mengirim ralat dan memberi tahu atasan</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Meminta kenalan di instansi itu mengganti berkasnya</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Membiarkan karena kesalahannya tergolong kecil</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menunggu instansi tersebut menanyakan kesalahannya</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 3, B = 5, C = 4, D = 1, E = 2. Jawaban terbaik: <b>B</b>.</p><p>Mengakui dan memperbaiki kesalahan secepatnya adalah bentuk akuntabilitas.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/profesionalisme/#soal-3",
+      "fingerprint": "0831104672969bbe1442f285897d76d1fa8352c4fe6aa54b0655574e1245b19a"
+    },
+    {
+      "number": 4,
+      "source_id": "soal-4",
+      "question_html": "<div class=\"qs\">Kamu ditempatkan di bagian yang tidak sesuai dengan latar belakang pendidikanmu. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Bekerja sebatas tugas yang diperintahkan atasan</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mengikuti pelatihan daring tentang bidang tugas barumu</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Mengajukan mutasi ke bagian yang sesuai pendidikanmu</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Mempelajari tugas baru dengan bimbingan senior</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menunggu penempatan ulang pada periode berikutnya</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 3, B = 4, C = 2, D = 5, E = 1. Jawaban terbaik: <b>D</b>.</p><p>ASN harus siap ditempatkan di mana saja dan terus meningkatkan kompetensi.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/profesionalisme/#soal-4",
+      "fingerprint": "4d69299f08a70e32231a9083426557c8039d97c2284ab88ede2ba68f4463856c"
+    },
+    {
+      "number": 5,
+      "source_id": "soal-5",
+      "question_html": "<div class=\"qs\">Atasan memberi target yang menurutmu tidak realistis dengan sumber daya yang ada. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Menerima target dan berusaha sebisa mungkin</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mengajak rekan satu tim menolak target tersebut</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menunjukkan rencana kerja dan kebutuhan sumber daya</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menerima target, lalu melaporkan capaian apa adanya</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menolak target karena tidak sesuai kemampuan tim</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 3, B = 1, C = 5, D = 4, E = 2. Jawaban terbaik: <b>C</b>.</p><p>Profesional berarti berkomitmen sekaligus jujur tentang kapasitas, disertai data dan solusi.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/profesionalisme/#soal-5",
+      "fingerprint": "48a03be269b34d2868d2523f97dbd437daec8351444945c0120a7214511f67ca"
+    },
+    {
+      "number": 6,
+      "source_id": "soal-6",
+      "question_html": "<div class=\"qs\">Saat bekerja dari rumah sesuai kebijakan kerja fleksibel, kamu tergoda mengurus keperluan pribadi pada jam kerja. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Bekerja sesuai jam kerja dan melaporkan capaian</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mengikuti pola kerja rekan lain yang juga bekerja dari rumah</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Mengurus keperluan pribadi bila tidak ada pesan dari atasan</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Mengganti waktu yang terpakai dengan bekerja di malam hari</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Mengurus keperluan pribadi asalkan tugas hari itu selesai</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 5, B = 2, C = 1, D = 4, E = 3. Jawaban terbaik: <b>A</b>.</p><p>Kerja fleksibel menuntut disiplin dan akuntabilitas atas jam kerja serta hasil kerja.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/profesionalisme/#soal-6",
+      "fingerprint": "0446a6275f24f64776e329ac9af5aa16b33439ee0b7c64a040cd4e67ae1c13fb"
+    },
+    {
+      "number": 7,
+      "source_id": "soal-7",
+      "question_html": "<div class=\"qs\">Kamu ditawari pekerjaan sampingan sebagai konsultan oleh perusahaan yang sering berurusan dengan unitmu. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Menolak karena berpotensi menimbulkan konflik kepentingan</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menerima karena pekerjaan dilakukan di luar jam kerja</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menerima dengan syarat tidak terlibat urusan perusahaan itu</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menerima tawaran tanpa memberi tahu siapa pun di kantor</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Meminta izin atasan dulu sebelum menerima tawaran itu</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 5, B = 2, C = 4, D = 1, E = 3. Jawaban terbaik: <b>A</b>.</p><p>Pekerjaan sampingan untuk pihak yang berkepentingan dengan unit kerja menimbulkan konflik kepentingan.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/profesionalisme/#soal-7",
+      "fingerprint": "2551e6016cf40b405b867e695c519904d366be4ce982cb83a7e33279ee26578f"
+    },
+    {
+      "number": 8,
+      "source_id": "soal-8",
+      "question_html": "<div class=\"qs\">Rekan senior sering melimpahkan pekerjaannya kepadamu sehingga tugasmu sendiri terbengkalai. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Melaporkan kebiasaannya langsung kepada atasan</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menyampaikan bahwa tugasmu perlu selesai dulu</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Mengerjakannya karena menghormati pegawai senior</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menolak setiap permintaan yang ia sampaikan</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Mengerjakan tugasnya di luar jam kerja</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 4, B = 5, C = 2, D = 3, E = 1. Jawaban terbaik: <b>B</b>.</p><p>Komunikasi asertif menjaga tanggung jawab utama tanpa merusak hubungan.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/profesionalisme/#soal-8",
+      "fingerprint": "82e295dcef3f55c4847c88c6d999816a6e943a75106e8324ac9df9ec635b36fd"
+    },
+    {
+      "number": 9,
+      "source_id": "soal-9",
+      "question_html": "<div class=\"qs\">Kamu baru dipromosikan dan kini memimpin rekan yang dulu setingkat. Sebagian dari mereka kurang menghargai arahanmu. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Membiarkan agar hubungan dengan rekan tetap terjaga</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Meminta atasan menegur rekan yang tidak mengikuti arahan</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Membangun komunikasi, menjelaskan tujuan, dan memberi contoh</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Bersikap tegas dan memberi sanksi sesuai aturan disiplin</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Mengerjakan sendiri tugas yang tidak mereka selesaikan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 2, B = 4, C = 5, D = 3, E = 1. Jawaban terbaik: <b>C</b>.</p><p>Kepemimpinan yang efektif dibangun melalui komunikasi dan keteladanan.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/profesionalisme/#soal-9",
+      "fingerprint": "4a0aa02a53a496cf296a1aa0eff9925d83b81acd63365b0728cf2ee74b76ea02"
+    },
+    {
+      "number": 10,
+      "source_id": "soal-10",
+      "question_html": "<div class=\"qs\">Jam kerja sudah berakhir, tetapi ada pekerjaan mendesak yang harus siap untuk layanan besok pagi. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pulang sesuai jam kerja</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Membawa pulang dokumen</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menyelesaikannya di kantor dan mengabari atasan</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Meminta rekan yang masih di kantor menyelesaikannya</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Mengerjakannya besok pagi sebelum layanan dibuka</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 1, B = 3, C = 5, D = 2, E = 4. Jawaban terbaik: <b>C</b>.</p><p>Tanggung jawab terhadap layanan diutamakan. Membawa dokumen dinas ke rumah berisiko bagi keamanan dokumen.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/profesionalisme/#soal-10",
+      "fingerprint": "95080019d916f13486e90ceb928aeaf9c3b9a55bc2b3a2050f50045a510159a5"
+    }
+  ]
+}

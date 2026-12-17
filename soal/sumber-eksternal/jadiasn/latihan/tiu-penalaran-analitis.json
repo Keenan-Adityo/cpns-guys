@@ -1,0 +1,167 @@
+{
+  "provider": "jadiasn",
+  "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-analitis/",
+  "checked_on": "2026-12-16",
+  "questions": [
+    {
+      "number": 1,
+      "source_id": "soal-1",
+      "question_html": "<div class=\"qs\">Enam pegawai, yaitu A, B, C, D, E, dan F, mempresentasikan laporan secara bergiliran dari urutan 1 sampai 6. C tampil sebelum A. B tampil tepat setelah D. E tidak tampil pertama maupun terakhir. F tampil di urutan ke-4. A tidak tampil tepat sebelum atau sesudah F. Jika D tampil pertama, siapa yang tampil terakhir?</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>C</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>E</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>F</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>A</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>B</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>D</b> (A).</p><p>D urutan 1, maka B urutan 2. F urutan 4. Sisa urutan 3, 5, 6 untuk A, C, E. A tidak boleh di 3 atau 5 karena bersebelahan dengan F, jadi A di urutan 6. E tidak boleh terakhir dan C harus sebelum A, sehingga susunan yang memenuhi adalah D, B, C/E, F, E/C, A. Yang terakhir pasti A.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-analitis/#soal-1",
+      "fingerprint": "19b2d33299eddeaeed01f5f8112b7292252d6ba8ffc1dc6718a952d99376e61a"
+    },
+    {
+      "number": 2,
+      "source_id": "soal-2",
+      "question_html": "<div class=\"qs\">Lima pegawai, yaitu Rina, Sari, Tono, Umar, dan Vino, mendapat jadwal piket Senin sampai Jumat, masing-masing satu hari. Tono tidak piket hari Senin maupun Jumat. Sari piket tepat sehari setelah Rina. Umar piket setelah Vino. Tono dan Umar piket pada hari yang berurutan. Vino tidak piket hari Senin. Siapa yang piket hari Rabu?</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Rina</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Sari</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Tono</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Umar</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Vino</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (Vino).</p><p>Vino tidak di Senin, dan Umar harus setelah Vino sekaligus bersebelahan dengan Tono. Pasangan Rina dan Sari membutuhkan dua hari berurutan. Satu-satunya susunan yang memenuhi adalah Rina (Senin), Sari (Selasa), Vino (Rabu), Tono (Kamis), dan Umar (Jumat).</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-analitis/#soal-2",
+      "fingerprint": "02f26292d8f641a2ab680d4cfa38f7e87613b1440db618160970f84b06ea40b3"
+    },
+    {
+      "number": 3,
+      "source_id": "soal-3",
+      "question_html": "<div class=\"qs\">P lebih tinggi dari Q. R lebih pendek dari Q. S lebih tinggi dari P. T bukan yang paling pendek, tetapi lebih pendek dari Q. Siapa yang tertinggi kedua?</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>S</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>T</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>P</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Q</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>R</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (P).</p><p>Dari syarat: S &gt; P &gt; Q. R dan T sama-sama lebih pendek dari Q, dan T bukan yang paling pendek, sehingga urutannya S, P, Q, T, R. Tertinggi kedua adalah P.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-analitis/#soal-3",
+      "fingerprint": "e05719bf0f5fd9ebe2b5f46305c65d5baec2ef735e0062c29da40a1671481c59"
+    },
+    {
+      "number": 4,
+      "source_id": "soal-4",
+      "question_html": "<div class=\"qs\">Lima bagian, yaitu Arsip, Keuangan, Kepegawaian, Umum, dan Perencanaan, menempati lantai 1 sampai 5. Arsip di lantai 1. Perencanaan berada di lantai yang lebih tinggi dari Keuangan. Kepegawaian tepat di atas atau tepat di bawah Keuangan. Umum tidak bersebelahan dengan Arsip dan tidak di lantai paling atas. Keuangan tidak di lantai 2. Kepegawaian berada di lantai ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>1</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>2</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>3</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>4</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>5</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (2).</p><p>Arsip lantai 1. Umum tidak di lantai 2 (bersebelahan dengan Arsip) dan tidak di lantai 5, jadi Umum di lantai 3 atau 4. Perencanaan harus di atas Keuangan, dan Keuangan tidak di lantai 2. Satu-satunya susunan yang memenuhi adalah Arsip (1), Kepegawaian (2), Keuangan (3), Umum (4), Perencanaan (5). Jadi Kepegawaian di lantai 2.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-analitis/#soal-4",
+      "fingerprint": "53a9466c121767b1165c5fa6e44297aa98c8bb2932e8be0883f5acba7a9525d5"
+    },
+    {
+      "number": 5,
+      "source_id": "soal-5",
+      "question_html": "<div class=\"qs\">Lima orang, yaitu G, H, I, J, dan K, duduk di kursi nomor 1 sampai 5. G duduk di kursi nomor 1. H dan I duduk bersebelahan. J duduk di kursi bernomor lebih besar daripada K. K tidak duduk di kursi nomor 2. Siapa saja yang mungkin duduk di kursi nomor 3?</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>I atau J</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>K saja</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>J atau K</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>H atau I saja</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>H, I, atau K</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>D</b> (H atau I saja).</p><p>K tidak di kursi 2 dan tidak di kursi 5 (karena J harus di kanannya). Bila K di kursi 3, sisa kursi 2, 4, dan 5 tidak menyediakan dua kursi berdampingan untuk H dan I sekaligus J di kanan K. Jadi K di kursi 4 dan J di kursi 5, sehingga H dan I menempati kursi 2 dan 3 dalam urutan mana pun.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-analitis/#soal-5",
+      "fingerprint": "338b31a2818d07ec873b0e3db830cd7fb40b2014e73f6e46c3eef9118862a5d5"
+    },
+    {
+      "number": 6,
+      "source_id": "soal-6",
+      "question_html": "<div class=\"qs\">Salah satu dari empat pegawai, yaitu Ari, Bima, Cici, dan Dewi, lupa mematikan proyektor ruang rapat. Ari berkata, \"Dewi yang lupa.\" Bima berkata, \"Dewi berbohong.\" Cici berkata, \"Bukan saya.\" Dewi berkata, \"Bima yang lupa.\" Jika hanya satu orang yang berkata benar, siapa yang lupa mematikan proyektor?</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Ari</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Bima</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Cici</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Dewi</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Tidak dapat ditentukan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (Cici).</p><p>Ucapan Bima dan Dewi saling bertentangan, sehingga tepat salah satunya benar. Karena hanya satu orang yang benar, ucapan Ari dan Cici harus salah. Ucapan Cici salah berarti Cici yang lupa. Periksa: Ari salah (bukan Dewi), Dewi salah (bukan Bima), dan Bima benar. Tepat satu yang benar.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-analitis/#soal-6",
+      "fingerprint": "d649af8072554cee0548535b0c9bb263d5da8af873acfe7e3287a86d9f1540a0"
+    },
+    {
+      "number": 7,
+      "source_id": "soal-7",
+      "question_html": "<div class=\"qs\">Tujuh berkas, yaitu K1 sampai K7, akan diproses satu per satu. K3 diproses sebelum K5. K5 diproses sebelum K1. K2 diproses setelah K1. K4 diproses paling awal. K6 dan K7 tidak boleh diproses berurutan. Jika K7 diproses di urutan ke-7, K6 paling lambat diproses di urutan ke ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>2</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>3</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>4</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>5</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>6</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>D</b> (5).</p><p>K4 di urutan 1 dan K7 di urutan 7, sehingga urutan 2 sampai 6 diisi K3, K5, K1, K2, dan K6. K6 tidak boleh di urutan 6 karena bersebelahan dengan K7. Bila K6 di urutan 5, susunan K4, K3, K5, K1, K6, K2, K7 memenuhi semua syarat. Jadi K6 paling lambat di urutan 5.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-analitis/#soal-7",
+      "fingerprint": "14ee1a6f2850e35f999aadf3636f11b34c8b411ab75169490d4c50bf59067b1e"
+    },
+    {
+      "number": 8,
+      "source_id": "soal-8",
+      "question_html": "<div class=\"qs\">Tabel berikut menunjukkan jarak jalan yang menghubungkan lima kantor, yaitu P, Q, R, S, dan T. Jalan hanya tersedia pada pasangan kantor yang tercantum.<div class=\"qtw\"><table class=\"qt\"><thead><tr><th>Ruas</th><th>P–Q</th><th>P–R</th><th>Q–R</th><th>Q–S</th><th>R–S</th><th>R–T</th><th>S–T</th></tr></thead><tbody><tr><td>Jarak (km)</td><td>4</td><td>7</td><td>2</td><td>6</td><td>3</td><td>8</td><td>2</td></tr></tbody></table></div>Panjang rute terpendek dari kantor P ke kantor T adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>10 km</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>11 km</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>12 km</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>13 km</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>14 km</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (11 km).</p><p>Bandingkan rute yang mungkin: P–R–S–T = 7 + 3 + 2 = 12 km, P–Q–S–T = 4 + 6 + 2 = 12 km, P–Q–R–T = 4 + 2 + 8 = 14 km, dan P–Q–R–S–T = 4 + 2 + 3 + 2 = 11 km. Rute terpendek 11 km.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-analitis/#soal-8",
+      "fingerprint": "6cf9e5094c94c7d67f0785e805859478f626472527b77e30545bad4f93eb4299"
+    },
+    {
+      "number": 9,
+      "source_id": "soal-9",
+      "question_html": "<div class=\"qs\">Enam orang, yaitu K, L, M, N, O, dan P, dibagi menjadi dua tim beranggotakan 3 orang. K dan L harus satu tim. M tidak boleh satu tim dengan K. N harus satu tim dengan M. Jika O satu tim dengan L, siapa anggota tim yang lain?</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>K, M, dan N</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>N, O, dan P</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>M, O, dan P</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>K, N, dan P</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>M, N, dan P</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (M, N, dan P).</p><p>K dan L satu tim, ditambah O, sehingga tim pertama K, L, O. M tidak boleh bersama K, jadi M di tim kedua bersama N dan P.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-analitis/#soal-9",
+      "fingerprint": "1f58a453672738fc8bd6e12405477df5cf822a69b643aa9ef65c76416ccfce36"
+    },
+    {
+      "number": 10,
+      "source_id": "soal-10",
+      "question_html": "<div class=\"qs\">Dalam sebuah lomba, Dimas finis di depan Eko tetapi di belakang Fajar. Gilang finis tepat di depan Hadi. Hadi finis di depan Fajar. Eko bukan yang terakhir. Iwan finis terakhir. Siapa yang finis ketiga?</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Dimas</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Eko</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Fajar</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Gilang</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Hadi</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (Fajar).</p><p>Gilang tepat di depan Hadi dan Hadi di depan Fajar. Fajar di depan Dimas, dan Dimas di depan Eko. Iwan terakhir. Urutannya Gilang, Hadi, Fajar, Dimas, Eko, Iwan. Yang ketiga adalah Fajar.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-analitis/#soal-10",
+      "fingerprint": "fc1e6a8a4762392686db609e7a7e2e1b0dddbec4c40253889b05ea13f74ab680"
+    }
+  ]
+}

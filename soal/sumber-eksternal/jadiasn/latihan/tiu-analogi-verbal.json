@@ -1,0 +1,167 @@
+{
+  "provider": "jadiasn",
+  "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/analogi-verbal/",
+  "checked_on": "2026-12-16",
+  "questions": [
+    {
+      "number": 1,
+      "source_id": "soal-1",
+      "question_html": "<div class=\"qs\">DOKTER : DIAGNOSIS = ... : ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Hakim : Vonis</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Petani : Cangkul</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Pengacara : Klien</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Guru : Sekolah</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Polisi : Pistol</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>A</b> (Hakim : Vonis).</p><p>Dokter menghasilkan diagnosis sebagai keputusan profesionalnya. Hakim menghasilkan vonis. Pilihan lain menunjukkan tempat, alat, atau pihak yang dilayani.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/analogi-verbal/#soal-1",
+      "fingerprint": "a9396b3f7c5e28f2ee54e43aa42a461a2a34c8726ee6b08b6c131d1c686fc31c"
+    },
+    {
+      "number": 2,
+      "source_id": "soal-2",
+      "question_html": "<div class=\"qs\">GURU : MURID : SEKOLAH = ... : ... : ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Petani : Sawah : Padi</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Penjual : Pasar : Pembeli</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Sopir : Bus : Terminal</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Pilot : Pesawat : Bandar udara</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Dokter : Pasien : Rumah sakit</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (Dokter : Pasien : Rumah sakit).</p><p>Guru melayani murid di sekolah (pelaku : yang dilayani : tempat). Dokter melayani pasien di rumah sakit. Urutan unsur pada pilihan lain tidak sama.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/analogi-verbal/#soal-2",
+      "fingerprint": "893371d091508045f8b19234be7c53904c60d27dcf11b764076381e4cd7d9bb3"
+    },
+    {
+      "number": 3,
+      "source_id": "soal-3",
+      "question_html": "<div class=\"qs\">HANGAT : PANAS = ... : ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Sejuk : Dingin</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Dingin : Es</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Panas : Api</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Tinggi : Rendah</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Kering : Basah</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>A</b> (Sejuk : Dingin).</p><p>Hangat adalah tingkat yang lebih rendah dari panas (gradasi). Sejuk adalah tingkat yang lebih rendah dari dingin. Kering : Basah dan Tinggi : Rendah adalah lawan kata.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/analogi-verbal/#soal-3",
+      "fingerprint": "2b5c4f65fe0eac8f8ba6b12688fc3308c616f3f211358d62adc9e5e67c741c2a"
+    },
+    {
+      "number": 4,
+      "source_id": "soal-4",
+      "question_html": "<div class=\"qs\">KABEL : LISTRIK = ... : ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Baterai : Energi</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Lampu : Cahaya</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Kertas : Tinta</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Tembaga : Logam</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Pipa : Air</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (Pipa : Air).</p><p>Kabel adalah saluran yang mengalirkan listrik. Pipa adalah saluran yang mengalirkan air. Lampu dan baterai menghasilkan atau menyimpan, bukan menyalurkan.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/analogi-verbal/#soal-4",
+      "fingerprint": "3c94e58dbd2ead52468191e7135c221275e768b8e51167adc1ef4ffa60765430"
+    },
+    {
+      "number": 5,
+      "source_id": "soal-5",
+      "question_html": "<div class=\"qs\">AUDIT : AUDITOR = ... : ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Inspeksi : Pengawasan</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Kurator : Museum</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Investor : Investasi</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Notaris : Akta</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Mediasi : Mediator</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (Mediasi : Mediator).</p><p>Audit adalah kegiatan, auditor pelakunya. Mediasi adalah kegiatan, mediator pelakunya. Investor : Investasi memiliki urutan terbalik (pelaku : kegiatan).</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/analogi-verbal/#soal-5",
+      "fingerprint": "1c3efca13291a1f4e3f8ee74e71df80ef1f6d2b7a688e735c038efc2cd3e9199"
+    },
+    {
+      "number": 6,
+      "source_id": "soal-6",
+      "question_html": "<div class=\"qs\">NISBI : MUTLAK = ... : ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Semu : Palsu</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Kendala : Hambatan</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Absah : Sah</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Fana : Abadi</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Lazim : Biasa</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>D</b> (Fana : Abadi).</p><p>Nisbi (relatif) berlawanan makna dengan mutlak. Fana (tidak kekal) berlawanan dengan abadi. Pilihan lain adalah pasangan sinonim.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/analogi-verbal/#soal-6",
+      "fingerprint": "56d87fd126f566ad7f5b9ac32684553350a9d4c8e72c0597804ed3ea1c9ca48c"
+    },
+    {
+      "number": 7,
+      "source_id": "soal-7",
+      "question_html": "<div class=\"qs\">BUSUR : ANAK PANAH = ... : ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Meriam : Benteng</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Senapan : Peluru</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Pedang : Sarung</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Tombak : Prajurit</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Perisai : Tameng</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (Senapan : Peluru).</p><p>Busur adalah alat pelontar anak panah. Senapan adalah alat pelontar peluru. Pedang : Sarung adalah benda dan wadahnya.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/analogi-verbal/#soal-7",
+      "fingerprint": "d6ac2935d74144327911c3eee4c9b73076710f6b56a8041fa55f12c51a920683"
+    },
+    {
+      "number": 8,
+      "source_id": "soal-8",
+      "question_html": "<div class=\"qs\">RABIES : ANJING = ... : ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Malaria : Nyamuk</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Kanker : Rokok</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Flu : Dingin</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Tifus : Bakteri</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Diare : Air</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>A</b> (Malaria : Nyamuk).</p><p>Anjing adalah hewan penular rabies. Nyamuk adalah hewan penular malaria. Bakteri adalah penyebab, bukan hewan penular, dan rokok adalah faktor risiko.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/analogi-verbal/#soal-8",
+      "fingerprint": "143afcafe15ab1c56291b8346955166ca9f97826b6b7825f63241be4c8e6c7dd"
+    },
+    {
+      "number": 9,
+      "source_id": "soal-9",
+      "question_html": "<div class=\"qs\">SKRIPSI : SARJANA = ... : ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Rektor : Universitas</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Kuliah : Kampus</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Tesis : Magister</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Ijazah : Wisuda</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Dosen : Mahasiswa</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (Tesis : Magister).</p><p>Skripsi adalah karya tulis akhir untuk meraih gelar sarjana. Tesis adalah karya tulis akhir untuk meraih gelar magister.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/analogi-verbal/#soal-9",
+      "fingerprint": "ea4bb39834f595506019557239a9f9cb537e6b2786ae9a2e4c1e68fa573f971e"
+    },
+    {
+      "number": 10,
+      "source_id": "soal-10",
+      "question_html": "<div class=\"qs\">HERBIVORA : RUMPUT = ... : ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Insektivora : Serangga</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pengurai : Bangkai</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Omnivora : Daging</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Mamalia : Susu induk</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Karnivora : Pemangsa</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>A</b> (Insektivora : Serangga).</p><p>Herbivora adalah hewan pemakan tumbuhan seperti rumput. Insektivora adalah hewan pemakan serangga. Omnivora memakan tumbuhan dan hewan, sehingga hubungannya tidak setara.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/analogi-verbal/#soal-10",
+      "fingerprint": "e79f806146fa82c5f10f560991754f38687628d77e15bb0801b12700a0187bbf"
+    }
+  ]
+}

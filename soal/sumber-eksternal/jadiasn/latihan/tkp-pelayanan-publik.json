@@ -1,0 +1,167 @@
+{
+  "provider": "jadiasn",
+  "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/pelayanan-publik/",
+  "checked_on": "2026-12-16",
+  "questions": [
+    {
+      "number": 1,
+      "source_id": "soal-1",
+      "question_html": "<div class=\"qs\">Aplikasi antrean daring kantormu gangguan sehingga warga yang sudah memesan nomor tidak tercatat. Banyak warga datang bersamaan dan mulai berebut. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Melayani warga sesuai urutan kedatangan</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mendahulukan warga lansia dan disabilitas, lalu sisanya sesuai kedatangan</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Melapor ke bagian TI dan meminta warga menunggu sistem kembali pulih</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Mencocokkan bukti pesanan di ponsel warga, lalu membuat antrean manual</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Membagikan nomor antrean baru dan meminta warga memesan ulang besok</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 3, B = 4, C = 2, D = 5, E = 1. Jawaban terbaik: <b>D</b>.</p><p>Bukti pesanan adalah dasar yang adil karena warga sudah memesan lebih dulu. Mendahulukan kelompok rentan baik, tetapi mengabaikan hak pemesan. Melayani sesuai kedatangan cepat, tetapi tidak adil bagi yang sudah memesan.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/pelayanan-publik/#soal-1",
+      "fingerprint": "43883bcec6f2837c32c1b003575f72aa61735b916964659c5da5fefa78453872"
+    },
+    {
+      "number": 2,
+      "source_id": "soal-2",
+      "question_html": "<div class=\"qs\">Seorang warga yang datang dari desa jauh ingin mengurus layanan, tetapi kurang satu dokumen pendukung. Ia memohon agar berkasnya tetap diterima. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Menerima berkas karena kasihan, lalu memprosesnya tanpa dokumen itu</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mencari aturan dokumen pengganti dan membantunya</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menolak berkas dengan sopan dan menjelaskan dokumen yang harus dibawa</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Meminta atasan memutuskan apakah berkas tersebut dapat diterima</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menerima berkas dan memintanya mengirim dokumen yang kurang lewat pos</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 1, B = 5, C = 2, D = 3, E = 4. Jawaban terbaik: <b>B</b>.</p><p>Mencari jalan keluar yang diatur, seperti dokumen pengganti atau unggah susulan, membantu warga tanpa melanggar prosedur. Memproses tanpa dokumen melanggar aturan.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/pelayanan-publik/#soal-2",
+      "fingerprint": "97b64c7abe8b6fc1591b207bc1ae42f451704a8cd01f204028b5063a4b45639d"
+    },
+    {
+      "number": 3,
+      "source_id": "soal-3",
+      "question_html": "<div class=\"qs\">Survei kepuasan menunjukkan warga bingung dengan informasi persyaratan di laman instansi. Laman tersebut dikelola unit lain. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Melaporkan hasil survei kepada atasan</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menjelaskan persyaratan secara lisan kepada setiap warga yang bertanya</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menunggu unit pengelola laman memperbaikinya pada pembaruan berikutnya</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Membuat lembar persyaratan versi unitmu dan menempelnya di loket</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Mengirim usulan perbaikan teks kepada pengelola laman</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 2, B = 3, C = 1, D = 4, E = 5. Jawaban terbaik: <b>E</b>.</p><p>Usulan konkret kepada pengelola memperbaiki sumber masalah untuk semua warga. Lembar di loket membantu, tetapi hanya menjangkau warga yang datang.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/pelayanan-publik/#soal-3",
+      "fingerprint": "e031711c871d7bd936a4f8a7cbe7a28439a262dbf3c3ebfc75de0532d5828972"
+    },
+    {
+      "number": 4,
+      "source_id": "soal-4",
+      "question_html": "<div class=\"qs\">Seorang warga penyandang disabilitas netra ingin mengurus layanan sendiri, padahal formulir hanya tersedia dalam bentuk cetak. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Memanggil rekan yang lebih senggang</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Memberikan formulir untuk dibawa pulang dan diisi bersama keluarganya</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Membacakan isian dan mengisinya atas persetujuannya</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Mengisikan formulir dengan cepat agar warga tidak menunggu terlalu lama</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Meminta warga datang kembali bersama keluarga yang dapat membantunya</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 4, B = 2, C = 5, D = 3, E = 1. Jawaban terbaik: <b>C</b>.</p><p>Membacakan dan meminta persetujuan menghormati kemandirian warga. Mengisikan dengan cepat membantu, tetapi warga tidak tahu isi formulirnya.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/pelayanan-publik/#soal-4",
+      "fingerprint": "9a73794c58caa16e8f370f4e3a76d18e5d4687a8e28a14b032a3331c6e29f9dc"
+    },
+    {
+      "number": 5,
+      "source_id": "soal-5",
+      "question_html": "<div class=\"qs\">Saat kamu melayani antrean panjang, pimpinan menelepon dan meminta data untuk rapat dalam 30 menit. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Melanjutkan layanan dan mengirim data setelah jam layanan berakhir</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Meminta pimpinan memakai data minggu lalu karena antrean masih panjang</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menyiapkan data sambil tetap melayani warga di loket secara bergantian</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menutup loket sebentar dan menyiapkan data yang diminta pimpinan</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Meminta rekan mengganti di loket, lalu menyiapkan data</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 1, B = 3, C = 4, D = 2, E = 5. Jawaban terbaik: <b>E</b>.</p><p>Pilihan terbaik tetap menjaga layanan berjalan sekaligus memenuhi kebutuhan organisasi. Bekerja bergantian berisiko menimbulkan kesalahan di kedua tugas.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/pelayanan-publik/#soal-5",
+      "fingerprint": "3ac3ef99047a5823c75bc358a7c167f555b51ecb6543b23d78a66fcd9f7e0809"
+    },
+    {
+      "number": 6,
+      "source_id": "soal-6",
+      "question_html": "<div class=\"qs\">Seorang warga merekam proses layanan dengan ponsel dan mengancam memviralkan videonya karena merasa dilayani lambat. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Meminta maaf dan menjanjikan berkasnya selesai hari itu juga</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Tetap melayani dan menjelaskan tahapan prosesnya</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Memanggil petugas keamanan</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Mendahulukan berkasnya</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Meminta warga menghentikan rekaman</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 4, B = 5, C = 3, D = 1, E = 2. Jawaban terbaik: <b>B</b>.</p><p>Layanan sesuai standar tidak perlu takut direkam. Penjelasan terbuka memberi kepastian. Mendahulukan berkas atau menjanjikan hal di luar standar tidak adil bagi warga lain.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/pelayanan-publik/#soal-6",
+      "fingerprint": "0ef7e1cc6b03786941384bee4d8525fe9ef647883bc4e443ecd981c887b856b6"
+    },
+    {
+      "number": 7,
+      "source_id": "soal-7",
+      "question_html": "<div class=\"qs\">Standar waktu layanan di unitmu sering terlampaui karena satu tahap verifikasi manual yang sebenarnya bisa diotomatisasi. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Menunggu instruksi perbaikan proses bisnis dari kantor pusat</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mengusulkan otomatisasi disertai data waktu proses</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Bekerja lembur setiap hari agar target waktu layanan tetap tercapai</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Meminta tambahan pegawai</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Melewati tahap verifikasi</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 2, B = 5, C = 3, D = 4, E = 1. Jawaban terbaik: <b>B</b>.</p><p>Usulan berbasis data menyelesaikan akar masalah. Tambahan pegawai dan lembur hanya mengatasi gejala, sedangkan melewati verifikasi melanggar prosedur.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/pelayanan-publik/#soal-7",
+      "fingerprint": "64684dcf767431466fda3ef2da00043a413b8e3a91d02f608c302101f05c1367"
+    },
+    {
+      "number": 8,
+      "source_id": "soal-8",
+      "question_html": "<div class=\"qs\">Seorang kenalan meminta kamu memberi tahu status berkas tetangganya yang sedang diproses di kantormu. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Menyarankan tetangganya mengecek sendiri melalui kanal resmi layanan</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Meminta kenalan membawa surat kuasa dari tetangganya terlebih dahulu</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Mengecek status dulu, lalu menilai apakah informasinya boleh disampaikan</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menjelaskan bahwa status hanya diberikan kepada pemohon atau kuasanya</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Memberi tahu status saja karena tidak menyangkut isi berkas</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 4, B = 3, C = 2, D = 5, E = 1. Jawaban terbaik: <b>D</b>.</p><p>Data layanan termasuk data pribadi. Menolak dengan menjelaskan aturannya adalah sikap paling tepat. Meminta surat kuasa juga sah, tetapi kurang tegas menjaga kerahasiaan sejak awal.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/pelayanan-publik/#soal-8",
+      "fingerprint": "601bbede8c34f1383eb8806b4552f1f76471d1b45b8a64cdc0b6b6219b4a3e52"
+    },
+    {
+      "number": 9,
+      "source_id": "soal-9",
+      "question_html": "<div class=\"qs\">Warga mengeluhkan rekanmu yang bersikap ketus. Kamu tahu rekan itu sedang menghadapi masalah keluarga. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Membiarkan karena kondisi rekanmu akan membaik dengan sendirinya</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menangani keperluan warga, lalu berbicara empat mata dengan rekanmu</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Melaporkan perilaku rekanmu kepada atasan agar diberi pembinaan</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menjelaskan kepada warga bahwa rekanmu sedang ada masalah keluarga</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menegur rekanmu saat itu juga agar warga melihat ada tindakan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 1, B = 5, C = 4, D = 2, E = 3. Jawaban terbaik: <b>B</b>.</p><p>Kepentingan warga diselesaikan lebih dulu, lalu rekan didekati secara empatik. Menceritakan masalah pribadi rekan kepada warga tidak etis.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/pelayanan-publik/#soal-9",
+      "fingerprint": "117832e8a5085b053f2ab8bd8b65a78fe05b591937cdea9edabd16d254736a37"
+    },
+    {
+      "number": 10,
+      "source_id": "soal-10",
+      "question_html": "<div class=\"qs\">Kantormu meluncurkan layanan digital, tetapi sebagian besar warga di wilayahmu masih datang langsung. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Menunggu warga terbiasa sendiri karena aplikasi sudah tersedia</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Membagikan brosur panduan aplikasi kepada setiap warga yang datang</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Membuka pojok layanan digital dengan petugas di ruang tunggu kantor</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Melayani di loket sambil mendampingi warga mencoba layanan digital</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Mewajibkan warga mendaftar daring sebelum boleh dilayani di loket</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 2, B = 3, C = 4, D = 5, E = 1. Jawaban terbaik: <b>D</b>.</p><p>Pendampingan langsung saat warga dilayani paling efektif. Pojok layanan digital juga baik, tetapi tidak semua warga mau mampir.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/pelayanan-publik/#soal-10",
+      "fingerprint": "237380f6d38d6acf712028c979ad01439692bb2fa4fa2159113068c034cf2bab"
+    }
+  ]
+}

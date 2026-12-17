@@ -1,0 +1,167 @@
+{
+  "provider": "jadiasn",
+  "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/pilar-negara/",
+  "checked_on": "2026-12-16",
+  "questions": [
+    {
+      "number": 1,
+      "source_id": "soal-1",
+      "question_html": "<div class=\"qs\">Jika jumlah anggota MPR periode 2024–2029 adalah 732 orang, sidang MPR untuk mengubah pasal-pasal UUD 1945 harus dihadiri sekurang-kurangnya ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>488 anggota</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>732 anggota</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>549 anggota</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>367 anggota</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>244 anggota</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>A</b> (488 anggota).</p><p>Pasal 37 ayat (3): sidang untuk mengubah UUD dihadiri sekurang-kurangnya 2/3 dari jumlah anggota MPR. 2/3 × 732 = 488. Usul perubahan cukup diajukan 1/3 anggota (244), dan putusan disetujui sekurang-kurangnya 50% ditambah satu anggota.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/pilar-negara/#soal-1",
+      "fingerprint": "e0a9311732c37f3cb2f131da32226735f66a378536f3420a137e4bedc55d31b7"
+    },
+    {
+      "number": 2,
+      "source_id": "soal-2",
+      "question_html": "<div class=\"qs\">Menurut Pasal 37 ayat (5) UUD 1945, hal yang tidak dapat dilakukan perubahan adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pembukaan UUD 1945</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Jumlah kementerian</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Bentuk NKRI</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Kewenangan MK</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Masa jabatan presiden</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (Bentuk NKRI).</p><p>Pasal 37 ayat (5) menyatakan bentuk NKRI tidak dapat dilakukan perubahan. Pembukaan juga disepakati tidak diubah, tetapi itu merupakan kesepakatan politik MPR, bukan bunyi Pasal 37 ayat (5).</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/pilar-negara/#soal-2",
+      "fingerprint": "7a766b858d30ff38fb324da7ffa1124ba7a6df58d80548137ead62b12395215c"
+    },
+    {
+      "number": 3,
+      "source_id": "soal-3",
+      "question_html": "<div class=\"qs\">Sebuah peraturan daerah kabupaten dinilai warga bertentangan dengan undang-undang karena membatasi kegiatan ibadah kelompok tertentu. Jalur hukum yang tepat untuk menguji peraturan daerah tersebut adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Gugatan ke Pengadilan Negeri</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Permohonan ke MPR</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Pengaduan ke Komisi Yudisial</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Uji materiil ke Mahkamah Konstitusi</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Uji materiil ke Mahkamah Agung</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (Uji materiil ke Mahkamah Agung).</p><p>Pasal 24A UUD 1945: Mahkamah Agung berwenang menguji peraturan di bawah undang-undang terhadap undang-undang. Mahkamah Konstitusi menguji undang-undang terhadap UUD.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/pilar-negara/#soal-3",
+      "fingerprint": "d26fff724ceb059eb2374b7f2046318fcfab4e3a217356cee2c7fe63551d3e5c"
+    },
+    {
+      "number": 4,
+      "source_id": "soal-4",
+      "question_html": "<div class=\"qs\">Berikut ini kewenangan Mahkamah Konstitusi menurut Pasal 24C UUD 1945, kecuali ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Memutus perselisihan hasil pemilu</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Memutus sengketa kewenangan lembaga negara</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menguji PP terhadap UU</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menguji UU terhadap UUD</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Memutus pembubaran partai politik</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (Menguji PP terhadap UU).</p><p>Menguji peraturan di bawah undang-undang, termasuk peraturan pemerintah, adalah wewenang Mahkamah Agung. Empat pilihan lainnya adalah wewenang MK.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/pilar-negara/#soal-4",
+      "fingerprint": "122a53edee64787e69f563ddb2d2ee41b60c50953d98a010a97496b0c6f0b980"
+    },
+    {
+      "number": 5,
+      "source_id": "soal-5",
+      "question_html": "<div class=\"qs\">Pemerintah daerah mengurangi anggaran pendidikan menjadi 12% dari APBD dengan alasan prioritas infrastruktur. Kebijakan ini bertentangan dengan ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pasal 33 ayat (3)</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pasal 31 ayat (4)</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Pasal 18 ayat (6)</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Pasal 28C ayat (1)</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Pasal 34 ayat (1)</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (Pasal 31 ayat (4)).</p><p>Pasal 31 ayat (4) mewajibkan negara memprioritaskan anggaran pendidikan sekurang-kurangnya 20% dari APBN serta APBD.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/pilar-negara/#soal-5",
+      "fingerprint": "218ecad3601f7d62e794149d4356ec1d13cdb9b0df20e55d1227b77f8622fc17"
+    },
+    {
+      "number": 6,
+      "source_id": "soal-6",
+      "question_html": "<div class=\"qs\">Pengesahan rumusan dasar negara pada 18 Agustus 1945 mengubah sila pertama Piagam Jakarta menjadi \"Ketuhanan Yang Maha Esa\". Nilai yang paling tercermin dari peristiwa tersebut adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Keputusan sepihak panitia tanpa melalui musyawarah</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Penolakan terhadap peran nilai agama dalam bernegara</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Kemenangan satu golongan atas golongan lainnya</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Mengutamakan persatuan di atas kepentingan kelompok</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Kompromi akibat tekanan dari pemerintah pendudukan Jepang</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>D</b> (Mengutamakan persatuan di atas kepentingan kelompok).</p><p>Perubahan dilakukan setelah musyawarah dengan para tokoh Islam agar wilayah dan golongan lain tetap bersatu dalam negara yang baru merdeka. Ini menunjukkan sikap mengutamakan persatuan.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/pilar-negara/#soal-6",
+      "fingerprint": "ed29bd0e15f40bafee6e7c3b5a76bf96dace45d0cdf5e073166c5c922c76ea10"
+    },
+    {
+      "number": 7,
+      "source_id": "soal-7",
+      "question_html": "<div class=\"qs\">Semboyan Bhinneka Tunggal Ika berasal dari kitab Sutasoma karya Mpu Tantular, dan kedudukannya dalam UUD 1945 diatur pada ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pasal 36</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pasal 36B</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Pasal 35</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Pasal 36C</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Pasal 36A</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (Pasal 36A).</p><p>Pasal 36A: lambang negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika. Pasal 35 mengatur bendera, Pasal 36 bahasa, dan Pasal 36B lagu kebangsaan.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/pilar-negara/#soal-7",
+      "fingerprint": "2bf76e1b26bc75bfffdef4fbadcd613241c90bb7c2fdf20ea9076f7a028ff2e2"
+    },
+    {
+      "number": 8,
+      "source_id": "soal-8",
+      "question_html": "<div class=\"qs\">Masyarakat adat di sebuah kabupaten menuntut pengakuan atas hutan adat mereka. Ketentuan UUD 1945 yang menjadi dasar pengakuan negara terhadap kesatuan masyarakat hukum adat beserta hak tradisionalnya adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pasal 18A ayat (2)</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pasal 18B ayat (2)</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Pasal 33 ayat (3)</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Pasal 18 ayat (1)</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Pasal 28H ayat (4)</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (Pasal 18B ayat (2)).</p><p>Pasal 18B ayat (2) menyatakan negara mengakui dan menghormati kesatuan masyarakat hukum adat beserta hak tradisionalnya sepanjang masih hidup dan sesuai prinsip NKRI.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/pilar-negara/#soal-8",
+      "fingerprint": "764087a4246611100903ff4c1c35116d022d2def7a5141d816836a549326ccd4"
+    },
+    {
+      "number": 9,
+      "source_id": "soal-9",
+      "question_html": "<div class=\"qs\">Pembatasan kegiatan masyarakat saat wabah penyakit dapat dibenarkan secara konstitusional selama ditetapkan dengan undang-undang dan bertujuan menghormati hak orang lain serta ketertiban umum. Dasar konstitusionalnya adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pasal 34 ayat (3)</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pasal 28A</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Pasal 28E ayat (3)</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Pasal 28J ayat (2)</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Pasal 28I ayat (1)</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>D</b> (Pasal 28J ayat (2)).</p><p>Pasal 28J ayat (2) mengatur bahwa dalam menjalankan hak dan kebebasannya, setiap orang wajib tunduk pada pembatasan yang ditetapkan dengan undang-undang demi menghormati hak orang lain, moral, nilai agama, keamanan, dan ketertiban umum.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/pilar-negara/#soal-9",
+      "fingerprint": "6bf6b174fe214bfde3984a18e19389e3a002ae9ba4c3e0cc0cac7c41e52b81b9"
+    },
+    {
+      "number": 10,
+      "source_id": "soal-10",
+      "question_html": "<div class=\"qs\">Rapat warga gagal mencapai mufakat setelah musyawarah panjang, lalu keputusan diambil melalui pemungutan suara dan semua pihak menerima hasilnya. Penilaian yang tepat terhadap proses tersebut berdasarkan sila keempat Pancasila adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Bertentangan, karena suara terbanyak mengabaikan pihak minoritas</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Bertentangan, karena keputusan musyawarah harus selalu mufakat</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Sesuai, karena voting sah bila mufakat tidak tercapai</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Sesuai, karena voting lebih cepat sehingga musyawarah tidak perlu</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Tidak berkaitan, karena sila keempat hanya mengatur lembaga negara</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (Sesuai, karena voting sah bila mufakat tidak tercapai).</p><p>Musyawarah mufakat diutamakan, tetapi pemungutan suara sah ditempuh bila mufakat tidak tercapai. Yang penting, keputusan diterima dan dilaksanakan dengan penuh tanggung jawab.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/pilar-negara/#soal-10",
+      "fingerprint": "5426194ab05f0fc8995913060ad11b8898bf61e1d63843aa6d4f743cf6634ddc"
+    }
+  ]
+}

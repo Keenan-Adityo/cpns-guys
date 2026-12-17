@@ -2,6 +2,14 @@
 
 Pemeriksaan sumber: 16 Desember 2026. Alfaiz dan Viracun ditambahkan atas saran pengguna. Daftar ini membantu memilih sumber berdasarkan kebutuhan; bukan pemeringkatan mutu atau jaminan kelulusan.
 
+## Arsip soal dan materi offline
+
+[Katalog lengkap](soal/sumber-eksternal/KATALOG.md) berisi tautan 528 butir soal dalam arsip eksternal: JadiASN 400, AYOCPNS 87, Alfaiz 28, dan Viracun 13. Jumlah tersebut belum menghapus kemiripan antarartikel/paket; versi PDF/HTML/Markdown dari materi yang sama tidak dihitung ulang.
+
+Tambahan koleksi mencakup 24 paket latihan JadiASN per topik, tiga PDF asli JadiASN, materi induktif, pembahasan publik AYOCPNS, artikel latihan 2023, serta gambar kanal Alfaiz/Viracun. HTML offline mempertahankan diagram; PDF tersedia untuk dibaca/cetak. Status masing-masing sumber tercatat dalam manifest.
+
+Dokumen resmi yang sudah diunduh: [KepmenPANRB 674/2026](soal/sumber-eksternal/resmi/pdf/kepmenpanrb-674-2026.pdf) dan [materi pokok SKB CAT 2024 dari BKN](soal/sumber-eksternal/resmi/pdf/materi-pokok-skb-cat-cpns-2024.pdf). Dokumen SKB 2024 adalah referensi periode tersebut, bukan ketentuan otomatis untuk periode berikutnya.
+
 ## Sumber resmi
 
 | Sumber | Lokasi/akses | Kegunaan |
@@ -38,7 +46,11 @@ Kanal publik penyedia mencantumkan tryout, kelas Zoom/YouTube privat, modul, dan
 
 Mulai dengan materi ini jika ingin menguji fondasi perbandingan. Modul 2024 ini bukan bukti kisi-kisi terbaru atau prediksi soal yang akan keluar.
 
+Tambahan: [17 soal bergambar dari kanal Alfaiz](soal/sumber-eksternal/alfaiz/soal-gambar-telegram/kumpulan-soal.pdf), dengan metadata setiap postingan. Kunci tidak diambil dari persentase polling.
+
 ## Viracun
+
+Arsip lokal baru: [13 soal bergambar PDF](soal/sumber-eksternal/viracun/soal-gambar-telegram/kumpulan-soal.pdf) dan [HTML offline](soal/sumber-eksternal/viracun/soal-gambar-telegram/kumpulan-soal.html). Ini berbeda dari PDF Telegram perbandingan yang masih belum tersimpan di bawah.
 
 - Situs: https://viracun.id/
 - Kanal YouTube: https://www.youtube.com/@VIRACUN
@@ -72,6 +84,8 @@ Istilah “FR”, “prediksi”, atau klaim kemiripan pada judul penyedia adala
 
 ## AYOCPNS
 
+Arsip lokal: [15 soal TIU](soal/sumber-eksternal/ayocpns/latihan/tiu-pembahasan-publik.pdf), [11 soal TWK](soal/sumber-eksternal/ayocpns/latihan/twk-pembahasan-publik.pdf), dan [11 soal TKP](soal/sumber-eksternal/ayocpns/latihan/tkp-pembahasan-publik.pdf), beserta pembahasan asli penyedia. Lima artikel latihan tambahan tahun 2023 ada di katalog. Modul PDF dalam area akun/komunitas belum diambil; halaman komunitas mensyaratkan akun untuk mendapatkan tautan pribadi.
+
 - Situs: https://ayocpns.com/
 - Kanal video: https://www.youtube.com/@ayocpns
 - Fasilitas yang ditampilkan situs: materi TWK/TIU/TKP, latihan, tryout CAT, pemantauan skor, serta kelas langsung dan rekaman sesuai paket.
@@ -79,6 +93,8 @@ Istilah “FR”, “prediksi”, atau klaim kemiripan pada judul penyedia adala
 - Cocok untuk dipertimbangkan bila ingin latihan mandiri dan memantau perkembangan nilai.
 
 ## JadiASN
+
+Arsip lokal: [PDF asli TWK](soal/sumber-eksternal/jadiasn/pdf/latihan-twk.pdf), [TIU](soal/sumber-eksternal/jadiasn/pdf/latihan-tiu.pdf), [TKP](soal/sumber-eksternal/jadiasn/pdf/latihan-tkp.pdf), 24 paket per topik, serta materi [penalaran induktif dan 50 soal](soal/sumber-eksternal/jadiasn/materi/penalaran-induktif-cpns.pdf). Rangkuman dan kisi-kisi dari penyedia tersedia di katalog; redaksi sumber dipertahankan.
 
 - Situs: https://jadiasn.id/
 - Aplikasi web: https://app.jadiasn.id/

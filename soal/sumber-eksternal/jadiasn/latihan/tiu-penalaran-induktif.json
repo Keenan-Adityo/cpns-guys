@@ -1,0 +1,167 @@
+{
+  "provider": "jadiasn",
+  "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-induktif/",
+  "checked_on": "2026-12-16",
+  "questions": [
+    {
+      "number": 1,
+      "source_id": "soal-1",
+      "question_html": "<div class=\"qs\">Di lima kantor pelayanan, waktu tunggu rata-rata turun setelah sistem antrean daring diterapkan. Di kantor keenam, sistem yang sama diterapkan, tetapi jaringan internetnya sering terputus, dan waktu tunggu tidak berubah.<br/>Kesimpulan yang paling mungkin benar adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Waktu tunggu di kantor pelayanan hanya ditentukan oleh jumlah petugas</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Semua kantor sebaiknya menghentikan penggunaan sistem antrean daring</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Pegawai di kantor keenam kurang disiplin dibandingkan kantor lainnya</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Sistem antrean daring efektif bila didukung jaringan yang stabil</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Sistem antrean daring tidak berpengaruh pada lamanya waktu tunggu</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>D</b> (Sistem antrean daring efektif bila didukung jaringan yang stabil).</p><p>Waktu tunggu turun di lima kantor yang menerapkan sistem daring, sedangkan satu-satunya kantor yang tidak mengalami penurunan memiliki gangguan jaringan. Pola ini paling kuat mendukung bahwa sistem daring efektif jika jaringannya stabil. Pilihan lain tidak didukung data atau terlalu jauh dari pengamatan.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-induktif/#soal-1",
+      "fingerprint": "6512e0fc95d6c9e433ecc24fffd9adc714fcaa518e6f54acefa46f51414f7867"
+    },
+    {
+      "number": 2,
+      "source_id": "soal-2",
+      "question_html": "<div class=\"qs\">Jumlah akun yang dibuat di sebuah portal pada hari pertama sampai keempat berturut-turut 12.000, 18.000, 27.000, dan 40.500.<br/>Jika tren tersebut berlanjut, perkiraan jumlah akun yang dibuat pada hari kelima adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>67.500</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>60.750</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>54.000</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>81.000</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>58.500</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (60.750).</p><p>Setiap hari jumlahnya 1,5 kali hari sebelumnya: 12.000 × 1,5 = 18.000, 18.000 × 1,5 = 27.000, dan 27.000 × 1,5 = 40.500. Hari kelima diperkirakan 40.500 × 1,5 = 60.750.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-induktif/#soal-2",
+      "fingerprint": "471fba7b74aa8725bb389411954fa12d74f88a34eefda47f9f5df130c0f2be67"
+    },
+    {
+      "number": 3,
+      "source_id": "soal-3",
+      "question_html": "<div class=\"qs\">Survei kepuasan dilakukan pada 20 pengunjung yang datang Senin pagi ke sebuah kantor kecamatan. Hasilnya, 18 orang menyatakan puas.<br/>Generalisasi yang paling dapat dipertanggungjawabkan adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Layanan kantor kecamatan tersebut memuaskan pada setiap hari kerja</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pelayanan publik di seluruh kecamatan sudah berjalan dengan baik</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Sembilan puluh persen warga kabupaten puas dengan layanan kecamatan</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Sebagian besar responden Senin pagi di kantor itu merasa puas</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Hampir seluruh warga kecamatan tersebut puas dengan layanan pemerintah</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>D</b> (Sebagian besar responden Senin pagi di kantor itu merasa puas).</p><p>Sampelnya hanya 20 pengunjung pada Senin pagi di satu kantor. Generalisasi yang bertanggung jawab tidak boleh melampaui cakupan sampel tersebut. Pilihan lain memperluas kesimpulan ke hari lain, ke seluruh warga, atau ke wilayah yang tidak disurvei.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-induktif/#soal-3",
+      "fingerprint": "e88d0e0b26597f6b4b063326f2542d4ccc0621476fe865e357ec0ee934c56e49"
+    },
+    {
+      "number": 4,
+      "source_id": "soal-4",
+      "question_html": "<div class=\"qs\">Tiga desa yang memiliki BUMDes aktif mengalami kenaikan pendapatan asli desa dalam dua tahun setelah BUMDes berjalan. Desa D baru saja membentuk BUMDes aktif, dan kondisi wilayah serta penduduknya serupa dengan ketiga desa tersebut.<br/>Perkiraan yang paling mungkin benar adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pendapatan asli Desa D akan turun karena membutuhkan modal awal</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pendapatan asli Desa D berpeluang naik dalam dua tahun ke depan</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Pendapatan asli Desa D tidak berubah karena BUMDes-nya masih baru</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>BUMDes hanya dapat berhasil di tiga desa yang telah diamati itu</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Pendapatan asli Desa D pasti naik dua kali lipat dalam setahun</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (Pendapatan asli Desa D berpeluang naik dalam dua tahun ke depan).</p><p>Ini adalah penalaran analogi induktif: desa yang kondisinya serupa cenderung menunjukkan hasil serupa. Kesimpulan yang tepat bersifat peluang, bukan kepastian. Pilihan \"pasti naik dua kali lipat\" terlalu kuat, sedangkan pilihan lain bertentangan dengan pola data.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-induktif/#soal-4",
+      "fingerprint": "375ee95b2c03d9f9285172a49fc3acc9861f3d25a3151b1c010811fade86b31c"
+    },
+    {
+      "number": 5,
+      "source_id": "soal-5",
+      "question_html": "<div class=\"qs\">Pegawai yang mengikuti pelatihan penulisan laporan memiliki tingkat revisi laporan 10%, sedangkan pegawai yang tidak mengikuti pelatihan memiliki tingkat revisi 35%. Kedua kelompok memiliki masa kerja, jabatan, dan beban kerja yang setara.<br/>Kesimpulan yang paling mungkin benar adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pegawai yang tidak mengikuti pelatihan kurang bersungguh-sungguh</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Beban kerja yang tinggi menyebabkan laporan harus sering direvisi</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Pelatihan tersebut berkontribusi menurunkan tingkat revisi laporan</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Pelatihan menjamin setiap laporan selesai tanpa perlu direvisi</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Masa kerja menjadi penentu utama tingkat revisi sebuah laporan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (Pelatihan tersebut berkontribusi menurunkan tingkat revisi laporan).</p><p>Faktor lain (masa kerja, jabatan, beban kerja) setara, sehingga perbedaan yang tersisa adalah keikutsertaan pelatihan. Kesimpulan paling kuat adalah pelatihan berkontribusi menurunkan revisi. Pelatihan tidak \"menjamin\" tanpa revisi karena masih ada 10% laporan yang direvisi.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-induktif/#soal-5",
+      "fingerprint": "b32afe4c59bd77f1382be9b1cfbf8dff9d510ed9d4bded5bf7f60ffe45649464"
+    },
+    {
+      "number": 6,
+      "source_id": "soal-6",
+      "question_html": "<div class=\"qs\">Sebuah dinas menyimpulkan bahwa pemasangan CCTV menurunkan pelanggaran parkir, karena jumlah pelanggaran turun 40% pada bulan setelah CCTV dipasang.<br/>Informasi manakah yang paling melemahkan kesimpulan tersebut?</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Petugas memantau rekaman CCTV secara rutin setiap harinya</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pelanggaran parkir paling sering terjadi pada jam sibuk kantor</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Pada bulan yang sama, denda parkir dinaikkan tiga kali lipat</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>CCTV dipasang di dua belas titik yang paling rawan pelanggaran</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Harga pemasangan CCTV ternyata lebih murah dari perkiraan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (Pada bulan yang sama, denda parkir dinaikkan tiga kali lipat).</p><p>Kenaikan denda pada waktu yang sama adalah penjelasan lain yang dapat menurunkan pelanggaran. Akibatnya, penurunan 40% belum tentu disebabkan oleh CCTV. Pemantauan rutin justru memperkuat kesimpulan, sedangkan pilihan lain tidak berkaitan dengan sebab penurunan.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-induktif/#soal-6",
+      "fingerprint": "8c1628bdf1625e2355b0d01f2577b34f129433df05da1312e99f3e0ac318e653"
+    },
+    {
+      "number": 7,
+      "source_id": "soal-7",
+      "question_html": "<div class=\"qs\">Seorang peneliti menduga bahwa membaca buku sebelum tidur meningkatkan kualitas tidur, karena peserta yang membaca buku sebelum tidur rata-rata tidur lebih nyenyak.<br/>Pernyataan manakah yang paling memperkuat dugaan tersebut?</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Peserta yang sama tidur lebih nyenyak pada malam ketika mereka membaca</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Peserta yang membaca buku rata-rata berusia lebih muda dari yang lain</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Peserta yang membaca buku juga lebih jarang minum kopi pada malam hari</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Membaca buku sebelum tidur dapat menambah wawasan dan kosakata</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Sebagian besar peserta lebih menyukai buku fiksi daripada nonfiksi</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>A</b> (Peserta yang sama tidur lebih nyenyak pada malam ketika mereka membaca).</p><p>Membandingkan orang yang sama pada malam membaca dan malam tidak membaca menghilangkan pengaruh perbedaan antarorang. Usia yang lebih muda dan kebiasaan jarang minum kopi justru menjadi penjelasan lain yang melemahkan dugaan.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-induktif/#soal-7",
+      "fingerprint": "a65b0bd396f3449d46563b664664817bfd6ed4ce7ee6a4a153f34c86b2071186"
+    },
+    {
+      "number": 8,
+      "source_id": "soal-8",
+      "question_html": "<div class=\"qs\">Dalam sepuluh rapat terakhir, setiap rapat yang dimulai lebih dari 15 menit terlambat selalu berakhir melewati jadwal. Rapat yang dimulai tepat waktu selalu selesai sesuai jadwal. Rapat hari ini dimulai 20 menit terlambat dengan agenda dan peserta yang sama.<br/>Perkiraan yang paling mungkin benar adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Waktu mulai rapat tidak berkaitan dengan waktu selesainya</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Rapat hari ini pasti dibatalkan karena peserta tidak lengkap</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Rapat hari ini akan selesai lebih cepat dari jadwal semula</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Rapat hari ini kemungkinan besar berakhir melewati jadwal</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Rapat hari ini selesai tepat waktu karena pesertanya sama</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>D</b> (Rapat hari ini kemungkinan besar berakhir melewati jadwal).</p><p>Pola dari sepuluh rapat menunjukkan keterlambatan lebih dari 15 menit selalu diikuti rapat yang melewati jadwal. Rapat hari ini memenuhi kondisi tersebut, sehingga perkiraan paling kuat adalah rapat berakhir melewati jadwal. Kata \"kemungkinan besar\" tepat karena kesimpulan induktif tidak pasti.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-induktif/#soal-8",
+      "fingerprint": "a4ff4479d679712f6b3ceb01728be19c8867791b2aa454c8d43a38eb1f34d284"
+    },
+    {
+      "number": 9,
+      "source_id": "soal-9",
+      "question_html": "<div class=\"qs\">Untuk mengetahui minat baca warga kota, petugas membagikan kuesioner kepada pengunjung perpustakaan kota. Hasilnya, 85% responden membaca lebih dari lima buku setiap bulan.<br/>Penilaian yang paling tepat terhadap kesimpulan \"minat baca warga kota tinggi\" adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Kesimpulan itu lemah karena respondennya tidak mewakili warga kota</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Kesimpulan itu kuat karena dilakukan oleh petugas resmi kota</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Kesimpulan itu lemah karena kuesionernya tidak memakai aplikasi</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Kesimpulan itu tidak dapat dinilai tanpa mengetahui nama responden</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Kesimpulan itu kuat karena persentasenya sudah di atas 80%</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>A</b> (Kesimpulan itu lemah karena respondennya tidak mewakili warga kota).</p><p>Pengunjung perpustakaan cenderung sudah gemar membaca, sehingga sampel tersebut bias dan tidak mewakili seluruh warga kota. Besarnya persentase tidak membuat generalisasi kuat jika sampelnya tidak representatif.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-induktif/#soal-9",
+      "fingerprint": "3d7d057de0d3c2315268fcc72301014189ae80487e7b58a6eae0ed9198048c82"
+    },
+    {
+      "number": 10,
+      "source_id": "soal-10",
+      "question_html": "<div class=\"qs\">Sebuah dinas menyimpulkan bahwa pelatihan layanan prima meningkatkan kepuasan masyarakat, karena skor kepuasan naik dari 78 menjadi 86 setelah seluruh petugas loket dilatih pada bulan Juli.<br/>Informasi manakah yang paling memperlemah kesimpulan tersebut?</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Dinas lain yang mengadakan pelatihan serupa juga mengalami kenaikan</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Petugas loket menilai materi pelatihan mudah dipahami dan berguna</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Pelatihan diikuti seluruh petugas loket selama tiga hari penuh</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Survei sebelum dan sesudah pelatihan memakai kuesioner yang sama</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Pada bulan yang sama, jumlah loket ditambah dari 3 menjadi 6</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (Pada bulan yang sama, jumlah loket ditambah dari 3 menjadi 6).</p><p>Penambahan loket pada waktu yang sama adalah penjelasan lain yang dapat menaikkan kepuasan, misalnya karena antrean lebih singkat. Informasi ini memperlemah dugaan bahwa pelatihan menjadi penyebabnya. Pilihan C dan D justru memperkuat kesimpulan, sedangkan B dan E tidak menguji hubungan sebab akibat.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-induktif/#soal-10",
+      "fingerprint": "a3e30e5196ffb2374b428223d7ab9e1b6ee821c90375b50fc725855eec015785"
+    }
+  ]
+}

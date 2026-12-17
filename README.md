@@ -11,10 +11,18 @@ Disusun: 16 Desember 2026. Rencana awal: 8 minggu, sekitar 90 menit sehari, dise
 
 ## Soal dari sumber eksternal
 
-Folder: [soal/sumber-eksternal/](soal/sumber-eksternal/README.md). Saat ini ada **11 soal dari Alfaiz**; tautan berkas Viracun tersedia, tetapi PDF-nya belum tersimpan lokal.
+Folder: [soal/sumber-eksternal/](soal/sumber-eksternal/README.md). Buka [katalog lengkap soal dan materi](soal/sumber-eksternal/KATALOG.md) untuk **528 butir dalam arsip**: JadiASN 400, AYOCPNS 87, Alfaiz 28, dan Viracun 13. Jumlah ini mencakup 11 soal Alfaiz sebelumnya dan belum menghapus kemiripan antarartikel/paket; versi file yang sama tidak dihitung ulang.
+
+Tersedia PDF, HTML offline, dan arsip teks. Tambahan ini seluruhnya dari sumber eksternal. Paket 30 soal buatan AI tetap terpisah di bagian berikutnya.
 
 | Berkas | Isi |
 | --- | --- |
+| [JadiASN: 30 soal TWK PDF](soal/sumber-eksternal/jadiasn/pdf/latihan-twk.pdf) | PDF asli penyedia dengan pembahasan; 31 halaman |
+| [JadiASN: 35 soal TIU PDF](soal/sumber-eksternal/jadiasn/pdf/latihan-tiu.pdf) | PDF asli penyedia dengan pembahasan dan gambar; 41 halaman |
+| [JadiASN: 45 soal TKP PDF](soal/sumber-eksternal/jadiasn/pdf/latihan-tkp.pdf) | PDF asli penyedia dengan pembahasan; 48 halaman |
+| [AYOCPNS: 15 soal TIU PDF](soal/sumber-eksternal/ayocpns/latihan/tiu-pembahasan-publik.pdf) | Ekspor halaman pembahasan publik; redaksi dan pembahasan dari AYOCPNS |
+| [Alfaiz: 17 soal bergambar PDF](soal/sumber-eksternal/alfaiz/soal-gambar-telegram/kumpulan-soal.pdf) | Gambar dari kanal publik; kunci tidak disimpulkan dari polling |
+| [Viracun: 13 soal bergambar PDF](soal/sumber-eksternal/viracun/soal-gambar-telegram/kumpulan-soal.pdf) | Gambar dari kanal publik; berbeda dari PDF Telegram yang masih belum terunduh |
 | [Alfaiz: modul asli PDF](soal/sumber-eksternal/alfaiz/alfaiz-skd-2024-part-25.pdf) | Unduhan dari tautan publik yang dibagikan akun Privat Al Faiz; 9 halaman, 11 soal TIU di halaman 8–9 |
 | [Alfaiz: halaman soal saja PDF](soal/sumber-eksternal/alfaiz/alfaiz-latihan-perbandingan-11-soal.pdf) | Salinan halaman 8–9 dari modul asli, tanpa perubahan isi; soal yang sama dengan modul di atas |
 

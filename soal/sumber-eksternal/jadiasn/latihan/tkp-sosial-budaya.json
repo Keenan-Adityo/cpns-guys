@@ -1,0 +1,167 @@
+{
+  "provider": "jadiasn",
+  "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/sosial-budaya/",
+  "checked_on": "2026-12-16",
+  "questions": [
+    {
+      "number": 1,
+      "source_id": "soal-1",
+      "question_html": "<div class=\"qs\">Kamu ditempatkan di daerah yang adatnya sangat berbeda dari daerah asalmu. Warga sering mengundangmu ke acara adat di luar jam kerja. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Hadir, tetapi tidak mengikuti tata cara yang tidak kamu pahami</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Hadir bila sempat dan mempelajari tata cara adat setempat</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menolak dengan sopan</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Mengirim bingkisan sebagai pengganti kehadiran di acara</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Hadir bila diundang pimpinan, selebihnya mengirim ucapan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 2, B = 5, C = 1, D = 4, E = 3. Jawaban terbaik: <b>B</b>.</p><p>Hadir dan menghormati adat membangun kepercayaan warga, yang memperlancar tugas.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/sosial-budaya/#soal-1",
+      "fingerprint": "9da2012eeaa3c47e97b19bb8a817184e0df1d6ef447165d5b517f20addfddcb9"
+    },
+    {
+      "number": 2,
+      "source_id": "soal-2",
+      "question_html": "<div class=\"qs\">Dalam rapat, rekan dari suku tertentu dijadikan bahan candaan oleh peserta lain. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Menghibur rekan tersebut secara pribadi setelah rapat selesai</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mengalihkan ke agenda dan menegurnya setelah rapat</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Mencatat kejadian itu</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menegur peserta yang bercanda di depan semua peserta rapat</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Tersenyum seadanya</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 4, B = 5, C = 2, D = 3, E = 1. Jawaban terbaik: <b>B</b>.</p><p>Menghentikan candaan tanpa mempermalukan siapa pun adalah respons terbaik.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/sosial-budaya/#soal-2",
+      "fingerprint": "9fe4ee7586730c19934c5914cac0b02f651a8cd77e2a3590852d55635197c2bd"
+    },
+    {
+      "number": 3,
+      "source_id": "soal-3",
+      "question_html": "<div class=\"qs\">Sebagian warga menolak imunisasi karena kabar keliru tentang kandungan vaksin. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Melaporkan penyebar kabar keliru kepada pihak kepolisian</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mewajibkan imunisasi sebagai syarat layanan administrasi desa</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Mengajak tokoh agama dan adat ikut menjelaskan</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menghormati keputusan warga</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menyebarkan brosur resmi tentang kandungan vaksin ke rumah warga</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 3, B = 1, C = 5, D = 2, E = 4. Jawaban terbaik: <b>C</b>.</p><p>Tokoh masyarakat dipercaya warga, sehingga pendekatan budaya lebih efektif daripada paksaan.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/sosial-budaya/#soal-3",
+      "fingerprint": "f9282fa24462b11f2109cea78adb05413e30c65b868e893123e8d41b01a8fb1e"
+    },
+    {
+      "number": 4,
+      "source_id": "soal-4",
+      "question_html": "<div class=\"qs\">Timmu terdiri atas pegawai muda yang ingin memakai aplikasi kolaborasi dan pegawai senior yang lebih nyaman rapat tatap muka. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Membebaskan setiap anggota memakai cara yang ia sukai</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menyerahkan pilihan cara kerja kepada atasan langsung tim</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Mengikuti kebiasaan pegawai senior agar suasana tetap harmonis</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Memadukan rapat tatap muka dan aplikasi kolaborasi</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Mendukung aplikasi kolaborasi</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 1, B = 4, C = 2, D = 5, E = 3. Jawaban terbaik: <b>D</b>.</p><p>Solusi yang mengakomodasi kedua kelompok menjaga keharmonisan dan efektivitas kerja.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/sosial-budaya/#soal-4",
+      "fingerprint": "753b384130a2ae79c58b44b03edb5c2915a659c6dc4f93facf498e358a2a5d1a"
+    },
+    {
+      "number": 5,
+      "source_id": "soal-5",
+      "question_html": "<div class=\"qs\">Sekelompok warga meminta kantormu tutup pada hari raya kelompok mereka, padahal hari itu bukan libur nasional. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Mengizinkan pegawai dari kelompok tersebut mengambil cuti</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Meminta warga mengurus keperluan pada hari sebelumnya</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menolak permintaan karena hari itu bukan libur nasional</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Mengusulkan layanan piket atau daring hari itu</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menutup layanan pada hari itu untuk menghormati warga</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 4, B = 3, C = 2, D = 5, E = 1. Jawaban terbaik: <b>D</b>.</p><p>Menghormati keberagaman tanpa mengorbankan layanan bagi warga lain adalah sikap terbaik.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/sosial-budaya/#soal-5",
+      "fingerprint": "faae9f36ad1f4443f0c63981220df10ed18ee9a7571824e181aa375ecff40e53"
+    },
+    {
+      "number": 6,
+      "source_id": "soal-6",
+      "question_html": "<div class=\"qs\">Rekan baru dari daerah lain kesulitan memahami bahasa daerah yang sering dipakai pegawai di kantormu. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Membiasakan bahasa Indonesia untuk urusan kantor</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Membiarkan karena lama-kelamaan ia akan terbiasa sendiri</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menyarankannya belajar bahasa daerah</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Memakai bahasa Indonesia hanya ketika ia ikut bercakap-cakap</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menerjemahkan percakapan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 5, B = 1, C = 3, D = 2, E = 4. Jawaban terbaik: <b>A</b>.</p><p>Bahasa Indonesia sebagai bahasa resmi memastikan semua pegawai terlibat.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/sosial-budaya/#soal-6",
+      "fingerprint": "688e3b44885b6c32814c34327c9195f1c410b4f725576c16d1324cb71eb8d9e9"
+    },
+    {
+      "number": 7,
+      "source_id": "soal-7",
+      "question_html": "<div class=\"qs\">Warga desa ingin memakai halaman kantor kecamatan untuk kegiatan adat pada akhir pekan. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Mengizinkan secara lisan</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Memproses izinnya sesuai aturan pemakaian aset</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menyarankan warga memakai balai desa yang lebih sesuai</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menolak karena halaman kantor bukan tempat kegiatan adat</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Meminta warga mengajukan surat permohonan kepada camat</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 2, B = 5, C = 4, D = 1, E = 3. Jawaban terbaik: <b>B</b>.</p><p>Kegiatan budaya didukung dengan tetap menaati aturan pemakaian barang milik negara.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/sosial-budaya/#soal-7",
+      "fingerprint": "09c4690229095243d8181df5e1bd8ede44c020a92959a0485196c1b82dbf85c1"
+    },
+    {
+      "number": 8,
+      "source_id": "soal-8",
+      "question_html": "<div class=\"qs\">Kamu mendengar rekan menyampaikan anggapan negatif tentang pemeluk agama tertentu di ruang kerja. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Membiarkan karena itu pendapat pribadinya di luar tugas</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menanggapi dengan candaan</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menjauhi rekan tersebut agar tidak terbawa anggapannya</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Melaporkan rekan tersebut kepada atasan langsung</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Mengingatkannya secara pribadi dengan santun</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 2, B = 1, C = 3, D = 4, E = 5. Jawaban terbaik: <b>E</b>.</p><p>Mengingatkan secara pribadi efektif dan menjaga hubungan. Laporan diperlukan bila perilaku berulang.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/sosial-budaya/#soal-8",
+      "fingerprint": "ef6dbc5e3847f22e0c37104d6670d6d1f056157dbf938e7fcf8a1bf2772de6a2"
+    },
+    {
+      "number": 9,
+      "source_id": "soal-9",
+      "question_html": "<div class=\"qs\">Kamu menyusun materi sosialisasi untuk masyarakat adat yang sebagian besar tidak lancar berbahasa Indonesia. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Menunda sosialisasi sampai tersedia materi bahasa daerah</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Membagikan materi tertulis agar dapat dibaca di rumah</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Memakai materi standar dari pusat agar isinya seragam</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menyederhanakan materi dan meminta bantuan penerjemah lokal</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Meminta warga yang fasih menjelaskan kepada warga lain</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 1, B = 3, C = 2, D = 5, E = 4. Jawaban terbaik: <b>D</b>.</p><p>Materi yang disesuaikan dengan bahasa dan budaya setempat lebih mudah dipahami.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/sosial-budaya/#soal-9",
+      "fingerprint": "66e6ecdf46aa1397f1d7ddafc245ed2ed47c0d2c2b9f430a1174f14ec14631d3"
+    },
+    {
+      "number": 10,
+      "source_id": "soal-10",
+      "question_html": "<div class=\"qs\">Sebagian warga menolak pembangunan fasilitas umum karena lokasinya dianggap tempat keramat. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Menunda pembangunan sampai warga berubah pikiran</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mengusulkan musyawarah bersama tokoh adat</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Meminta aparat mengamankan lokasi</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Melanjutkan pembangunan karena lahan sudah sah milik pemerintah</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Membatalkan pembangunan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 4, B = 5, C = 3, D = 2, E = 1. Jawaban terbaik: <b>B</b>.</p><p>Musyawarah menghormati nilai budaya sekaligus menjaga tujuan pembangunan.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/sosial-budaya/#soal-10",
+      "fingerprint": "ef70ccca08348398c80341819301c9b9d597127895ec8e50e73faf7a7b8353e0"
+    }
+  ]
+}

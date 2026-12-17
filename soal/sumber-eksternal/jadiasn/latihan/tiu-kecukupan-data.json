@@ -1,0 +1,167 @@
+{
+  "provider": "jadiasn",
+  "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/kecukupan-data/",
+  "checked_on": "2026-12-16",
+  "questions": [
+    {
+      "number": 1,
+      "source_id": "soal-1",
+      "question_html": "<div class=\"qs\">Berapakah nilai x + y?<br/>(1) 2x + 2y = 18<br/>(2) x − y = 3</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Kedua pernyataan baru cukup jika digunakan bersama-sama</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Setiap pernyataan, secara terpisah, sudah cukup menjawab</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Kedua pernyataan bersama-sama pun masih belum cukup</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>A</b> (Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup).</p><p>Dari (1), x + y = 9. Pernyataan (2) hanya memberi selisih x dan y, sehingga tidak cukup.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/kecukupan-data/#soal-1",
+      "fingerprint": "9b4fd801e5e6139d90a9fd0abc63a1a04e456cd2965a4a14863996c266503591"
+    },
+    {
+      "number": 2,
+      "source_id": "soal-2",
+      "question_html": "<div class=\"qs\">Apakah x &gt; y?<br/>(1) x² &gt; y²<br/>(2) x bilangan positif dan y bilangan negatif</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Kedua pernyataan baru cukup jika digunakan bersama-sama</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Setiap pernyataan, secara terpisah, sudah cukup menjawab</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Kedua pernyataan bersama-sama pun masih belum cukup</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup).</p><p>Pernyataan (1) tidak cukup: x = −3 dan y = 1 memenuhi x² &gt; y² tetapi x &lt; y. Dari (2), bilangan positif pasti lebih besar daripada bilangan negatif.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/kecukupan-data/#soal-2",
+      "fingerprint": "26a813306d372850e9f26e4e7b9c2cfead4dfa209495e8800e4108ddd9a5f2ad"
+    },
+    {
+      "number": 3,
+      "source_id": "soal-3",
+      "question_html": "<div class=\"qs\">Berapakah harga 1 kg apel?<br/>(1) Harga 2 kg apel dan 3 kg jeruk Rp110.000.<br/>(2) Harga 4 kg apel dan 6 kg jeruk Rp220.000.</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Kedua pernyataan baru cukup jika digunakan bersama-sama</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Setiap pernyataan, secara terpisah, sudah cukup menjawab</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Kedua pernyataan bersama-sama pun masih belum cukup</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (Kedua pernyataan bersama-sama pun masih belum cukup).</p><p>Pernyataan (2) hanyalah dua kali pernyataan (1), sehingga tidak memberi informasi baru. Dua besaran yang belum diketahui tidak dapat ditentukan dari satu persamaan.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/kecukupan-data/#soal-3",
+      "fingerprint": "b979a380a71a6b9d24b59c34d20b6530a9496e4a59e94276d7126b87b73c0480"
+    },
+    {
+      "number": 4,
+      "source_id": "soal-4",
+      "question_html": "<div class=\"qs\">Apakah bilangan bulat n habis dibagi 12?<br/>(1) n habis dibagi 4.<br/>(2) n habis dibagi 6.</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Kedua pernyataan baru cukup jika digunakan bersama-sama</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Setiap pernyataan, secara terpisah, sudah cukup menjawab</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Kedua pernyataan bersama-sama pun masih belum cukup</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (Kedua pernyataan baru cukup jika digunakan bersama-sama).</p><p>Masing-masing tidak cukup (contohnya 8 dan 18). Bersama-sama, n habis dibagi KPK(4, 6) = 12.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/kecukupan-data/#soal-4",
+      "fingerprint": "c07a0f6af6bc02506cb6b8d853ad7d879653371d3e528320aa3b222b1d3beaf4"
+    },
+    {
+      "number": 5,
+      "source_id": "soal-5",
+      "question_html": "<div class=\"qs\">Berapakah umur Budi sekarang?<br/>(1) Empat tahun lalu, umur Budi sepertiga dari umurnya 8 tahun yang akan datang.<br/>(2) Budi 2 tahun lebih tua daripada adiknya.</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Kedua pernyataan baru cukup jika digunakan bersama-sama</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Setiap pernyataan, secara terpisah, sudah cukup menjawab</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Kedua pernyataan bersama-sama pun masih belum cukup</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>A</b> (Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup).</p><p>Dari (1): x − 4 = (x + 8) ÷ 3, sehingga 3x − 12 = x + 8 dan x = 10 tahun. Pernyataan (2) tidak memuat angka umur.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/kecukupan-data/#soal-5",
+      "fingerprint": "a9f1b6e2cde8e103f1e1f6174c48553a512871146b9b9a3df4ca1b06e6e07632"
+    },
+    {
+      "number": 6,
+      "source_id": "soal-6",
+      "question_html": "<div class=\"qs\">Berapakah nilai p?<br/>(1) p² = 16<br/>(2) p &lt; 0</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Kedua pernyataan baru cukup jika digunakan bersama-sama</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Setiap pernyataan, secara terpisah, sudah cukup menjawab</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Kedua pernyataan bersama-sama pun masih belum cukup</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (Kedua pernyataan baru cukup jika digunakan bersama-sama).</p><p>Dari (1), p = 4 atau p = −4. Dengan (2), p = −4. Masing-masing saja tidak cukup.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/kecukupan-data/#soal-6",
+      "fingerprint": "4a97bcd33b26f13c68728e831c42df76257fd1d7a2586406fe8c86f133a865d9"
+    },
+    {
+      "number": 7,
+      "source_id": "soal-7",
+      "question_html": "<div class=\"qs\">Berapakah nilai a?<br/>(1) 2a − 7 = 9<br/>(2) a ÷ 4 = 2</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Kedua pernyataan baru cukup jika digunakan bersama-sama</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Setiap pernyataan, secara terpisah, sudah cukup menjawab</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Kedua pernyataan bersama-sama pun masih belum cukup</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>D</b> (Setiap pernyataan, secara terpisah, sudah cukup menjawab).</p><p>Dari (1), 2a = 16 sehingga a = 8. Dari (2), a = 8. Setiap pernyataan sudah cukup.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/kecukupan-data/#soal-7",
+      "fingerprint": "5578f1df2c14a0f42078ceae11d7471cb854bb8110b05658eb3f6b60b3dbfa1d"
+    },
+    {
+      "number": 8,
+      "source_id": "soal-8",
+      "question_html": "<div class=\"qs\">Apakah bilangan bulat m merupakan bilangan genap?<br/>(1) m² + m adalah bilangan genap.<br/>(2) 3m + 4 adalah bilangan genap.</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Kedua pernyataan baru cukup jika digunakan bersama-sama</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Setiap pernyataan, secara terpisah, sudah cukup menjawab</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Kedua pernyataan bersama-sama pun masih belum cukup</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup).</p><p>Pernyataan (1) selalu benar untuk semua bilangan bulat karena m² + m = m(m + 1), hasil kali dua bilangan berurutan, sehingga tidak cukup. Dari (2), 3m = (3m + 4) − 4 genap, sehingga m genap.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/kecukupan-data/#soal-8",
+      "fingerprint": "acb823ba4b45c1990cfad41c97316372cded5432dd1c60deca3fd618e97d6fc6"
+    },
+    {
+      "number": 9,
+      "source_id": "soal-9",
+      "question_html": "<div class=\"qs\">Berapakah nilai x?<br/>(1) x + y = 12<br/>(2) 3x + 3y = 36</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Kedua pernyataan baru cukup jika digunakan bersama-sama</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Setiap pernyataan, secara terpisah, sudah cukup menjawab</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Kedua pernyataan bersama-sama pun masih belum cukup</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (Kedua pernyataan bersama-sama pun masih belum cukup).</p><p>Pernyataan (2) sama dengan pernyataan (1) dikali 3. Nilai x tidak dapat ditentukan karena y belum diketahui.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/kecukupan-data/#soal-9",
+      "fingerprint": "bb741986c83e44ae19c19563f261ce66e2b2e4ef820f487b22cad63062775631"
+    },
+    {
+      "number": 10,
+      "source_id": "soal-10",
+      "question_html": "<div class=\"qs\">Berapakah sisa pembagian bilangan bulat n oleh 5?<br/>(1) n = 5k + 3 untuk suatu bilangan bulat k.<br/>(2) n − 8 habis dibagi 5.</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Kedua pernyataan baru cukup jika digunakan bersama-sama</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Setiap pernyataan, secara terpisah, sudah cukup menjawab</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Kedua pernyataan bersama-sama pun masih belum cukup</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>D</b> (Setiap pernyataan, secara terpisah, sudah cukup menjawab).</p><p>Dari (1), sisanya 3. Dari (2), n = 5j + 8 = 5(j + 1) + 3, sehingga sisanya juga 3. Setiap pernyataan sudah cukup.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/kecukupan-data/#soal-10",
+      "fingerprint": "c086b6d966646fcdc96c20ad90bf580cf2e1c5713a1ddaf8012108b4b48738bd"
+    }
+  ]
+}

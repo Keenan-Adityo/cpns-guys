@@ -1,0 +1,167 @@
+{
+  "provider": "jadiasn",
+  "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/anti-radikalisme/",
+  "checked_on": "2026-12-16",
+  "questions": [
+    {
+      "number": 1,
+      "source_id": "soal-1",
+      "question_html": "<div class=\"qs\">Rekan kerja mulai sering membagikan konten yang menyatakan Pancasila tidak perlu dipatuhi. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Membiarkan karena itu bagian dari kebebasan berpendapat</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menjauhinya agar tidak terbawa pengaruhnya</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Langsung melaporkannya kepada pihak kepolisian</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Mengajaknya berdiskusi secara pribadi dengan rujukan yang benar</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Membalas kontennya di grup agar rekan lain tidak terpengaruh</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 1, B = 2, C = 3, D = 5, E = 4. Jawaban terbaik: <b>D</b>.</p><p>Pendekatan dialogis memberi kesempatan kembali. Bila berlanjut, laporan kepada atasan diperlukan karena menyangkut kesetiaan ASN pada Pancasila.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/anti-radikalisme/#soal-1",
+      "fingerprint": "b8bbe3548a89978e6af6897ed78dc08282e2b5a39a8cd0236fb8185e3a90369a"
+    },
+    {
+      "number": 2,
+      "source_id": "soal-2",
+      "question_html": "<div class=\"qs\">Grup kajian yang kamu ikuti mulai mengajarkan bahwa kelompok berbeda keyakinan boleh dimusuhi. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Mengajak rekan lain bergabung</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Diam saja dan tetap mengikuti kajian</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Keluar dan mencari kajian yang moderat</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Tetap ikut, tetapi tidak menyetujui ajaran tersebut</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menyampaikan keberatan kepada pengisi kajian</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 1, B = 2, C = 5, D = 3, E = 4. Jawaban terbaik: <b>C</b>.</p><p>Ajaran yang memusuhi kelompok lain adalah benih radikalisme. Menjauh dan mencari sumber moderat adalah langkah aman.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/anti-radikalisme/#soal-2",
+      "fingerprint": "945212cbc983bd76d5865bdb6f8ec7c3f291748c1a30c2eb158758dab637e554"
+    },
+    {
+      "number": 3,
+      "source_id": "soal-3",
+      "question_html": "<div class=\"qs\">Kamu menemukan akun media sosial yang mengajak masyarakat menolak hasil pemilu dengan kekerasan. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Berdebat dengan pemilik akun di kolom komentar</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menyimpan tangkapan layarnya sebagai bukti pribadi</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Melaporkannya melalui kanal aduan resmi</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Membagikannya untuk memperingatkan teman-temanmu</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Mengabaikannya karena bukan urusan pekerjaanmu</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 3, B = 4, C = 5, D = 2, E = 1. Jawaban terbaik: <b>C</b>.</p><p>Pelaporan melalui jalur resmi membantu menghentikan ajakan kekerasan tanpa ikut menyebarkannya.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/anti-radikalisme/#soal-3",
+      "fingerprint": "a1881f27bbf4c66c267d772992abe988b76a01468d93eb9ec6644bbb0527f275"
+    },
+    {
+      "number": 4,
+      "source_id": "soal-4",
+      "question_html": "<div class=\"qs\">Dalam diskusi kantor, seorang rekan berpendapat bahwa demokrasi bertentangan dengan agama dan harus diganti. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Menjelaskan dengan tenang disertai rujukan</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Meninggalkan diskusi agar tidak terjadi perdebatan</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Memotong pembicaraannya dengan tegas di depan rekan lain</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menyetujui pendapatnya</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Melaporkannya kepada atasan setelah diskusi selesai</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 5, B = 2, C = 3, D = 1, E = 4. Jawaban terbaik: <b>A</b>.</p><p>Kontra-narasi yang santun dan berbasis rujukan efektif mencegah paham radikal berkembang.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/anti-radikalisme/#soal-4",
+      "fingerprint": "33866709676b64a323dc87c21445e6c6d1650bc6a39f2031bca90ade6f8dc316"
+    },
+    {
+      "number": 5,
+      "source_id": "soal-5",
+      "question_html": "<div class=\"qs\">Kamu menerima undangan acara yang ternyata diselenggarakan organisasi yang telah dibubarkan pemerintah. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Menolak hadir dan memberi tahu atasan</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mengirim perwakilan agar tidak dianggap menolak</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Hadir sebentar lalu pulang lebih awal</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Hadir tanpa memakai atribut ASN apa pun</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menolak hadir tanpa memberi tahu siapa pun</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 5, B = 1, C = 3, D = 2, E = 4. Jawaban terbaik: <b>A</b>.</p><p>ASN dilarang terlibat dalam kegiatan organisasi terlarang. Menolak dan melapor menunjukkan kesetiaan pada negara.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/anti-radikalisme/#soal-5",
+      "fingerprint": "647fe80054f48180cba0ae3eb60ed4d9bbc8a9dcbb6ca8d4868d2f2aca286e6a"
+    },
+    {
+      "number": 6,
+      "source_id": "soal-6",
+      "question_html": "<div class=\"qs\">Remaja di lingkungan rumahmu mulai menarik diri dan mengikuti kelompok daring yang memuji aksi teror. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Membiarkan karena ia bukan anggota keluargamu</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Melarang anakmu bergaul dengan remaja tersebut</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Berbicara dengan orang tuanya lebih dulu</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menegurnya di depan warga</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Langsung melaporkan remaja itu kepada polisi</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 1, B = 2, C = 5, D = 3, E = 4. Jawaban terbaik: <b>C</b>.</p><p>Pencegahan dini melalui keluarga dan lingkungan adalah kunci. Laporan kepada aparat perlu bila ada tanda bahaya nyata.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/anti-radikalisme/#soal-6",
+      "fingerprint": "12666721d845ebca36f4c405e205e81595c4061a4fcfba9cd7a4e15272f5a1fd"
+    },
+    {
+      "number": 7,
+      "source_id": "soal-7",
+      "question_html": "<div class=\"qs\">Beredar kampanye agar warga tidak menghormati bendera Merah Putih dengan alasan keyakinan tertentu. Sebagai ASN, kamu ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Melarang warga di lingkunganmu mengikuti kampanye itu</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mengabaikan kampanye</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menjelaskan makna bendera dan melapor</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Memaksa warga menghormati bendera saat upacara</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Membuat tandingan kampanye di media sosial pribadi</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 3, B = 1, C = 5, D = 2, E = 4. Jawaban terbaik: <b>C</b>.</p><p>Edukasi dan pelaporan kepada pihak berwenang adalah respons yang tepat dan sesuai hukum.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/anti-radikalisme/#soal-7",
+      "fingerprint": "d7cfe7742d75f051c35e3ea7e39b09450f3bb19365a6b63203784c7c3f7d60bb"
+    },
+    {
+      "number": 8,
+      "source_id": "soal-8",
+      "question_html": "<div class=\"qs\">Kamu diminta menjadi pemateri wawasan kebangsaan di sekolah yang sebagian siswanya terpapar paham intoleran. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Menolak karena kegiatan itu berisiko bagi dirimu</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menyampaikan ceramah satu arah sesuai materi standar</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Meminta aparat ikut hadir</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Membagikan buku tentang Pancasila kepada para siswa</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menyiapkan materi dialog bersama guru</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 1, B = 4, C = 2, D = 3, E = 5. Jawaban terbaik: <b>E</b>.</p><p>Materi interaktif yang disusun bersama guru lebih efektif menanamkan nilai kebangsaan.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/anti-radikalisme/#soal-8",
+      "fingerprint": "ff214adcffcec4dd0be0a2eb3c5677c03f3132c29da65743a2e643398586057c"
+    },
+    {
+      "number": 9,
+      "source_id": "soal-9",
+      "question_html": "<div class=\"qs\">Rekan memintamu menyumbang untuk lembaga yang tidak jelas legalitasnya dan kontennya memuji kelompok bersenjata. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Menyumbang sedikit karena tujuannya kemanusiaan</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menyarankan rekan menyumbang ke lembaga lain</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menyumbang dan meminta bukti penyaluran dana</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menolak, mengingatkan rekan, dan melaporkan lembaga itu</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menolak tanpa memberi alasan apa pun kepada rekan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 1, B = 4, C = 2, D = 5, E = 3. Jawaban terbaik: <b>D</b>.</p><p>Penggalangan dana yang memuji kelompok bersenjata berpotensi mendanai terorisme. Menolak dan melapor adalah tindakan tepat.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/anti-radikalisme/#soal-9",
+      "fingerprint": "c48e7a669e293a2e75523562a2110813d7f88a43f6f4c4824b431b02c6380123"
+    },
+    {
+      "number": 10,
+      "source_id": "soal-10",
+      "question_html": "<div class=\"qs\">Di grup percakapan alumni beredar ajakan memboikot usaha milik pemeluk agama tertentu. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Menolak dan meminta admin menghapusnya</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mengikuti ajakan karena banyak anggota menyetujuinya</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Diam dan tidak menanggapi ajakan tersebut</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Keluar dari grup agar tidak ikut terseret</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menyampaikan keberatan lewat pesan pribadi kepada pengirim</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 5, B = 1, C = 2, D = 3, E = 4. Jawaban terbaik: <b>A</b>.</p><p>Menolak ajakan diskriminatif secara santun dan aktif menjaga persatuan adalah sikap anti radikalisme.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/anti-radikalisme/#soal-10",
+      "fingerprint": "186bc36ed625f8273af23bbe1164b16a6433f968d486219ddd3876404c537533"
+    }
+  ]
+}

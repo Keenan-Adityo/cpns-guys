@@ -1,0 +1,167 @@
+{
+  "provider": "jadiasn",
+  "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/deret-angka/",
+  "checked_on": "2026-12-16",
+  "questions": [
+    {
+      "number": 1,
+      "source_id": "soal-1",
+      "question_html": "<div class=\"qs\">Suku berikutnya dari deret 2; 3; 7; 16; 32; 57; ... adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>82</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>93</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>86</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>98</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>89</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (93).</p><p>Selisihnya 1, 4, 9, 16, 25 (bilangan kuadrat). Selisih berikutnya 36, sehingga 57 + 36 = 93.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/deret-angka/#soal-1",
+      "fingerprint": "9155337ebfeb46013caf9ff4e4828d5e8817d125020204fd66c4e722692e89fe"
+    },
+    {
+      "number": 2,
+      "source_id": "soal-2",
+      "question_html": "<div class=\"qs\">Suku berikutnya dari deret 3; 4; 10; 33; 136; ... adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>545</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>685</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>409</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>680</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>690</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (685).</p><p>Polanya ×1 + 1, ×2 + 2, ×3 + 3, ×4 + 4. Berikutnya 136 × 5 + 5 = 685.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/deret-angka/#soal-2",
+      "fingerprint": "ad272cb53c500ae106a2f5264529abc718a9f590e4259fbff2ddcb5a4139f9e9"
+    },
+    {
+      "number": 3,
+      "source_id": "soal-3",
+      "question_html": "<div class=\"qs\">Suku berikutnya dari deret 5; 12; 10; 15; 20; 18; 40; ... adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>24</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>21</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>80</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>45</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>20</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (21).</p><p>Ada dua deret bergantian. Suku ke-1, 3, 5, 7: 5, 10, 20, 40 (dikali 2). Suku ke-2, 4, 6: 12, 15, 18 (ditambah 3). Suku ke-8 termasuk deret kedua: 18 + 3 = 21.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/deret-angka/#soal-3",
+      "fingerprint": "4b758742d6b6a3ab0723b7b9eee440922717d3e0bc5d03266901f3f3aa353450"
+    },
+    {
+      "number": 4,
+      "source_id": "soal-4",
+      "question_html": "<div class=\"qs\">Suku berikutnya dari deret 3; 8; 24; 48; 120; ... adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>144</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>180</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>192</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>240</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>168</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (168).</p><p>Suku-sukunya adalah kuadrat bilangan prima dikurangi 1: 2² − 1, 3² − 1, 5² − 1, 7² − 1, 11² − 1. Berikutnya 13² − 1 = 168.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/deret-angka/#soal-4",
+      "fingerprint": "677a4ae4db1850cee5b65a31401f5ac9c515c9a79fc25af8c42b3e8d520af673"
+    },
+    {
+      "number": 5,
+      "source_id": "soal-5",
+      "question_html": "<div class=\"qs\">Suku berikutnya dari deret 2; 4; 12; 48; 240; ... adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>480</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>1.200</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>960</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>1.440</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>1.680</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>D</b> (1.440).</p><p>Pengalinya bertambah: ×2, ×3, ×4, ×5. Berikutnya 240 × 6 = 1.440.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/deret-angka/#soal-5",
+      "fingerprint": "495cc340b96d021f93525ee0de340ab65a34f9d1caaa8783b3e4220f878c6923"
+    },
+    {
+      "number": 6,
+      "source_id": "soal-6",
+      "question_html": "<div class=\"qs\">Perhatikan susunan angka berikut. Setiap baris mengikuti aturan yang sama.<div class=\"qtw\"><table class=\"qt qbox\"><tbody><tr><td>3</td><td>5</td><td>15</td></tr><tr><td>4</td><td>6</td><td>24</td></tr><tr><td>7</td><td>2</td><td>?</td></tr></tbody></table></div>Angka yang tepat untuk mengganti tanda tanya adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>12</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>21</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>14</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>16</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>9</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (14).</p><p>Pada setiap baris, angka ketiga adalah hasil kali dua angka pertama: 3 × 5 = 15 dan 4 × 6 = 24. Baris ketiga: 7 × 2 = 14.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/deret-angka/#soal-6",
+      "fingerprint": "5e05fb85b65bdbe3d6df122e2efe313d9fa517f96a5248dffb4fbc1bf28bbf00"
+    },
+    {
+      "number": 7,
+      "source_id": "soal-7",
+      "question_html": "<div class=\"qs\">Perhatikan susunan angka berikut. Setiap baris mengikuti aturan yang sama.<div class=\"qtw\"><table class=\"qt qbox\"><tbody><tr><td>6</td><td>2</td><td>3</td></tr><tr><td>12</td><td>3</td><td>4</td></tr><tr><td>20</td><td>4</td><td>?</td></tr></tbody></table></div>Angka yang tepat untuk mengganti tanda tanya adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>16</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>6</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>8</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>5</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>4</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>D</b> (5).</p><p>Pada setiap baris, angka pertama dibagi angka kedua menghasilkan angka ketiga: 6 ÷ 2 = 3 dan 12 ÷ 3 = 4. Baris ketiga: 20 ÷ 4 = 5.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/deret-angka/#soal-7",
+      "fingerprint": "89a80b6d191b1b3c17d1d6c200b4db0654166f9b11ad04cf984780fdb457ef6a"
+    },
+    {
+      "number": 8,
+      "source_id": "soal-8",
+      "question_html": "<div class=\"qs\">Perhatikan susunan angka berikut. Setiap baris mengikuti aturan yang sama.<div class=\"qtw\"><table class=\"qt qbox\"><tbody><tr><td>5</td><td>7</td><td>18</td></tr><tr><td>6</td><td>10</td><td>26</td></tr><tr><td>8</td><td>15</td><td>?</td></tr></tbody></table></div>Angka yang tepat untuk mengganti tanda tanya adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>79</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>39</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>41</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>23</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>49</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (49).</p><p>Angka ketiga = kuadrat angka pertama dikurangi angka kedua: 5² − 7 = 18 dan 6² − 10 = 26. Baris ketiga: 8² − 15 = 64 − 15 = 49.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/deret-angka/#soal-8",
+      "fingerprint": "06d610370c8d8740d84ba2297ca8a32f0a082eb47c79b16bdd626b8750575433"
+    },
+    {
+      "number": 9,
+      "source_id": "soal-9",
+      "question_html": "<div class=\"qs\">Tabel berikut menunjukkan pasangan nilai x dan y yang mengikuti pola tertentu.<div class=\"qtw\"><table class=\"qt\"><thead><tr><th>x</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr></thead><tbody><tr><td>y</td><td>2</td><td>6</td><td>12</td><td>20</td><td>30</td></tr></tbody></table></div>Jika pola tersebut berlanjut, nilai y ketika x = 8 adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>56</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>64</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>72</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>80</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>70</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (72).</p><p>Setiap nilai y = x × (x + 1): 1 × 2 = 2, 2 × 3 = 6, 3 × 4 = 12, dan seterusnya. Ketika x = 8, y = 8 × 9 = 72.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/deret-angka/#soal-9",
+      "fingerprint": "8daf9927d15af2ac9492ab45c6469ac0bba0a287926f2acc04ebba44764f4fc6"
+    },
+    {
+      "number": 10,
+      "source_id": "soal-10",
+      "question_html": "<div class=\"qs\">Sebuah aula menyusun meja panjang berderet. Tabel berikut menunjukkan banyak kursi yang dapat ditempatkan.<div class=\"qtw\"><table class=\"qt\"><thead><tr><th>Banyak meja</th><th>1</th><th>2</th><th>3</th><th>4</th></tr></thead><tbody><tr><td>Banyak kursi</td><td>6</td><td>10</td><td>14</td><td>18</td></tr></tbody></table></div>Jika pola tersebut berlanjut, banyak kursi untuk 12 meja adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>50</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>48</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>54</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>72</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>46</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>A</b> (50).</p><p>Setiap tambahan satu meja menambah 4 kursi, dimulai dari 6 kursi untuk 1 meja. Rumusnya 4n + 2, sehingga 12 meja memuat 4 × 12 + 2 = 50 kursi.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/deret-angka/#soal-10",
+      "fingerprint": "2e9d75929f25d2b92d6cd30cba9f763d203ca87b550a9dc1f3d71b60d40f536a"
+    }
+  ]
+}

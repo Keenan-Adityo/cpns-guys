@@ -1,0 +1,167 @@
+{
+  "provider": "jadiasn",
+  "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/perbandingan-kuantitatif/",
+  "checked_on": "2026-12-16",
+  "questions": [
+    {
+      "number": 1,
+      "source_id": "soal-1",
+      "question_html": "<div class=\"qs\">P = 30% dari 70% dari 400<br/>Q = 21% dari 400</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>P lebih besar daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>P lebih kecil daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>P sama dengan Q</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Q sama dengan dua kali P</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Tidak dapat dipastikan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (P sama dengan Q).</p><p>P = 0,3 × 0,7 × 400 = 84 dan Q = 0,21 × 400 = 84. Jadi P = Q.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/perbandingan-kuantitatif/#soal-1",
+      "fingerprint": "2ca17dab25af03c0b68b4243a0d9e56e0721bd1d6ae09b734d0cb419eec006aa"
+    },
+    {
+      "number": 2,
+      "source_id": "soal-2",
+      "question_html": "<div class=\"qs\">x/3 = y/5, dengan x dan y bilangan positif<br/>P = x<br/>Q = y</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>P lebih besar daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>P lebih kecil daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>P sama dengan Q</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Q sama dengan dua kali P</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Tidak dapat dipastikan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (P lebih kecil daripada Q).</p><p>Misalkan x/3 = y/5 = k dengan k &gt; 0, maka x = 3k dan y = 5k. Jadi P &lt; Q.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/perbandingan-kuantitatif/#soal-2",
+      "fingerprint": "a77317885df2be116a7b5dbd41d6a354a7efd318e04641c71777ba3d1d08b678"
+    },
+    {
+      "number": 3,
+      "source_id": "soal-3",
+      "question_html": "<div class=\"qs\">P = (0,2)³<br/>Q = 0,2 ÷ 25</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>P lebih besar daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>P lebih kecil daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>P sama dengan Q</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Q sama dengan dua kali P</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Tidak dapat dipastikan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (P sama dengan Q).</p><p>P = 0,008 dan Q = 0,008. Jadi P = Q.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/perbandingan-kuantitatif/#soal-3",
+      "fingerprint": "02586e3948328c513cf1072839b5bc473b7c90dd2edb127c6649a5c7dd0ca4ab"
+    },
+    {
+      "number": 4,
+      "source_id": "soal-4",
+      "question_html": "<div class=\"qs\">Harga barang naik 20%, lalu turun 20%.<br/>P = harga akhir<br/>Q = harga awal</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>P lebih besar daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>P lebih kecil daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>P sama dengan Q</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Q sama dengan dua kali P</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Tidak dapat dipastikan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (P lebih kecil daripada Q).</p><p>Harga akhir = 1,2 × 0,8 = 0,96 kali harga awal. Jadi P &lt; Q.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/perbandingan-kuantitatif/#soal-4",
+      "fingerprint": "772f10645828d7b09749f74c1f0d6ead8495a6f02e347f6d13cc1410531ccf47"
+    },
+    {
+      "number": 5,
+      "source_id": "soal-5",
+      "question_html": "<div class=\"qs\">−1 &lt; x &lt; 0<br/>P = x²<br/>Q = x³</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>P lebih besar daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>P lebih kecil daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>P sama dengan Q</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Q sama dengan dua kali P</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Tidak dapat dipastikan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>A</b> (P lebih besar daripada Q).</p><p>Untuk x negatif, x² selalu positif dan x³ selalu negatif. Jadi P &gt; Q.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/perbandingan-kuantitatif/#soal-5",
+      "fingerprint": "6a4574f68ac55687bd30e725a01e0963b0972c577802ce1e4ac866b784bc288a"
+    },
+    {
+      "number": 6,
+      "source_id": "soal-6",
+      "question_html": "<div class=\"qs\">a + b = 10 dan a − b = 4<br/>P = a × b<br/>Q = 20</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>P lebih besar daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>P lebih kecil daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>P sama dengan Q</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Q sama dengan dua kali P</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Tidak dapat dipastikan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>A</b> (P lebih besar daripada Q).</p><p>a = 7 dan b = 3, sehingga P = 21. Jadi P &gt; Q.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/perbandingan-kuantitatif/#soal-6",
+      "fingerprint": "92adab2aa70aa8c9fc80758b0ad403e421ac2b6fd300c92db6f4798c7dc7fc4e"
+    },
+    {
+      "number": 7,
+      "source_id": "soal-7",
+      "question_html": "<div class=\"qs\">x dan y bilangan bulat, x &gt; y<br/>P = x²<br/>Q = y²</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>P lebih besar daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>P lebih kecil daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>P sama dengan Q</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Q sama dengan dua kali P</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Tidak dapat dipastikan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (Tidak dapat dipastikan).</p><p>Bila x = 3 dan y = 1, P &gt; Q. Bila x = 1 dan y = −3, P &lt; Q. Hubungannya tidak dapat ditentukan.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/perbandingan-kuantitatif/#soal-7",
+      "fingerprint": "157f2b13b9594201ec0cb28fac463563d59ed393116c9e2db4479bbf1b22c7b9"
+    },
+    {
+      "number": 8,
+      "source_id": "soal-8",
+      "question_html": "<div class=\"qs\">x² − 5x + 6 = 0<br/>P = x<br/>Q = 2,5</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>P lebih besar daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>P lebih kecil daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>P sama dengan Q</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Q sama dengan dua kali P</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Tidak dapat dipastikan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (Tidak dapat dipastikan).</p><p>x² − 5x + 6 = (x − 2)(x − 3) = 0, sehingga x = 2 atau x = 3. Nilai P bisa lebih kecil atau lebih besar dari 2,5.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/perbandingan-kuantitatif/#soal-8",
+      "fingerprint": "214f851b3467823fda7ead8a356e08cbdcadcb0408f2af80a6c5efe87f5cd1a2"
+    },
+    {
+      "number": 9,
+      "source_id": "soal-9",
+      "question_html": "<div class=\"qs\">P = jumlah bilangan bulat 1 sampai 20<br/>Q = 15 × 14</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>P lebih besar daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>P lebih kecil daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>P sama dengan Q</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Q sama dengan dua kali P</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Tidak dapat dipastikan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (P sama dengan Q).</p><p>P = 20 × 21 ÷ 2 = 210 dan Q = 210. Jadi P = Q.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/perbandingan-kuantitatif/#soal-9",
+      "fingerprint": "f710eafa2cf2e6ee6d699fc190230cb2070e0e2567650aa2fad79cf700e9583b"
+    },
+    {
+      "number": 10,
+      "source_id": "soal-10",
+      "question_html": "<div class=\"qs\">P = 1 ÷ 0,25<br/>Q = 0,25 × 12</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>P lebih besar daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>P lebih kecil daripada Q</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>P sama dengan Q</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Q sama dengan dua kali P</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Tidak dapat dipastikan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>A</b> (P lebih besar daripada Q).</p><p>P = 4 dan Q = 3. Jadi P &gt; Q.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/perbandingan-kuantitatif/#soal-10",
+      "fingerprint": "a5f717fded6471db7329311a28dcdd85aba282f559bbd31c16b7ed6f91c4cd30"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "provider": "jadiasn",
+  "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/bahasa-negara/",
+  "checked_on": "2026-12-16",
+  "questions": [
+    {
+      "number": 1,
+      "source_id": "soal-1",
+      "question_html": "<div class=\"qs\">Kelompok kata berikut yang seluruhnya ditulis dalam bentuk baku adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>analisis, resiko, praktik, kwalitas</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>analisa, resiko, praktek, kwalitas</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>analisa, risiko, praktek, kualitas</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>analisis, risiko, praktik, kualitas</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>analisis, risiko, praktek, kualitas</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>D</b> (analisis, risiko, praktik, kualitas).</p><p>Bentuk baku menurut KBBI adalah analisis, risiko, praktik, dan kualitas. Bentuk analisa, resiko, praktek, dan kwalitas tidak baku.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/bahasa-negara/#soal-1",
+      "fingerprint": "2fc86b133da4b84bd1cd8f03957d32cd91845284c0e840b35b46fa2f5366a55d"
+    },
+    {
+      "number": 2,
+      "source_id": "soal-2",
+      "question_html": "<div class=\"qs\">Kalimat yang penulisannya sesuai dengan Ejaan yang Disempurnakan (EYD) Edisi V adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Kepala dinas menanda tangani nota kesepahaman kerjasama antar instansi.</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Kepala dinas menandatangani nota kesepahaman kerja sama antarinstansi.</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Kepala dinas menandatangani nota kesepahaman kerjasama antar-instansi.</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Kepala dinas menanda-tangani nota kesepahaman kerja sama antar instansi.</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Kepala dinas menandatangani nota kesepahaman kerja-sama antarinstansi.</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (Kepala dinas menandatangani nota kesepahaman kerja sama antarinstansi.).</p><p>Gabungan kata yang mendapat awalan dan akhiran sekaligus ditulis serangkai (menandatangani), \"kerja sama\" ditulis terpisah, dan unsur terikat \"antar\" ditulis serangkai dengan kata dasarnya (antarinstansi).</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/bahasa-negara/#soal-2",
+      "fingerprint": "b1f26082504d3d8cbea5db50ca1594d864c4ef2e87a58431e1467b337a990cb1"
+    },
+    {
+      "number": 3,
+      "source_id": "soal-3",
+      "question_html": "<div class=\"qs\">Kalimat berikut yang paling efektif adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Para peserta-peserta yang lolos SKD wajib mengikuti SKB.</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Peserta yang lolos SKD wajib mengikuti SKB.</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Peserta yang mana lolos SKD wajib untuk mengikuti daripada SKB.</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Kepada peserta yang lolos SKD wajib mengikuti SKB.</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Bagi peserta yang lolos SKD diwajibkan mengikuti SKB.</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (Peserta yang lolos SKD wajib mengikuti SKB.).</p><p>Kalimat C memiliki subjek yang jelas (peserta) dan tidak berlebihan. Kata \"bagi\" dan \"kepada\" di awal kalimat menghilangkan subjek, sedangkan \"para peserta-peserta\" adalah pemborosan.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/bahasa-negara/#soal-3",
+      "fingerprint": "bd74a632e871bcc9e9a1d51689b6a9ad89e739d592f6a4d55bf1ca0cfb385316"
+    },
+    {
+      "number": 4,
+      "source_id": "soal-4",
+      "question_html": "<div class=\"qs\">Penggunaan huruf kapital yang tepat terdapat pada kalimat ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Rapat itu dihadiri para Gubernur dan menteri dalam negeri.</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Rapat itu dihadiri para Gubernur dan Menteri Dalam negeri.</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Rapat itu dihadiri para gubernur dan Menteri Dalam Negeri.</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Rapat itu dihadiri Para Gubernur dan Menteri dalam Negeri.</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Rapat itu dihadiri para gubernur dan menteri Dalam Negeri.</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (Rapat itu dihadiri para gubernur dan Menteri Dalam Negeri.).</p><p>\"Gubernur\" pada kalimat itu tidak merujuk orang atau wilayah tertentu, sehingga ditulis kecil. \"Menteri Dalam Negeri\" adalah nama jabatan tertentu, sehingga setiap unsurnya diawali huruf kapital, kecuali kata tugas.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/bahasa-negara/#soal-4",
+      "fingerprint": "dc951aca21c834599079d1a167278f7270eb037dac514df8fc9b57123f5c0e75"
+    },
+    {
+      "number": 5,
+      "source_id": "soal-5",
+      "question_html": "<div class=\"qs\">Kewajiban menggunakan bahasa Indonesia pada nama bangunan, jalan, apartemen, dan kawasan diatur dalam ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>UU Nomor 14 Tahun 2008</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>UU Nomor 20 Tahun 2023</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>UU Nomor 24 Tahun 2009</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>UU Nomor 12 Tahun 2011</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>UU Nomor 40 Tahun 2008</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (UU Nomor 24 Tahun 2009).</p><p>UU Nomor 24 Tahun 2009 mengatur bendera, bahasa, lambang negara, dan lagu kebangsaan, termasuk kewajiban berbahasa Indonesia untuk nama bangunan dan kawasan. Pelaksanaannya dirinci dalam Perpres Nomor 63 Tahun 2019.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/bahasa-negara/#soal-5",
+      "fingerprint": "745f40ad6ab8fe44e62fc92e917422262e21e362025381dbf9fb255164b9cc65"
+    },
+    {
+      "number": 6,
+      "source_id": "soal-6",
+      "question_html": "<div class=\"qs\">Bacalah paragraf berikut.<br/><br/>\"Digitalisasi layanan publik memangkas waktu pengurusan dokumen dari berhari-hari menjadi beberapa jam. Warga juga tidak perlu datang ke kantor sehingga biaya transportasi berkurang. Namun, sebagian warga lanjut usia masih kesulitan menggunakan aplikasi. Karena itu, pemerintah daerah menyediakan petugas pendamping di setiap kelurahan.\"<br/><br/>Gagasan utama paragraf tersebut adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Warga lanjut usia masih kesulitan memakai aplikasi layanan</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Digitalisasi layanan bermanfaat, tetapi kendalanya perlu diatasi</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Pemerintah daerah menyediakan petugas pendamping di setiap kantor kelurahan</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Pengurusan dokumen kini dapat selesai hanya dalam beberapa jam</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Biaya transportasi warga berkurang berkat layanan daring</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (Digitalisasi layanan bermanfaat, tetapi kendalanya perlu diatasi).</p><p>Paragraf menjelaskan manfaat digitalisasi, kendala bagi warga lanjut usia, dan solusinya. Gagasan yang mencakup seluruh isi adalah pilihan C. Pilihan lain hanya gagasan penjelas.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/bahasa-negara/#soal-6",
+      "fingerprint": "630aad9e5e48255d678670170babdc5d0b10ca5c2adb8e015e48e83c8b3afbd6"
+    },
+    {
+      "number": 7,
+      "source_id": "soal-7",
+      "question_html": "<div class=\"qs\">Pasangan kata berimbuhan berikut yang seluruhnya baku adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>mengubah, menyukseskan</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>merubah, menyukseskan</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>mengobah, menyukseskan</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>mengubah, mensukseskan</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>merubah, mensukseskan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>A</b> (mengubah, menyukseskan).</p><p>Kata dasar \"ubah\" mendapat awalan meng- menjadi \"mengubah\". Kata \"sukses\" berawalan huruf s yang luluh, sehingga menjadi \"menyukseskan\".</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/bahasa-negara/#soal-7",
+      "fingerprint": "07d7ab02e0cb54ec0dbb070260456ae09d214793f038773e3898a95b06c78c8e"
+    },
+    {
+      "number": 8,
+      "source_id": "soal-8",
+      "question_html": "<div class=\"qs\">Penulisan nominal uang yang benar dalam surat dinas adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Rp 2,500,000.00</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Rp. 2.500.000,-</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>RP2.500.000</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Rp.2.500.000,00</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Rp2.500.000,00</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (Rp2.500.000,00).</p><p>Lambang mata uang Rp ditulis tanpa titik dan tanpa spasi sebelum angka. Tanda titik memisahkan ribuan, dan tanda koma memisahkan desimal.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/bahasa-negara/#soal-8",
+      "fingerprint": "42b540c546b13546fc7d172942e0f1e5dfdc100fbecdb2cbd9a9d92b34ddd88a"
+    },
+    {
+      "number": 9,
+      "source_id": "soal-9",
+      "question_html": "<div class=\"qs\">Kalimat berikut yang bermakna ganda (ambigu) adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pegawai yang terlambat wajib mengisi formulir.</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Istri kepala dinas yang baru itu ramah kepada semua tamu.</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Laporan keuangan diserahkan sebelum akhir bulan.</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Kepala bidang yang baru itu membuka rapat koordinasi tahunan dinas.</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Semua pegawai mengikuti apel pagi pukul 07.30.</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (Istri kepala dinas yang baru itu ramah kepada semua tamu.).</p><p>Frasa \"yang baru\" dapat menerangkan istri maupun kepala dinas, sehingga maknanya ganda. Agar jelas, kalimat dapat diubah menjadi \"Istri baru kepala dinas itu ...\" atau \"Istri kepala dinas baru itu ...\".</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/bahasa-negara/#soal-9",
+      "fingerprint": "963897ed49877d112c6e7e88b97b452f08e4889391699be1283f75550c42a79f"
+    },
+    {
+      "number": 10,
+      "source_id": "soal-10",
+      "question_html": "<div class=\"qs\">Penggunaan konjungsi yang tepat terdapat pada kalimat ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Walaupun hujan deras, namun rapat tetap dilaksanakan.</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Meskipun hujan deras, rapat tetap dilaksanakan.</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Meskipun hujan deras, tetapi rapat tetap dilaksanakan.</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Karena hujan deras, sehingga rapat ditunda.</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Hujan deras, meskipun rapat tetap dilaksanakan.</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (Meskipun hujan deras, rapat tetap dilaksanakan.).</p><p>Konjungsi \"meskipun\" atau \"walaupun\" tidak dipasangkan dengan \"tetapi\" atau \"namun\" dalam satu kalimat. Demikian pula \"karena\" tidak dipasangkan dengan \"sehingga\".</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/bahasa-negara/#soal-10",
+      "fingerprint": "0516299a32a99f51038800c1d303e28c66868309e437518d3da037657864b07c"
+    }
+  ]
+}

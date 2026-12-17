@@ -1,0 +1,167 @@
+{
+  "provider": "jadiasn",
+  "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/teknologi-informasi/",
+  "checked_on": "2026-12-16",
+  "questions": [
+    {
+      "number": 1,
+      "source_id": "soal-1",
+      "question_html": "<div class=\"qs\">Kamu menerima surel yang tampak dari pimpinan, meminta data pegawai dikirim segera melalui tautan. Alamat pengirimnya sedikit berbeda. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Meneruskan surel kepada rekan untuk dimintai pendapatnya</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mengirim data karena permintaan pimpinan bersifat mendesak</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menghapus surel itu dan tidak menindaklanjutinya sama sekali</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Membalas surel itu untuk menanyakan kebenaran permintaannya</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Mengonfirmasi ke pimpinan lewat telepon dan melapor ke tim keamanan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 3, B = 1, C = 4, D = 2, E = 5. Jawaban terbaik: <b>E</b>.</p><p>Surel itu berciri phishing. Konfirmasi melalui saluran lain dan laporan ke tim keamanan melindungi organisasi. Membalas surel justru berhubungan dengan pelaku.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/teknologi-informasi/#soal-1",
+      "fingerprint": "7456209e269aecb81fce67629952f158103d54d30544c1d23b9b0f3d70217d76"
+    },
+    {
+      "number": 2,
+      "source_id": "soal-2",
+      "question_html": "<div class=\"qs\">Atasan memintamu memakai aplikasi AI generatif untuk merangkum dokumen yang memuat data pribadi warga. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Memakai aplikasi AI publik lalu menghapus riwayatnya</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menyamarkan data pribadi sebelum memakai AI</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Merangkum secara manual tanpa memberi tahu atasan</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menolak karena AI belum diatur secara resmi di instansi</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Memakai aplikasi AI publik</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 2, B = 5, C = 3, D = 4, E = 1. Jawaban terbaik: <b>B</b>.</p><p>AI dapat dimanfaatkan, tetapi data pribadi harus dilindungi sesuai UU Pelindungan Data Pribadi.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/teknologi-informasi/#soal-2",
+      "fingerprint": "4f4a17b6dec78746c75aa8d38c9237cfd0f3b0db40317628b70d13b07a57ff42"
+    },
+    {
+      "number": 3,
+      "source_id": "soal-3",
+      "question_html": "<div class=\"qs\">Kantormu mulai memakai tanda tangan elektronik, tetapi sebagian pejabat masih meminta dokumen dicetak. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Menolak mencetak karena kebijakan kantor sudah berubah</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menyerahkan kendala ini kepada bagian TI</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Mendampingi pejabat mencoba tanda tangan elektronik</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Mencetak dokumen sambil menyarankan beralih secara bertahap</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Tetap mencetak dokumen sesuai permintaan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 1, B = 3, C = 5, D = 4, E = 2. Jawaban terbaik: <b>C</b>.</p><p>Pendampingan mempercepat adopsi tanpa memaksa. Tanda tangan elektronik tersertifikasi sah secara hukum.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/teknologi-informasi/#soal-3",
+      "fingerprint": "ac1820f4a4496ec8892fef8c69c5c84471b48bbee2516c9038bcc7c24c880fe5"
+    },
+    {
+      "number": 4,
+      "source_id": "soal-4",
+      "question_html": "<div class=\"qs\">Akun aplikasi kepegawaian rekanmu terkunci, lalu ia meminjam akunmu untuk menyelesaikan laporan. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Memberikan kata sandi, lalu segera menggantinya setelah dipakai</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Login dengan akunmu dan membiarkan rekan memakai komputermu</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menyarankannya menunggu sampai akunnya terbuka kembali</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Mengerjakan laporannya memakai akunmu atas nama rekan tersebut</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menolak dan membantunya menghubungi admin untuk membuka akun</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 1, B = 2, C = 4, D = 3, E = 5. Jawaban terbaik: <b>E</b>.</p><p>Akun bersifat pribadi dan menjadi dasar jejak audit. Membantu memulihkan akun rekan adalah solusi aman.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/teknologi-informasi/#soal-4",
+      "fingerprint": "52e139be150bf1e547948b7074b024ffdf764219d57c85ae70fbe3acb01999b4"
+    },
+    {
+      "number": 5,
+      "source_id": "soal-5",
+      "question_html": "<div class=\"qs\">Kamu mengelola media sosial instansi. Sebuah unggahan keliru telanjur dibagikan ratusan kali. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Menyunting unggahan dan memperbaiki angka yang salah</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menjawab pertanyaan warga satu per satu di kolom komentar</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Membiarkan karena unggahan telanjur menyebar luas</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Mengunggah ralat yang jelas dan menyematkannya di akun</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menghapus unggahan itu secepatnya tanpa penjelasan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 4, B = 2, C = 1, D = 5, E = 3. Jawaban terbaik: <b>D</b>.</p><p>Ralat terbuka menjaga kepercayaan publik. Menyunting saja membuat warga yang sudah membaca tetap salah informasi.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/teknologi-informasi/#soal-5",
+      "fingerprint": "915169f8ae6a7918e4179642b1c9423c64250afe23c0036f7042c6ef82ff59b8"
+    },
+    {
+      "number": 6,
+      "source_id": "soal-6",
+      "question_html": "<div class=\"qs\">Data penting unitmu hanya tersimpan di satu komputer kerja. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Mengunggah data ke penyimpanan awan pribadi</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Membiarkan karena komputer itu belum pernah bermasalah</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Mengusulkan pencadangan ke penyimpanan resmi</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menyalin data ke diska lepas pribadi</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Mencetak data tersebut sebagai cadangan di lemari arsip</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 2, B = 1, C = 5, D = 3, E = 4. Jawaban terbaik: <b>C</b>.</p><p>Penyimpanan resmi menjaga ketersediaan sekaligus keamanan data. Penyimpanan pribadi berisiko bocor.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/teknologi-informasi/#soal-6",
+      "fingerprint": "3bf943bb2af7c4d116b71eedc075b4dbb35bf05515a2236d79984a549448ed83"
+    },
+    {
+      "number": 7,
+      "source_id": "soal-7",
+      "question_html": "<div class=\"qs\">Aplikasi baru di kantormu sulit dipakai sehingga banyak pegawai kembali ke cara manual. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Ikut memakai cara manual sampai aplikasi diperbaiki</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menyampaikan keluhan tentang aplikasi kepada atasan</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Mempelajari aplikasi sendiri sampai mahir menggunakannya</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menunggu pembaruan aplikasi dari pengembangnya</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menyampaikan kendala pengguna kepada pengembang</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 1, B = 3, C = 4, D = 2, E = 5. Jawaban terbaik: <b>E</b>.</p><p>Umpan balik terstruktur memperbaiki aplikasi untuk semua pengguna.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/teknologi-informasi/#soal-7",
+      "fingerprint": "9f127b47d0c686168cf4da6f633f4a33402f4d81b3c67f609b39ea788d1dc0c7"
+    },
+    {
+      "number": 8,
+      "source_id": "soal-8",
+      "question_html": "<div class=\"qs\">Kamu menemukan celah keamanan pada aplikasi layanan yang membuat data warga bisa dilihat orang lain. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Mengunggah temuan di media sosial agar segera diperbaiki</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mencoba celah itu lagi untuk memastikan temuanmu benar</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Mencatat temuan itu</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Memberi tahu rekan kerja agar berhati-hati memakai aplikasi</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Melapor ke tim keamanan informasi instansi</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 1, B = 2, C = 4, D = 3, E = 5. Jawaban terbaik: <b>E</b>.</p><p>Pengungkapan bertanggung jawab melalui jalur resmi mencegah penyalahgunaan sebelum celah diperbaiki.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/teknologi-informasi/#soal-8",
+      "fingerprint": "a71b6e6ff47b235ba81c48d8adcec195253572142f8c79576f2a24400921423b"
+    },
+    {
+      "number": 9,
+      "source_id": "soal-9",
+      "question_html": "<div class=\"qs\">Pimpinan meminta laporan dikirim melalui aplikasi pesan pribadi, padahal kantor sudah memiliki sistem persuratan elektronik. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Mengirim lewat sistem resmi dan mengabari pimpinan lewat pesan</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menanyakan aturan pengiriman laporan kepada bagian TI</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menolak mengirim lewat aplikasi pesan karena tidak resmi</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Mengirim lewat aplikasi pesan sesuai permintaan pimpinan</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Mengirim lewat aplikasi pesan dan sistem resmi sekaligus</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 5, B = 3, C = 1, D = 2, E = 4. Jawaban terbaik: <b>A</b>.</p><p>Sistem resmi menjamin keamanan dan arsip, sedangkan pemberitahuan lewat pesan tetap memenuhi kebutuhan pimpinan.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/teknologi-informasi/#soal-9",
+      "fingerprint": "b0c6fd60e49c64e3b7254a08a4be335f0e157e343330b85624818c5eef443566"
+    },
+    {
+      "number": 10,
+      "source_id": "soal-10",
+      "question_html": "<div class=\"qs\">Pelatihan analisis data gratis dibuka secara daring di luar jam kerja, dan tugasmu banyak berkaitan dengan data. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Tidak ikut karena pelatihan di luar jam kerja</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mengikuti pelatihan bila diwajibkan oleh atasan</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Mendaftar dan mengikuti sesi yang menarik saja</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menunggu pelatihan resmi yang diadakan oleh kantor</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Mengikuti pelatihan dan menerapkan hasilnya</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 1, B = 3, C = 2, D = 4, E = 5. Jawaban terbaik: <b>E</b>.</p><p>Pengembangan diri yang relevan dengan tugas menunjukkan sikap adaptif dan kompeten.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/teknologi-informasi/#soal-10",
+      "fingerprint": "db6c1cfe59f6a2994b826e00c07b6b6d3f3260f1b4569991ef50721cb938bd40"
+    }
+  ]
+}

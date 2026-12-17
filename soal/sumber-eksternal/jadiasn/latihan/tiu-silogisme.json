@@ -1,0 +1,167 @@
+{
+  "provider": "jadiasn",
+  "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/silogisme/",
+  "checked_on": "2026-12-16",
+  "questions": [
+    {
+      "number": 1,
+      "source_id": "soal-1",
+      "question_html": "<div class=\"qs\">Semua pegawai yang lulus orientasi mendapat nomor induk pegawai.<br/>Semua pegawai yang mendapat nomor induk pegawai menerima tunjangan kinerja.<br/>Sebagian pegawai Bagian Umum lulus orientasi.<br/>Simpulan yang paling tepat adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Sebagian pegawai Bagian Umum menerima tunjangan kinerja</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Semua penerima tunjangan kinerja lulus orientasi</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Semua pegawai Bagian Umum menerima tunjangan kinerja</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Tidak ada pegawai Bagian Umum yang belum lulus orientasi</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Sebagian pegawai Bagian Umum tidak mendapat nomor induk</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>A</b> (Sebagian pegawai Bagian Umum menerima tunjangan kinerja).</p><p>Premis pertama dan kedua membentuk rantai: lulus orientasi → nomor induk → tunjangan kinerja. Sebagian pegawai Bagian Umum lulus orientasi, sehingga sebagian pegawai Bagian Umum pasti menerima tunjangan kinerja. Tentang pegawai Bagian Umum yang lain tidak ada informasi, sehingga pilihan A, D, dan E tidak pasti. Pilihan C adalah kebalikan rantai, yang tidak berlaku.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/silogisme/#soal-1",
+      "fingerprint": "2323f433d159826adf9bde6a85c4e9f339123d715ea99e9acda91231d89e3ec5"
+    },
+    {
+      "number": 2,
+      "source_id": "soal-2",
+      "question_html": "<div class=\"qs\">Jika server utama mengalami gangguan, layanan daring dialihkan ke server cadangan.<br/>Jika layanan daring dialihkan ke server cadangan, kecepatan akses menurun.<br/>Hari ini kecepatan akses layanan daring tidak menurun.<br/>Simpulan yang paling tepat adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Server utama hari ini mengalami gangguan</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Layanan daring hari ini memakai server cadangan</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Server cadangan hari ini tidak dapat digunakan</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Server utama hari ini tidak mengalami gangguan</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Kecepatan akses tidak dipengaruhi server cadangan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>D</b> (Server utama hari ini tidak mengalami gangguan).</p><p>Dua premis pertama membentuk silogisme hipotetis: jika server utama gangguan, kecepatan akses menurun. Kecepatan akses tidak menurun, sehingga dengan modus tollens server utama tidak mengalami gangguan.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/silogisme/#soal-2",
+      "fingerprint": "7664fbaaa4c103171b621809cfe83eebc6a2f5af95083ae5e7cd11d42133cedd"
+    },
+    {
+      "number": 3,
+      "source_id": "soal-3",
+      "question_html": "<div class=\"qs\">Tidak ada peserta yang membawa ponsel diizinkan masuk ruang ujian.<br/>Semua peserta yang diizinkan masuk ruang ujian telah lulus verifikasi berkas.<br/>Andi membawa ponsel ke lokasi ujian.<br/>Simpulan yang paling tepat adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Andi diizinkan masuk setelah menitipkan ponsel</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Semua peserta tanpa ponsel boleh masuk ruangan</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Andi tidak lulus verifikasi berkas</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Andi lulus verifikasi lalu masuk ruang ujian</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Andi tidak diizinkan masuk ruang ujian</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (Andi tidak diizinkan masuk ruang ujian).</p><p>Premis pertama dan ketiga langsung menghasilkan simpulan: Andi membawa ponsel, sehingga Andi tidak diizinkan masuk ruang ujian. Status verifikasi berkas Andi tidak dapat dipastikan, karena premis kedua hanya berbicara tentang peserta yang diizinkan masuk.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/silogisme/#soal-3",
+      "fingerprint": "743e74bcf344c45cb1ccc7f91675f33835c673280edbbfbc6b965de740fc4247"
+    },
+    {
+      "number": 4,
+      "source_id": "soal-4",
+      "question_html": "<div class=\"qs\">Semua peserta pelatihan kepemimpinan adalah pejabat struktural.<br/>Sebagian pejabat struktural berlatar belakang pendidikan hukum.<br/>Semua pejabat struktural wajib menyampaikan LHKPN.<br/>Simpulan yang paling tepat adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Semua lulusan hukum adalah pejabat struktural</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Semua yang wajib menyampaikan LHKPN adalah peserta pelatihan</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Sebagian peserta pelatihan berlatar belakang hukum</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Semua peserta pelatihan wajib menyampaikan LHKPN</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Sebagian pejabat struktural tidak wajib menyampaikan LHKPN</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>D</b> (Semua peserta pelatihan wajib menyampaikan LHKPN).</p><p>Peserta pelatihan → pejabat struktural → wajib LHKPN, sehingga semua peserta pelatihan wajib menyampaikan LHKPN. Pilihan A belum pasti karena pejabat yang berlatar belakang hukum bisa saja tidak ada yang mengikuti pelatihan. Pilihan B adalah kebalikan yang tidak berlaku.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/silogisme/#soal-4",
+      "fingerprint": "2b45974a98632b75db4bf94d06607e2d759f9e0b8efd623d9748ca7a4969c57a"
+    },
+    {
+      "number": 5,
+      "source_id": "soal-5",
+      "question_html": "<div class=\"qs\">Jika rapat koordinasi diadakan di Aula A, Kepala Dinas memimpin rapat.<br/>Jika rapat koordinasi tidak diadakan di Aula A, rapat diadakan di Aula B dan setiap peserta membawa laptop.<br/>Kepala Dinas tidak memimpin rapat koordinasi.<br/>Simpulan yang paling tepat adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Rapat di Aula B, tetapi peserta tidak membawa laptop</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Rapat diadakan di Aula A tanpa dipimpin Kepala Dinas</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Rapat di Aula B dan peserta membawa laptop</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Rapat tetap diadakan bergantian di Aula A dan Aula B</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Rapat ditunda sampai Kepala Dinas dapat memimpin</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (Rapat di Aula B dan peserta membawa laptop).</p><p>Kepala Dinas tidak memimpin, sehingga dengan modus tollens rapat tidak diadakan di Aula A. Berdasarkan premis kedua (modus ponens), rapat diadakan di Aula B dan setiap peserta membawa laptop.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/silogisme/#soal-5",
+      "fingerprint": "8ece05ed85e6fd56f198df007fffd18f68119bb08e671f217f0d23d8ed9e4ad6"
+    },
+    {
+      "number": 6,
+      "source_id": "soal-6",
+      "question_html": "<div class=\"qs\">Semua kendaraan dinas yang berusia lebih dari 10 tahun harus dilelang.<br/>Sebagian kendaraan dinas di Dinas Perhubungan berusia lebih dari 10 tahun.<br/>Kendaraan yang akan dilelang tidak boleh dipakai untuk perjalanan dinas.<br/>Simpulan yang paling tepat adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Kendaraan yang tidak dilelang berusia di bawah 10 tahun</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Kendaraan Dinas Perhubungan boleh dipakai untuk perjalanan dinas</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Sebagian kendaraan Dinas Perhubungan tidak boleh dipakai dinas</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Semua kendaraan dinas yang dilelang milik Dinas Perhubungan</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Semua kendaraan Dinas Perhubungan harus dilelang</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (Sebagian kendaraan Dinas Perhubungan tidak boleh dipakai dinas).</p><p>Kendaraan Dinas Perhubungan yang berusia lebih dari 10 tahun harus dilelang, dan kendaraan yang akan dilelang tidak boleh dipakai untuk perjalanan dinas. Karena hanya sebagian, simpulannya: sebagian kendaraan Dinas Perhubungan tidak boleh dipakai untuk perjalanan dinas.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/silogisme/#soal-6",
+      "fingerprint": "698826e12e9d0d43a0d296545c99c831822b28ef1eae3dc4e391711039e0b549"
+    },
+    {
+      "number": 7,
+      "source_id": "soal-7",
+      "question_html": "<div class=\"qs\">Bacalah narasi berikut.<br/><br/>\"Setiap pelamar yang dinyatakan lulus seleksi administrasi mendapat kartu ujian. Peserta hanya dapat mengikuti SKD jika membawa kartu ujian dan KTP asli. Dina dinyatakan lulus seleksi administrasi, tetapi pada hari ujian ia lupa membawa KTP asli dan tidak sempat mengambilnya.\"<br/><br/>Simpulan yang paling tepat berdasarkan narasi tersebut adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Dina tidak dapat mengikuti SKD hari itu</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Dina dinyatakan gugur seleksi administrasi</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Dina tidak mendapat kartu ujian</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Dina cukup menunjukkan kartu ujian saja</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Dina tetap dapat mengikuti SKD hari itu</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>A</b> (Dina tidak dapat mengikuti SKD hari itu).</p><p>\"Hanya jika\" berarti mengikuti SKD → membawa kartu ujian dan KTP asli. Dina tidak membawa KTP asli, sehingga ia tidak dapat mengikuti SKD hari itu. Dina tetap mendapat kartu ujian karena lulus seleksi administrasi.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/silogisme/#soal-7",
+      "fingerprint": "d91b027463ce214f653076c32b1c02a1f5b5c591c35217070b397fc155a9216b"
+    },
+    {
+      "number": 8,
+      "source_id": "soal-8",
+      "question_html": "<div class=\"qs\">Bacalah narasi berikut.<br/><br/>\"Di Kabupaten Makmur, semua puskesmas yang melayani rawat inap wajib memiliki dokter jaga 24 jam. Sebagian puskesmas di kecamatan pesisir sudah melayani rawat inap. Puskesmas Bahari tidak memiliki dokter jaga 24 jam.\"<br/><br/>Simpulan yang paling tepat berdasarkan narasi tersebut adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Sebagian puskesmas pesisir tidak punya dokter jaga</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Puskesmas Bahari melayani rawat inap tanpa dokter</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Puskesmas Bahari tidak melayani rawat inap</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Semua puskesmas pesisir punya dokter jaga 24 jam</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Puskesmas Bahari berada di luar kecamatan pesisir</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (Puskesmas Bahari tidak melayani rawat inap).</p><p>Melayani rawat inap → memiliki dokter jaga 24 jam. Puskesmas Bahari tidak memiliki dokter jaga 24 jam, sehingga dengan modus tollens Puskesmas Bahari tidak melayani rawat inap. Letak Puskesmas Bahari tidak dapat dipastikan.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/silogisme/#soal-8",
+      "fingerprint": "360bde8d911b1ef8c891b9445d38c49ca910951c4a52a04bd52713dce4385c79"
+    },
+    {
+      "number": 9,
+      "source_id": "soal-9",
+      "question_html": "<div class=\"qs\">Bacalah narasi berikut.<br/><br/>\"Dalam program magang nasional, tidak ada peserta yang menerima uang saku dari dua instansi sekaligus. Semua peserta yang ditempatkan di BUMN menerima uang saku dari BUMN tempatnya magang. Sebagian peserta yang ditempatkan di BUMN juga mengikuti kelas daring dari kementerian.\"<br/><br/>Simpulan yang paling tepat berdasarkan narasi tersebut adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Sebagian peserta kelas daring menerima uang saku BUMN</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Peserta kelas daring menerima uang saku kementerian</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Sebagian peserta di BUMN tidak menerima uang saku</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Peserta di BUMN juga mendapat uang saku kementerian</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Semua peserta kelas daring ditempatkan di BUMN</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>A</b> (Sebagian peserta kelas daring menerima uang saku BUMN).</p><p>Peserta di BUMN yang mengikuti kelas daring tetap menerima uang saku dari BUMN. Karena sebagian peserta BUMN mengikuti kelas daring, sebagian peserta kelas daring pasti menerima uang saku dari BUMN. Pilihan B bertentangan dengan aturan tidak boleh menerima dari dua instansi.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/silogisme/#soal-9",
+      "fingerprint": "7091902003a482a4fb429aa8dd0cf540d244fb0bbaef97cd5279c3f9980f132d"
+    },
+    {
+      "number": 10,
+      "source_id": "soal-10",
+      "question_html": "<div class=\"qs\">Bacalah narasi berikut.<br/><br/>\"Untuk mempercepat layanan, kantor imigrasi menetapkan bahwa pemohon paspor datang sesuai jadwal antrean daring atau mengambil nomor di loket khusus lansia. Loket khusus lansia hanya melayani pemohon berusia 60 tahun ke atas. Pak Hasan berusia 52 tahun dan sudah dilayani hari ini.\"<br/><br/>Simpulan yang paling tepat berdasarkan narasi tersebut adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pak Hasan harus kembali lagi pada hari lain</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pak Hasan datang sesuai jadwal antrean daring</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Pak Hasan datang tanpa jadwal antrean daring</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Pak Hasan dilayani melalui loket khusus lansia</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Pak Hasan mendapat pengecualian dari petugas</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (Pak Hasan datang sesuai jadwal antrean daring).</p><p>Pemohon dilayani lewat antrean daring atau loket lansia. Loket lansia hanya untuk usia 60 tahun ke atas, sedangkan Pak Hasan berusia 52 tahun. Dengan silogisme disjungtif, Pak Hasan datang sesuai jadwal antrean daring.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/silogisme/#soal-10",
+      "fingerprint": "40bf732911d8627effa5bf8853e79febf2a0511d6f1c158a2df2051d3a2aa7e0"
+    }
+  ]
+}

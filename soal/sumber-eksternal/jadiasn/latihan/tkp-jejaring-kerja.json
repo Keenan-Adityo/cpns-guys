@@ -1,0 +1,167 @@
+{
+  "provider": "jadiasn",
+  "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/jejaring-kerja/",
+  "checked_on": "2026-12-16",
+  "questions": [
+    {
+      "number": 1,
+      "source_id": "soal-1",
+      "question_html": "<div class=\"qs\">Unitmu dan unit lain sama-sama meminta data yang sama dari desa sehingga perangkat desa mengeluh. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Meminta unit lain berhenti meminta data yang sama kepada desa</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mengajak unit lain memakai satu formulir dan berbagi data bersama</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Melaporkan keluhan perangkat desa kepada pimpinan kedua unit</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Tetap meminta data karena sudah menjadi tugas resmi unitmu</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menyederhanakan formulir unitmu agar desa lebih cepat mengisinya</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 2, B = 5, C = 4, D = 1, E = 3. Jawaban terbaik: <b>B</b>.</p><p>Kolaborasi dan berbagi data menghilangkan duplikasi, sejalan dengan prinsip Satu Data Indonesia.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/jejaring-kerja/#soal-1",
+      "fingerprint": "0e7711ae36f296ad7f79745b05d5f30d1ca9edc4ca74079a0011e125102f7d8b"
+    },
+    {
+      "number": 2,
+      "source_id": "soal-2",
+      "question_html": "<div class=\"qs\">Kamu memimpin tim lintas instansi. Satu anggota dari instansi lain jarang hadir dan tugasnya tidak selesai. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Mencatat ketidakhadirannya untuk dimuat dalam laporan akhir tim</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menanyakan kendalanya dan menyepakati ulang tugasnya</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Mengerjakan sendiri tugasnya</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Melapor kepada pimpinan instansinya</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Mengeluarkannya dari grup koordinasi dan mencari pengganti</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 2, B = 5, C = 3, D = 4, E = 1. Jawaban terbaik: <b>B</b>.</p><p>Memahami kendala dan menyepakati ulang tugas menjaga hubungan antarinstansi. Melapor kepada pimpinannya dilakukan bila cara ini tidak berhasil.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/jejaring-kerja/#soal-2",
+      "fingerprint": "1db82496fc895b76333ca06570f2b2e9bf6daa1efb80228f79d88aaa028b1f3e"
+    },
+    {
+      "number": 3,
+      "source_id": "soal-3",
+      "question_html": "<div class=\"qs\">Dalam rapat koordinasi, usulanmu ditolak dan usulan instansi lain dipilih, padahal menurutmu kurang efektif. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Mendukung keputusan dan mencatat risikonya agar dapat dipantau</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menerima keputusan dan tidak menyampaikan pendapat apa pun lagi</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menyampaikan keberatan kepada pimpinan setelah rapat selesai</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Meminta rapat lanjutan</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menerima keputusan, tetapi tidak ikut dalam tim pelaksananya</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 5, B = 4, C = 3, D = 2, E = 1. Jawaban terbaik: <b>A</b>.</p><p>Keputusan bersama dihormati, sementara catatan risiko membantu evaluasi pelaksanaan.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/jejaring-kerja/#soal-3",
+      "fingerprint": "345c61a4966fb51b17eb57df545052070e331f855422f4efacfba8d54a159997"
+    },
+    {
+      "number": 4,
+      "source_id": "soal-4",
+      "question_html": "<div class=\"qs\">Kamu butuh data dari instansi lain untuk laporan yang tenggatnya besok, padahal permintaan resmi biasanya diproses seminggu. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Meminta data kepada kenalan di instansi itu tanpa surat resmi</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Meminta perpanjangan tenggat laporan kepada atasan langsungmu</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Memakai data perkiraan dan memberi catatan bahwa data sementara</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Meminta atasan menghubungi pimpinan instansi tersebut langsung</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Mengirim surat resmi lalu menelepon kontak di sana</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 1, B = 2, C = 3, D = 4, E = 5. Jawaban terbaik: <b>E</b>.</p><p>Jalur resmi tetap ditempuh, dan komunikasi langsung mempercepat proses tanpa melanggar tata kelola data.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/jejaring-kerja/#soal-4",
+      "fingerprint": "88633d4bc2ee2b491924a2a629c11ff4684d857fb987c8a359831524ac091056"
+    },
+    {
+      "number": 5,
+      "source_id": "soal-5",
+      "question_html": "<div class=\"qs\">Rekan dari unit lain meminta bantuanmu, padahal pekerjaanmu sendiri belum selesai. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Membantu sedikit sambil tetap mengerjakan tugasmu sendiri</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Membantunya lebih dulu dan menunda pekerjaanmu sendiri</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menyarankan ia meminta bantuan rekan lain yang lebih senggang</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menyampaikan kondisimu dan membantu setelahnya</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menolak karena pekerjaanmu sendiri harus diutamakan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 2, B = 3, C = 4, D = 5, E = 1. Jawaban terbaik: <b>D</b>.</p><p>Kolaborasi yang baik tidak mengorbankan tanggung jawab utama. Komunikasi terbuka tentang kapasitas membantu kedua pihak.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/jejaring-kerja/#soal-5",
+      "fingerprint": "60b52f3198ed3112f84d086ab281917be7e4277eb00647c97ac35fdd53739339"
+    },
+    {
+      "number": 6,
+      "source_id": "soal-6",
+      "question_html": "<div class=\"qs\">Kamu bergabung dalam grup kerja yang sebagian besar anggotanya pegawai senior, dan usulanmu sering diabaikan. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Menyampaikan keberatan secara terbuka di grup kerja</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menyiapkan usulan berbasis data yang lebih kuat</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Meminta pindah ke grup kerja yang lebih terbuka</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menyampaikan usulan lewat atasan</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Berhenti memberi usulan dan mengikuti keputusan senior</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 4, B = 5, C = 2, D = 3, E = 1. Jawaban terbaik: <b>B</b>.</p><p>Usulan yang didukung data dan disampaikan dengan santun lebih mudah diterima.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/jejaring-kerja/#soal-6",
+      "fingerprint": "6441857c10e88ca6855f08e1cdf1831796bef7f9cab74cb4a9d5cd87a2627297"
+    },
+    {
+      "number": 7,
+      "source_id": "soal-7",
+      "question_html": "<div class=\"qs\">Sebuah lembaga swadaya masyarakat mengkritik program unitmu secara terbuka di media. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Meminta bagian hukum menilai apakah ada unsur pencemaran</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mengusulkan dialog untuk menampung masukannya</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Mengabaikan kritik</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menyiapkan klarifikasi resmi berisi data capaian program</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Membalas kritik tersebut di akun media sosial instansi</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 1, B = 5, C = 3, D = 4, E = 2. Jawaban terbaik: <b>B</b>.</p><p>Dialog mengubah kritik menjadi masukan dan memperkuat jejaring. Klarifikasi berbasis data juga baik, tetapi kurang membuka kerja sama.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/jejaring-kerja/#soal-7",
+      "fingerprint": "6e8327d6b5a3e4849117ace663fa98cca6f785615f1c6036cd353e36f57f4847"
+    },
+    {
+      "number": 8,
+      "source_id": "soal-8",
+      "question_html": "<div class=\"qs\">Kamu diminta mewakili kantor dalam forum daerah, tetapi materinya di luar bidangmu. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Hadir dan mencatat seluruh pembahasan</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Hadir dan menyampaikan pendapat sesuai pemahamanmu sendiri</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menolak penugasan karena materinya bukan bidang tugasmu</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Mempelajari materi dan berkoordinasi lebih dulu</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Meminta pegawai yang membidangi materi itu menggantikanmu</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 3, B = 2, C = 1, D = 5, E = 4. Jawaban terbaik: <b>D</b>.</p><p>Persiapan dan koordinasi membuat kehadiranmu bermanfaat bagi kantor.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/jejaring-kerja/#soal-8",
+      "fingerprint": "1e4d58b78bc21e96aa61b735e3506ce7a76366b6a623bd8620d5de1831433af3"
+    },
+    {
+      "number": 9,
+      "source_id": "soal-9",
+      "question_html": "<div class=\"qs\">Dua rekan satu tim berselisih tentang pembagian tugas sehingga pekerjaan tim terhambat. Kamu bukan ketua tim. Sikap kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Tidak ikut campur karena pembagian tugas wewenang ketua tim</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mengerjakan sendiri bagian yang terhambat</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Mendukung rekan yang pendapatnya menurutmu paling masuk akal</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Mengajak keduanya berdiskusi mencari pembagian yang adil</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Melaporkan perselisihan tersebut kepada ketua tim secepatnya</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 1, B = 3, C = 2, D = 5, E = 4. Jawaban terbaik: <b>D</b>.</p><p>Menjadi penengah mempercepat penyelesaian konflik. Melibatkan ketua tim tetap perlu bila diskusi tidak berhasil.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/jejaring-kerja/#soal-9",
+      "fingerprint": "f4e1e03e0b55046f3045d1e64b639340f69e6f13d8ddfcd1db1543422dfaa885"
+    },
+    {
+      "number": 10,
+      "source_id": "soal-10",
+      "question_html": "<div class=\"qs\">Kamu mengetahui dinas lain sudah memiliki aplikasi yang serupa dengan aplikasi yang sedang direncanakan unitmu. Tindakan kamu adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Mengkaji aplikasi itu dan mengusulkan pemakaian bersama</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Tetap membuat aplikasi sendiri</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Membatalkan rencana unitmu dan meminta salinan aplikasinya</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Meminta kode sumber aplikasi itu kepada pengembangnya</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Membuat aplikasi baru yang lebih lengkap dari milik dinas itu</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Skor setiap pilihan: A = 5, B = 2, C = 4, D = 1, E = 3. Jawaban terbaik: <b>A</b>.</p><p>Berbagi pakai aplikasi sejalan dengan prinsip SPBE yang menekankan efisiensi dan interoperabilitas.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/jejaring-kerja/#soal-10",
+      "fingerprint": "d58da9cfcd40defd26e257585435dc73418f48d01d8680ef6feab5ae517e3994"
+    }
+  ]
+}

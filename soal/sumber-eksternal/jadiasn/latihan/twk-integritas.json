@@ -1,0 +1,167 @@
+{
+  "provider": "jadiasn",
+  "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/integritas/",
+  "checked_on": "2026-12-16",
+  "questions": [
+    {
+      "number": 1,
+      "source_id": "soal-1",
+      "question_html": "<div class=\"qs\">Seorang ASN menerima bingkisan dari pemohon izin yang berkasnya sedang ia proses dan tidak dapat menolaknya karena dikirim ke rumah. Menurut ketentuan tentang gratifikasi, langkah yang tepat adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Menyimpannya karena ia tidak pernah meminta bingkisan tersebut</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Membagikan bingkisan tersebut kepada seluruh rekan kerja di unitnya</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Melapor ke KPK atau UPG paling lambat 30 hari kerja sejak diterima</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Melaporkannya sekali setahun bersamaan dengan pengisian LHKPN</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Mengembalikan bingkisan kepada pemohon setelah izinnya diterbitkan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (Melapor ke KPK atau UPG paling lambat 30 hari kerja sejak diterima).</p><p>Gratifikasi yang berhubungan dengan jabatan wajib dilaporkan kepada KPK paling lambat 30 hari kerja sejak diterima (Pasal 12C UU Tipikor). Laporan dapat disampaikan melalui unit pengendali gratifikasi di instansi.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/integritas/#soal-1",
+      "fingerprint": "86547c207bb8cdebecf9d75a67c3bf65527c98c1c1cac1de4415c20644493416"
+    },
+    {
+      "number": 2,
+      "source_id": "soal-2",
+      "question_html": "<div class=\"qs\">Kamu ditunjuk sebagai anggota panitia penilai tender, lalu mengetahui bahwa salah satu peserta adalah perusahaan milik kakak kandungmu. Tindakan yang paling sesuai prinsip integritas adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Meminta kakaknya menarik diri dari tender demi menjaga nama baik</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mengundurkan diri dari kepanitiaan tanpa menjelaskan alasannya</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Memberi nilai lebih ketat kepada perusahaan kakak agar tetap netral</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Tetap menilai secara objektif tanpa perlu memberi tahu siapa pun</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menyatakan konflik kepentingan dan tidak ikut menilai penawarannya</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (Menyatakan konflik kepentingan dan tidak ikut menilai penawarannya).</p><p>Konflik kepentingan harus diungkapkan dan dikelola, bukan disembunyikan. Pernyataan terbuka disertai penarikan diri dari penilaian menjaga objektivitas proses. Memberi nilai rendah juga tidak objektif.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/integritas/#soal-2",
+      "fingerprint": "8267ff22eea78e51b3caec9b31b2c9f091e235bd2e05e8517de784726d98988b"
+    },
+    {
+      "number": 3,
+      "source_id": "soal-3",
+      "question_html": "<div class=\"qs\">Atasan meminta kamu menandatangani daftar hadir perjalanan dinas yang tidak pernah dilaksanakan, dengan alasan \"semua unit melakukannya\". Sikap yang paling tepat adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Mengunggah kejadian tersebut ke media sosial agar segera diusut</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menolak dan melapor lewat whistleblowing system bila ditekan</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menandatangani tetapi menolak menerima uang perjalanannya</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Mengajukan mutasi ke unit lain tanpa melaporkan kejadian itu</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menandatangani karena perintah atasan wajib dilaksanakan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (Menolak dan melapor lewat whistleblowing system bila ditekan).</p><p>Perjalanan dinas fiktif adalah tindak pidana korupsi. ASN wajib menolak perintah yang melanggar hukum. Saluran whistleblowing resmi melindungi pelapor, sedangkan mengunggah ke media sosial dapat melanggar kode etik dan tidak menyelesaikan masalah.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/integritas/#soal-3",
+      "fingerprint": "62039c54af0f237ea0a45bac29b28906f95d0e54794d7f81d5d2def25654483f"
+    },
+    {
+      "number": 4,
+      "source_id": "soal-4",
+      "question_html": "<div class=\"qs\">Dalam nilai dasar ASN BerAKHLAK, perilaku \"menggunakan kekayaan dan barang milik negara secara bertanggung jawab, efektif, dan efisien\" merupakan panduan dari nilai ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Berorientasi pelayanan</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Akuntabel</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Loyal</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Adaptif</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Kompeten</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (Akuntabel).</p><p>Panduan perilaku Akuntabel meliputi melaksanakan tugas dengan jujur dan cermat, menggunakan barang milik negara secara bertanggung jawab, serta tidak menyalahgunakan kewenangan jabatan.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/integritas/#soal-4",
+      "fingerprint": "4e061eedcd0728ddc0bd72354775465a890d339a92a9280d5050981cd4fe24c1"
+    },
+    {
+      "number": 5,
+      "source_id": "soal-5",
+      "question_html": "<div class=\"qs\">Saat merekap capaian kinerja, kamu menemukan kesalahan input yang membuat capaian unit kamu tampak lebih tinggi dari kenyataan. Laporan belum dikirim. Tindakan yang paling tepat adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Menunggu apakah verifikator menemukan kesalahan tersebut</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menambahkan catatan kaki tanpa mengubah angka yang tercatat</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Membiarkan karena angka itu menguntungkan penilaian unit</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Memperbaiki angka secara diam-diam sebelum laporan dikirim</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Memperbaiki data sesuai fakta dan memberi tahu atasan</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (Memperbaiki data sesuai fakta dan memberi tahu atasan).</p><p>Integritas berarti melaporkan sesuai fakta meskipun hasilnya tidak menguntungkan. Memberi tahu atasan penting agar perubahan angka tercatat dan dipahami secara transparan.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/integritas/#soal-5",
+      "fingerprint": "aedb08b7d2f9625b8d08c7c34f48d6e440a083f4a4fb6bf2bf27efd7ad6aa36b"
+    },
+    {
+      "number": 6,
+      "source_id": "soal-6",
+      "question_html": "<div class=\"qs\">Pernyataan yang paling tepat menggambarkan makna integritas adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Bekerja keras melampaui jam kerja demi target organisasi</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Tidak pernah melakukan kesalahan dalam menjalankan tugas</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Keselarasan nilai, ucapan, dan tindakan, juga saat tidak diawasi</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menjaga hubungan baik dengan semua pihak di lingkungan kerja dan masyarakat</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Selalu menaati perintah atasan tanpa mempertanyakan alasannya</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (Keselarasan nilai, ucapan, dan tindakan, juga saat tidak diawasi).</p><p>Integritas berasal dari kata integer yang berarti utuh. Seseorang berintegritas bila nilai, ucapan, dan tindakannya selaras, baik saat diawasi maupun tidak.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/integritas/#soal-6",
+      "fingerprint": "045d7a3b3bdf1db0cbe83ef9211ae5ffe524153ef364159f423534b78376948f"
+    },
+    {
+      "number": 7,
+      "source_id": "soal-7",
+      "question_html": "<div class=\"qs\">Unit kerja yang telah memenuhi sebagian besar kriteria program Zona Integritas dan dinilai berhasil mencegah korupsi serta meningkatkan kualitas layanan mendapat predikat ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>WBK dan WBBM</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Sertifikat ISO 9001</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Nilai SAKIP A</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Penghargaan Adipura</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Opini WTP</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>A</b> (WBK dan WBBM).</p><p>Pembangunan Zona Integritas diatur dalam PermenPANRB Nomor 90 Tahun 2021. Unit yang berhasil mendapat predikat WBK, lalu dapat meningkat menjadi WBBM. Opini WTP adalah hasil audit laporan keuangan oleh BPK.</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/integritas/#soal-7",
+      "fingerprint": "f79a12f0b4ac8d8e20c529b7fb5871ffff939aee4424b8c0d5a254c856701a3e"
+    },
+    {
+      "number": 8,
+      "source_id": "soal-8",
+      "question_html": "<div class=\"qs\">Rekan kerja sering menitipkan presensi elektronik kepadamu saat ia terlambat. Ia beralasan hal itu wajar karena pekerjaannya tetap selesai. Sikap yang paling tepat adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Membantu sesekali saja bila alasannya benar-benar mendesak</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Langsung melaporkan kepada atasan tanpa bicara dengannya dulu</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Membantu dengan syarat ia mau menggantikan jadwal piketmu</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Membantu karena pekerjaan rekannya tetap selesai tepat waktu</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menolak dengan santun dan mengajaknya mengatur waktu berangkat</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (Menolak dengan santun dan mengajaknya mengatur waktu berangkat).</p><p>Menitip presensi adalah bentuk ketidakjujuran meski kecil. Menolak sambil memberi solusi menjaga integritas sekaligus hubungan kerja. Bila berulang, pelanggaran dapat dilaporkan.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/integritas/#soal-8",
+      "fingerprint": "e6c1cfb90baa94f0c0e64e13b156c1178b84e43d8234dc8c6d921df32d43ab90"
+    },
+    {
+      "number": 9,
+      "source_id": "soal-9",
+      "question_html": "<div class=\"qs\">Sembilan nilai antikorupsi yang dikampanyekan KPK meliputi jujur, peduli, mandiri, disiplin, tanggung jawab, kerja keras, sederhana, berani, dan adil. Seorang pegawai mengembalikan kelebihan pembayaran honor yang masuk ke rekeningnya. Nilai yang paling menonjol adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Kerja keras</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Mandiri</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Sederhana</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Berani</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Jujur</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (Jujur).</p><p>Mengembalikan uang yang bukan haknya, padahal tidak ada yang menagih, adalah wujud kejujuran. Nilai tanggung jawab juga terlihat, tetapi yang paling menonjol adalah kejujuran.</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/integritas/#soal-9",
+      "fingerprint": "1da45c5c55adac039a77d1d1138b427f4a22d5c01315e071f93048784ad4109c"
+    },
+    {
+      "number": 10,
+      "source_id": "soal-10",
+      "question_html": "<div class=\"qs\">Kepala seksi menerima undangan seminar dari vendor yang sedang mengikuti pengadaan di instansinya, lengkap dengan tiket pesawat dan hotel gratis. Tindakan yang paling tepat adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Mengirim staf sebagai pengganti agar tidak dianggap menolak</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Menolak fasilitasnya dan ikut dengan biaya dinas bila perlu</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Menerima, tetapi tidak memilih vendor itu dalam pengadaan</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Menerima karena seminar tersebut menambah kompetensi</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Menerima tiket pesawat, tetapi membayar sendiri biaya hotel</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (Menolak fasilitasnya dan ikut dengan biaya dinas bila perlu).</p><p>Fasilitas dari pihak yang berkepentingan dengan keputusan jabatan termasuk gratifikasi yang berpotensi suap. Jika kegiatan bermanfaat, keikutsertaan harus dibiayai sesuai ketentuan dinas agar tidak menimbulkan konflik kepentingan.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/integritas/#soal-10",
+      "fingerprint": "f5b47922316872b36ccd1aa3d986b150757374528ca9d9f7ca1746803aa82008"
+    }
+  ]
+}

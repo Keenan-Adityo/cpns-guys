@@ -1,0 +1,167 @@
+{
+  "provider": "jadiasn",
+  "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/soal-cerita/",
+  "checked_on": "2026-12-16",
+  "questions": [
+    {
+      "number": 1,
+      "source_id": "soal-1",
+      "question_html": "<div class=\"qs\">Tabel berikut menunjukkan jumlah pengunjung tiga layanan di sebuah Mal Pelayanan Publik.<div class=\"qtw\"><table class=\"qt\"><thead><tr><th>Layanan</th><th>Jan</th><th>Feb</th><th>Mar</th><th>Apr</th></tr></thead><tbody><tr><td>Paspor</td><td>420</td><td>380</td><td>450</td><td>530</td></tr><tr><td>SIM</td><td>600</td><td>640</td><td>590</td><td>620</td></tr><tr><td>NPWP</td><td>150</td><td>210</td><td>240</td><td>180</td></tr></tbody></table></div>Pernyataan yang benar berdasarkan tabel tersebut adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Total pengunjung Maret lebih banyak daripada Februari</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pengunjung layanan SIM selalu naik setiap bulan</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Kenaikan terbesar Paspor terjadi dari Februari ke Maret</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Rata-rata pengunjung NPWP adalah 200 orang per bulan</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Pengunjung SIM pada April lebih sedikit daripada Januari</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>A</b> (Total pengunjung Maret lebih banyak daripada Februari).</p><p>Total Februari = 380 + 640 + 210 = 1.230, sedangkan total Maret = 450 + 590 + 240 = 1.280, jadi pernyataan A benar. SIM turun pada Maret, kenaikan Paspor terbesar terjadi dari Maret ke April (+80), rata-rata NPWP 780 ÷ 4 = 195, dan SIM April (620) lebih banyak daripada Januari (600).</p></div>",
+      "answer_index_from_source": "0",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/soal-cerita/#soal-1",
+      "fingerprint": "3b186488fca01108f9bdc8bf0ac54291cb52271d00e20463350d31f4d0a9c270"
+    },
+    {
+      "number": 2,
+      "source_id": "soal-2",
+      "question_html": "<div class=\"qs\">Tabel berikut menunjukkan hasil tryout SKD lima peserta yang melamar formasi umum. Ambang batasnya TWK 65, TIU 80, dan TKP 166.<div class=\"qtw\"><table class=\"qt\"><thead><tr><th>Peserta</th><th>TWK</th><th>TIU</th><th>TKP</th></tr></thead><tbody><tr><td>Ani</td><td>70</td><td>85</td><td>160</td></tr><tr><td>Budi</td><td>90</td><td>75</td><td>180</td></tr><tr><td>Citra</td><td>65</td><td>80</td><td>166</td></tr><tr><td>Dodi</td><td>60</td><td>95</td><td>190</td></tr><tr><td>Eka</td><td>85</td><td>90</td><td>170</td></tr></tbody></table></div>Banyak peserta yang memenuhi ambang batas ketiga tes adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>1 orang</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>2 orang</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>3 orang</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>4 orang</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>5 orang</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (2 orang).</p><p>Peserta lulus bila ketiga nilainya mencapai ambang batas. Ani gagal di TKP (160), Budi gagal di TIU (75), dan Dodi gagal di TWK (60). Citra tepat mencapai ketiga ambang batas, dan Eka melampauinya. Jadi ada 2 orang.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/soal-cerita/#soal-2",
+      "fingerprint": "f4eec264df1352d88de7061b87289ef8937abd1d5e11d9c9c030c0b885984b2c"
+    },
+    {
+      "number": 3,
+      "source_id": "soal-3",
+      "question_html": "<div class=\"qs\">Sebuah unit kerja akan mencetak 1.000 lembar brosur dalam satu kali pesan. Tabel berikut menunjukkan tarif tiga percetakan.<div class=\"qtw\"><table class=\"qt\"><thead><tr><th>Percetakan</th><th>Harga cetak</th><th>Ongkos kirim</th></tr></thead><tbody><tr><td>P</td><td>Rp280/lembar</td><td>Rp60.000</td></tr><tr><td>Q</td><td>Rp350/lembar</td><td>Gratis</td></tr><tr><td>R</td><td>Rp140.000/500 lembar</td><td>Rp30.000</td></tr></tbody></table></div>Pilihan yang paling hemat beserta total biayanya adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Percetakan P, Rp340.000</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Percetakan Q, Rp350.000</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Percetakan R, Rp310.000</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Percetakan R, Rp340.000</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Percetakan P, Rp310.000</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (Percetakan R, Rp310.000).</p><p>P: 1.000 × Rp280 + Rp60.000 = Rp340.000. Q: 1.000 × Rp350 = Rp350.000. R: 2 paket × Rp140.000 + Rp30.000 = Rp310.000. Yang paling hemat adalah percetakan R dengan biaya Rp310.000.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/soal-cerita/#soal-3",
+      "fingerprint": "7e13db4dacbea7feb4c3941adb0e4c8e75751764f10bbe839f10476b8a48ffe9"
+    },
+    {
+      "number": 4,
+      "source_id": "soal-4",
+      "question_html": "<div class=\"qs\">Panitia membutuhkan konsumsi untuk 25 peserta rapat. Tabel berikut menunjukkan penawaran tiga katering.<div class=\"qtw\"><table class=\"qt\"><thead><tr><th>Katering</th><th>Harga/orang</th><th>Ketentuan</th></tr></thead><tbody><tr><td>A</td><td>Rp50.000</td><td>Tanpa biaya lain</td></tr><tr><td>B</td><td>Rp48.000</td><td>Ongkos antar Rp60.000</td></tr><tr><td>C</td><td>Rp52.000</td><td>Diskon 10% bila ≥ 20 orang</td></tr></tbody></table></div>Katering dengan total biaya paling rendah beserta biayanya adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Katering A, Rp1.250.000</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Katering B, Rp1.200.000</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Katering B, Rp1.260.000</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Katering C, Rp1.170.000</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Katering C, Rp1.300.000</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>D</b> (Katering C, Rp1.170.000).</p><p>A: 25 × Rp50.000 = Rp1.250.000. B: 25 × Rp48.000 + Rp60.000 = Rp1.260.000. C: 25 × Rp52.000 = Rp1.300.000, lalu diskon 10% menjadi Rp1.170.000. Yang paling rendah adalah katering C.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/soal-cerita/#soal-4",
+      "fingerprint": "204137869046ca8e295b9d005a6758596a95f3fed687e80fced9438aa75cfee6"
+    },
+    {
+      "number": 5,
+      "source_id": "soal-5",
+      "question_html": "<div class=\"qs\">Lantai sebuah ruang rapat berbentuk persegi panjang akan dipasangi karpet. Berapakah biaya pemasangan karpet tersebut?<br/>(1) Keliling ruang rapat 36 m dan panjangnya 12 m.<br/>(2) Harga karpet Rp150.000 per m², sudah termasuk pemasangan.</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Kedua pernyataan baru cukup jika digunakan bersama-sama</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Setiap pernyataan, secara terpisah, sudah cukup menjawab</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Kedua pernyataan bersama-sama pun masih belum cukup</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (Kedua pernyataan baru cukup jika digunakan bersama-sama).</p><p>Dari (1), lebar = 36 ÷ 2 − 12 = 6 m, sehingga luasnya 72 m², tetapi harga belum diketahui. Dari (2), harga diketahui, tetapi luasnya belum. Bersama-sama, biayanya 72 × Rp150.000 = Rp10.800.000. Jadi kedua pernyataan baru cukup bila digunakan bersama.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/soal-cerita/#soal-5",
+      "fingerprint": "18b2459d4e311e7c9929da7c3d46af22582f4d943ac6edaa4443623f4ff2f632"
+    },
+    {
+      "number": 6,
+      "source_id": "soal-6",
+      "question_html": "<div class=\"qs\">Berapakah usia Pak Rudi sekarang?<br/>(1) Lima tahun lalu, usia Pak Rudi dua kali usia anaknya saat itu. Anaknya sekarang berusia 20 tahun.<br/>(2) Pak Rudi akan pensiun 23 tahun lagi, tepat pada usia 58 tahun.</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Kedua pernyataan baru cukup jika digunakan bersama-sama</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Setiap pernyataan, secara terpisah, sudah cukup menjawab</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Kedua pernyataan bersama-sama pun masih belum cukup</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>D</b> (Setiap pernyataan, secara terpisah, sudah cukup menjawab).</p><p>Dari (1), lima tahun lalu anaknya berusia 15 tahun, sehingga usia Pak Rudi saat itu 30 tahun dan sekarang 35 tahun. Dari (2), usia Pak Rudi sekarang 58 − 23 = 35 tahun. Setiap pernyataan, secara terpisah, sudah cukup.</p></div>",
+      "answer_index_from_source": "3",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/soal-cerita/#soal-6",
+      "fingerprint": "63ffa8e35964efb41e699b8259e2f8ae342ca79fe15fb616c68b84941a819642"
+    },
+    {
+      "number": 7,
+      "source_id": "soal-7",
+      "question_html": "<div class=\"qs\">Tabel berikut menunjukkan pagu dan realisasi anggaran empat program sebuah dinas (dalam juta rupiah).<div class=\"qtw\"><table class=\"qt\"><thead><tr><th>Program</th><th>Pagu</th><th>Realisasi</th></tr></thead><tbody><tr><td>Pelatihan</td><td>400</td><td>340</td></tr><tr><td>Sosialisasi</td><td>250</td><td>225</td></tr><tr><td>Pengadaan</td><td>600</td><td>480</td></tr><tr><td>Monitoring</td><td>150</td><td>135</td></tr></tbody></table></div>Pernyataan yang benar berdasarkan tabel tersebut adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Persentase realisasi tertinggi ada pada Pengadaan</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Persentase realisasi program Pelatihan di bawah 80%</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Total realisasi sudah lebih dari 90% dari total pagu</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Sisa anggaran terbesar terdapat pada program Pelatihan</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Persentase realisasi Sosialisasi sama dengan Monitoring</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>E</b> (Persentase realisasi Sosialisasi sama dengan Monitoring).</p><p>Persentase realisasi: Pelatihan 85%, Sosialisasi 90%, Pengadaan 80%, Monitoring 90%. Jadi Sosialisasi sama dengan Monitoring. Total realisasi 1.180 dari 1.400 (sekitar 84%), dan sisa terbesar ada pada Pengadaan (120 juta).</p></div>",
+      "answer_index_from_source": "4",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/soal-cerita/#soal-7",
+      "fingerprint": "d8a046f5566f9204d721143f0ef0a8dc31d3ed5fc33ee6a9e45f174e6032bbbd"
+    },
+    {
+      "number": 8,
+      "source_id": "soal-8",
+      "question_html": "<div class=\"qs\">Tarif parkir di sebuah kantor: jam pertama Rp5.000, setiap jam berikutnya Rp3.000, dan biaya paling banyak Rp20.000 per hari. Lama parkir kurang dari satu jam dihitung satu jam. Tabel berikut menunjukkan waktu parkir seorang pegawai.<div class=\"qtw\"><table class=\"qt\"><thead><tr><th>Hari</th><th>Masuk</th><th>Keluar</th></tr></thead><tbody><tr><td>Senin</td><td>08.00</td><td>16.30</td></tr><tr><td>Selasa</td><td>09.00</td><td>11.00</td></tr><tr><td>Rabu</td><td>07.00</td><td>19.00</td></tr></tbody></table></div>Total biaya parkir pegawai tersebut selama tiga hari adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Rp45.000</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Rp48.000</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Rp52.000</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Rp57.000</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Rp75.000</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>B</b> (Rp48.000).</p><p>Senin 8,5 jam dihitung 9 jam: 5.000 + 8 × 3.000 = 29.000, dibatasi menjadi Rp20.000. Selasa 2 jam: 5.000 + 3.000 = Rp8.000. Rabu 12 jam melebihi batas, sehingga Rp20.000. Totalnya Rp48.000.</p></div>",
+      "answer_index_from_source": "1",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/soal-cerita/#soal-8",
+      "fingerprint": "0a0746f340ee1e1a319e8c5592bd90c9fe6bf4efc6ce029fde3829bdfbbc0fd3"
+    },
+    {
+      "number": 9,
+      "source_id": "soal-9",
+      "question_html": "<div class=\"qs\">Tiga pegawai akan mengerjakan tiga tugas, masing-masing tepat satu tugas. Tabel berikut menunjukkan waktu (menit) yang dibutuhkan setiap pegawai untuk tugas A, B, dan C.<div class=\"qtw\"><table class=\"qt\"><thead><tr><th>Pegawai</th><th>A</th><th>B</th><th>C</th></tr></thead><tbody><tr><td>Rina</td><td>40</td><td>30</td><td>50</td></tr><tr><td>Sena</td><td>35</td><td>45</td><td>40</td></tr><tr><td>Tomi</td><td>50</td><td>35</td><td>30</td></tr></tbody></table></div>Pembagian tugas dengan total waktu paling singkat adalah ...</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>Rina A, Sena B, Tomi C</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>Rina A, Sena C, Tomi B</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>Rina B, Sena A, Tomi C</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>Rina B, Sena C, Tomi A</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>Rina C, Sena A, Tomi B</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (Rina B, Sena A, Tomi C).</p><p>Hitung semua pembagian: Rina A, Sena B, Tomi C = 115 menit; Rina A, Sena C, Tomi B = 115; Rina B, Sena A, Tomi C = 30 + 35 + 30 = 95; Rina B, Sena C, Tomi A = 120; Rina C, Sena A, Tomi B = 120. Total paling singkat 95 menit.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/soal-cerita/#soal-9",
+      "fingerprint": "468299f28152ea89fbf28816fb5cb4f9959290e3a58e526c8698fda93711341e"
+    },
+    {
+      "number": 10,
+      "source_id": "soal-10",
+      "question_html": "<div class=\"qs\">Andi dapat menyelesaikan sebuah pekerjaan dalam 10 hari, sedangkan Budi dalam 15 hari. Mereka bekerja bersama selama 4 hari, lalu Andi berhenti dan sisanya dikerjakan Budi sendiri. Pekerjaan itu selesai setelah ... hari sejak awal.</div>",
+      "options_html": [
+        "<button class=\"opt\" data-i=\"0\" type=\"button\"><b>A</b><span>7</span></button>",
+        "<button class=\"opt\" data-i=\"1\" type=\"button\"><b>B</b><span>8</span></button>",
+        "<button class=\"opt\" data-i=\"2\" type=\"button\"><b>C</b><span>9</span></button>",
+        "<button class=\"opt\" data-i=\"3\" type=\"button\"><b>D</b><span>10</span></button>",
+        "<button class=\"opt\" data-i=\"4\" type=\"button\"><b>E</b><span>11</span></button>"
+      ],
+      "answer_html": "<div class=\"bhb\"><p class=\"kj\">Jawaban: <b>C</b> (9).</p><p>Bersama per hari: 1/10 + 1/15 = 1/6. Dalam 4 hari selesai 4/6 = 2/3. Sisa 1/3 dikerjakan Budi: (1/3) ÷ (1/15) = 5 hari. Total 4 + 5 = 9 hari.</p></div>",
+      "answer_index_from_source": "2",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/soal-cerita/#soal-10",
+      "fingerprint": "36c9390f1d2eea324e18d6bce167019acb145e5c2cd3676df88c0432b360a06d"
+    }
+  ]
+}

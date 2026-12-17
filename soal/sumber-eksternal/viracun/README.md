@@ -2,6 +2,12 @@
 
 Pemeriksaan: 16 Desember 2026.
 
+## Soal yang sudah tersimpan
+
+[13 soal bergambar PDF](soal-gambar-telegram/kumpulan-soal.pdf) atau [HTML offline](soal-gambar-telegram/kumpulan-soal.html) diambil dari postingan publik kanal Viracun. Gambar asli dipertahankan, dan tautan setiap postingan tercantum dalam paket serta [metadata](soal-gambar-telegram/sumber.json). Berkas ini tidak menyertakan kunci yang disimpulkan dari polling.
+
+## PDF perbandingan: masih berupa tautan
+
 - Judul berkas: **TIU PERBANDINGAN YT.pdf**.
 - Ukuran yang tampil: 368,3 KB.
 - Tanggal postingan: 2 Agustus 2023.

@@ -17,7 +17,10 @@
       "sha256": "b874f9949cdeab0ce4814e1265e8b2b57b45c8f40fe1843fa674e0c32d7dfe17",
       "pages": 9,
       "question_count": 11,
-      "question_pages_1_based": [8, 9],
+      "question_pages_1_based": [
+        8,
+        9
+      ],
       "contains_official_answer_key": false,
       "notes": [
         "Tautan modul dibagikan publik oleh akun penyedia dan dapat diunduh tanpa login.",
@@ -36,10 +39,15 @@
       "checked_on": "2026-12-16",
       "material_year": 2024,
       "sha256": "73c01dfc1df0fe80c630d254e26154515827b19fceba64462d9377355bc0b9fc",
-      "source_pages_1_based": [8, 9],
+      "source_pages_1_based": [
+        8,
+        9
+      ],
       "pages": 2,
       "question_count": 11,
-      "notes": ["Salinan halaman tanpa perubahan isi soal atau identitas penyedia."]
+      "notes": [
+        "Salinan halaman tanpa perubahan isi soal atau identitas penyedia."
+      ]
     },
     {
       "provider": "VIRACUN",
@@ -60,6 +68,1488 @@
         "Halaman publik mengarahkan tombol berkas kembali ke postingan tanpa URL unduhan langsung.",
         "Berkas PDF belum tersimpan lokal. Petunjuk unduh manual ada di soal/sumber-eksternal/viracun/README.md."
       ]
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/bahasa-negara/",
+      "title": "Latihan Soal Bahasa Indonesia TWK CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/twk-bahasa-negara.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/twk-bahasa-negara.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-bahasa-negara.html",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-bahasa-negara.md",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-bahasa-negara.json",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-bahasa-negara.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "b88bc410df8df93df15dbc9af73d2d2bb31bb2b4505f0ecfea9f2507952698f5",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/twk-bahasa-negara.pdf": "8fae000faf90d71a96b3055a29c8ea5a7eace57cd392bc7eaf6fd55b98a7157e"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/bela-negara/",
+      "title": "Latihan Soal Bela Negara TWK CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/twk-bela-negara.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/twk-bela-negara.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-bela-negara.html",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-bela-negara.md",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-bela-negara.json",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-bela-negara.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "ec2d193615f7de81722120fcd4dd42343f6e9f209d6036888a2eb8e1b870f79b",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/twk-bela-negara.pdf": "54817d5919b5c0a07addf38b237793c8b1140f91167a236601493c7c5827684d"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/integritas/",
+      "title": "Latihan Soal Integritas TWK CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/twk-integritas.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/twk-integritas.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-integritas.html",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-integritas.md",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-integritas.json",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-integritas.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "f97087684db61415f96339be198d693b53baae3083905e8cfd96ccdece7e333b",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/twk-integritas.pdf": "e3029f0f96b9e1cc58376d9bb0b58f306d175f7f22de0ab60d68da3b81468b94"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/nasionalisme/",
+      "title": "Latihan Soal Nasionalisme TWK CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/twk-nasionalisme.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/twk-nasionalisme.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-nasionalisme.html",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-nasionalisme.md",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-nasionalisme.json",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-nasionalisme.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "c870fb1f53beafea72c628c2db31155b9649ae84931a9857626150e8d8fae9be",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/twk-nasionalisme.pdf": "ba417d4104723b1e1f63ed3c64512eb92e8135de8d939a4dcccb0dec2906e43f"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/twk/pilar-negara/",
+      "title": "Latihan Soal Empat Konsensus Kebangsaan TWK CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/twk-pilar-negara.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/twk-pilar-negara.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-pilar-negara.html",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-pilar-negara.md",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-pilar-negara.json",
+        "soal/sumber-eksternal/jadiasn/latihan/twk-pilar-negara.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "ab45bcd77f24939eec2997cb85385d4faaa0afc41d2b325a18aba7e063e7c150",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/twk-pilar-negara.pdf": "d0f93225ecb54058d50ffaa367f000ad9f34ff23b95c9c440a546d79096b4022"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/analogi-figural/",
+      "title": "Latihan Soal Analogi Figural TIU CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/tiu-analogi-figural.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-analogi-figural.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-analogi-figural.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-analogi-figural.md",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-analogi-figural.json",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-analogi-figural.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "5881b4db37ecea6528fb9e4eaf672745cb5e25e6e80ed70e7844cbe884996ef5",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-analogi-figural.pdf": "d562e2699ce5ea153937452065a93e10ed47c8988bd023a99b71924c7926fcaf"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/analogi-verbal/",
+      "title": "Latihan Soal Analogi Verbal TIU CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/tiu-analogi-verbal.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-analogi-verbal.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-analogi-verbal.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-analogi-verbal.md",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-analogi-verbal.json",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-analogi-verbal.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "e5a10867e7f8c4ce46b2df17b4d7c44f7b726c6df622ec8ca2d15007c0b3eee5",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-analogi-verbal.pdf": "3db30f574dcfad1bd7620a5aae2dfd5bfe37886cb99dd54ae3d147242ee557dd"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/berhitung/",
+      "title": "Latihan Soal Berhitung TIU CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/tiu-berhitung.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-berhitung.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-berhitung.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-berhitung.md",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-berhitung.json",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-berhitung.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "5393e1ea9dbaf88f6598a5579a2bee52920fde0758191fe66ec8ec673f6ca25d",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-berhitung.pdf": "79f136ba00219d8c32b51d1ed2bc39665bf65199e44402c24ec8c8cfae36ae62"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/deret-angka/",
+      "title": "Latihan Soal Deret Angka TIU CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/tiu-deret-angka.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-deret-angka.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-deret-angka.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-deret-angka.md",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-deret-angka.json",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-deret-angka.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "74e3726dd4d2c8334bf331c7c8c60d6a4f7eb6ffe45256f6d1a79cd8e2eb4ad5",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-deret-angka.pdf": "1a5c50223745bbeece4b9ad753c6409133002a4d227030214e2cf1acc4b907e7"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/kecukupan-data/",
+      "title": "Latihan Soal Kecukupan Data TIU CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/tiu-kecukupan-data.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-kecukupan-data.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-kecukupan-data.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-kecukupan-data.md",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-kecukupan-data.json",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-kecukupan-data.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "9b5c7cde435d1717dfbb4f49c04f08f4a971870acfc3ea26d67c331e21388746",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-kecukupan-data.pdf": "3f1b0f6bb63dc7304ecdba6b4a544a2dce8838e022085b34a0bfb23ca06bb9a0"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/ketidaksamaan-figural/",
+      "title": "Latihan Soal Ketidaksamaan Figural TIU CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/tiu-ketidaksamaan-figural.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-ketidaksamaan-figural.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-ketidaksamaan-figural.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-ketidaksamaan-figural.md",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-ketidaksamaan-figural.json",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-ketidaksamaan-figural.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "5d2eab3092f3323a6a1c064637b336ec9fc84adbfc19ce8de7f76505ec37dceb",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-ketidaksamaan-figural.pdf": "a1d86276bae1bac3b6bd53ed2661069d8c2691e4fb2a43a75f00a20d2bd32fd7"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-analitis/",
+      "title": "Latihan Soal Penalaran Analitis TIU CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-analitis.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-analitis.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-analitis.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-analitis.md",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-analitis.json",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-analitis.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "a05454fd098606989fb3f4110ff8896c2fdc8b5b2ff6afb019e65918791ade43",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-analitis.pdf": "8257cc4a827d781c6787e31c968d8262158712d40bac9958367749396b18da65"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-induktif/",
+      "title": "Latihan Soal Penalaran Induktif TIU CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-induktif.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-induktif.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-induktif.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-induktif.md",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-induktif.json",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-induktif.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "19d5d73f345e028e9819254a64a86a500a4ce32d97d57ed39e868f34f4b16b87",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-induktif.pdf": "5940577f618c0d4f8cdf86fed4b6d8c7073fa1c79489d978e3923fcee668cf95"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/penalaran-matriks/",
+      "title": "Latihan Soal Penalaran Matriks TIU CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-matriks.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-matriks.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-matriks.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-matriks.md",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-matriks.json",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-matriks.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "4ddaea146174cc73639913a20e783425ed3429474ba8780f1defee355011d1e0",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-penalaran-matriks.pdf": "5a4c19213cda23a51e2fb944fbcd9056558365952ae7325e702e2d68340ab5a0"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/perbandingan-kuantitatif/",
+      "title": "Latihan Soal Perbandingan Kuantitatif TIU CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/tiu-perbandingan-kuantitatif.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-perbandingan-kuantitatif.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-perbandingan-kuantitatif.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-perbandingan-kuantitatif.md",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-perbandingan-kuantitatif.json",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-perbandingan-kuantitatif.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "d668f800ba8d89fc94bb1ebc97580a633f5824bb391140c8890811823e363a31",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-perbandingan-kuantitatif.pdf": "374ba60248eace66dca4302da480deca45f16e33b806a2f623d3e8ed78b14c5d"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/serial-figural/",
+      "title": "Latihan Soal Serial Figural TIU CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/tiu-serial-figural.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-serial-figural.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-serial-figural.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-serial-figural.md",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-serial-figural.json",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-serial-figural.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "d2932aec3f419e7fdce0ae8671da48767a6af87b0fd7dd55ee5e82d1e51ef9a1",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-serial-figural.pdf": "f2d2300812e01b5ae37f76ce06f470cfd8867568c0a3730c26394fd2a781a439"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/silogisme/",
+      "title": "Latihan Soal Silogisme TIU CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/tiu-silogisme.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-silogisme.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-silogisme.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-silogisme.md",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-silogisme.json",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-silogisme.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "1ecbe62e25dc5bb804f228a9866552103f2cabe5d5393412afaf1a5e51c6d256",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-silogisme.pdf": "ef6223961b2678e47c61d027d8b6a33273517e06bbb5cfabb4be94e6f96ddde8"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tiu/soal-cerita/",
+      "title": "Latihan Soal Soal Cerita TIU CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/tiu-soal-cerita.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-soal-cerita.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-soal-cerita.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-soal-cerita.md",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-soal-cerita.json",
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-soal-cerita.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "a90473887ef0bd3c90ac413a0c2b9ded4ad736acdf94d496079930f03b9be302",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/tiu-soal-cerita.pdf": "83a8cde7c9cf9b16a7272ee10c00f74ebab95dd97ac06d53363f32cd7e5507fe"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/anti-radikalisme/",
+      "title": "Latihan Soal Anti Radikalisme TKP CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/tkp-anti-radikalisme.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-anti-radikalisme.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-anti-radikalisme.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-anti-radikalisme.md",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-anti-radikalisme.json",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-anti-radikalisme.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "5fae38a8a94485878d086a62fda4a9ed5d332e810bc545e413e731357f98c888",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-anti-radikalisme.pdf": "a7a07aa8f855be125bd36388d944661ac31edaa288927431e83bc42dd460df91"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/jejaring-kerja/",
+      "title": "Latihan Soal Jejaring Kerja TKP CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/tkp-jejaring-kerja.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-jejaring-kerja.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-jejaring-kerja.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-jejaring-kerja.md",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-jejaring-kerja.json",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-jejaring-kerja.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "39bf2ef739b84532b441b6399e4c4bcb3529b60b465a8e70a10cd293d563ace0",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-jejaring-kerja.pdf": "28972e22777be8f6b3d5c9576fde399f7bc38782ae4fb6a279b37e3cad29119d"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/pelayanan-publik/",
+      "title": "Latihan Soal Pelayanan Publik TKP CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/tkp-pelayanan-publik.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-pelayanan-publik.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-pelayanan-publik.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-pelayanan-publik.md",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-pelayanan-publik.json",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-pelayanan-publik.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "d964419512fadaac8c967b7896710e10e4bf7f9131f34c57259678deda9c6144",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-pelayanan-publik.pdf": "0fc5f5ff8e9ac4e53c8a5dfbe25d4eef2842636ae7b9229577a560a04c90ac45"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/profesionalisme/",
+      "title": "Latihan Soal Profesionalisme TKP CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/tkp-profesionalisme.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-profesionalisme.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-profesionalisme.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-profesionalisme.md",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-profesionalisme.json",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-profesionalisme.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "404fada1f5a751569823efd5d8dbd278fdbf7caf912d538636a63474b0293f01",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-profesionalisme.pdf": "4acc61346fe66c36b49ad2ce3552dc90e4c4c4d085fa75b455a59dbadacf7a42"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/sosial-budaya/",
+      "title": "Latihan Soal Sosial Budaya TKP CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/tkp-sosial-budaya.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-sosial-budaya.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-sosial-budaya.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-sosial-budaya.md",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-sosial-budaya.json",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-sosial-budaya.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "9a3761a56ecb6aa9c35073ee15f7f6181cb45b3b16b0f4c9386a70405d502a21",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-sosial-budaya.pdf": "28f02bf8b2d9d491c6e62a3d9b02d6c094be1f57e8d1a672db1ef877a82edc9f"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/latihan-soal-cpns/tkp/teknologi-informasi/",
+      "title": "Latihan Soal Teknologi Informasi dan Komunikasi TKP CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/latihan/tkp-teknologi-informasi.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-teknologi-informasi.sumber.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-teknologi-informasi.html",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-teknologi-informasi.md",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-teknologi-informasi.json",
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-teknologi-informasi.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "c09cd162f1165fa22b8dd2cf4a9f3119dd1fac102cb8c3657b2ac42fb353cabe",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/latihan/tkp-teknologi-informasi.pdf": "5c286076387feda0925df8ea180d372156e85292dce29db8b65186d689ac020c"
+      }
+    },
+    {
+      "provider": "ayocpns",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://ayocpns.com/pembahasan-soal/pembahasan-soal-skd-tiu-cpns-terbaru",
+      "title": "PEMBAHASAN SOAL SKD TIU CPNS NO.15",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/ayocpns/latihan/tiu-pembahasan-publik.html",
+      "local_paths": [
+        "soal/sumber-eksternal/ayocpns/latihan/tiu-pembahasan-publik.sumber.html",
+        "soal/sumber-eksternal/ayocpns/latihan/tiu-pembahasan-publik.html",
+        "soal/sumber-eksternal/ayocpns/latihan/tiu-pembahasan-publik.md",
+        "soal/sumber-eksternal/ayocpns/latihan/tiu-pembahasan-publik.json",
+        "soal/sumber-eksternal/ayocpns/latihan/tiu-pembahasan-publik.pdf"
+      ],
+      "question_count": 15,
+      "assets": [],
+      "sha256": "839f5afd4168237584bedeb1f52f0f363dde637df25f4010127bf920a648e175",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 24,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/ayocpns/latihan/tiu-pembahasan-publik.pdf": "d72dd89df539b0398fb06339e2fcad23e53390f7f57cc220889e701ce9057d3a"
+      }
+    },
+    {
+      "provider": "ayocpns",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://ayocpns.com/pembahasan-soal/pembahasan-soal-skd-twk-cpns-terbaru",
+      "title": "PEMBAHASAN SOAL SKD TWK CPNS NO.11",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/ayocpns/latihan/twk-pembahasan-publik.html",
+      "local_paths": [
+        "soal/sumber-eksternal/ayocpns/latihan/twk-pembahasan-publik.sumber.html",
+        "soal/sumber-eksternal/ayocpns/latihan/twk-pembahasan-publik.html",
+        "soal/sumber-eksternal/ayocpns/latihan/twk-pembahasan-publik.md",
+        "soal/sumber-eksternal/ayocpns/latihan/twk-pembahasan-publik.json",
+        "soal/sumber-eksternal/ayocpns/latihan/twk-pembahasan-publik.pdf"
+      ],
+      "question_count": 11,
+      "assets": [],
+      "sha256": "0b6763cf7bc42ee371422cab8a3fdd46c802ba83e06f5c2d955b4ce46430fbc5",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 16,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/ayocpns/latihan/twk-pembahasan-publik.pdf": "8d7b9cdcce96edd0556bfd9636c161d2fa0bd719e093884bad7bf1470916fe67"
+      }
+    },
+    {
+      "provider": "ayocpns",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://ayocpns.com/pembahasan-soal/pembahasan-soal-skd-tkp-terbaru",
+      "title": "PEMBAHASAN SOAL SKD CPNS TKP NO.11",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/ayocpns/latihan/tkp-pembahasan-publik.html",
+      "local_paths": [
+        "soal/sumber-eksternal/ayocpns/latihan/tkp-pembahasan-publik.sumber.html",
+        "soal/sumber-eksternal/ayocpns/latihan/tkp-pembahasan-publik.html",
+        "soal/sumber-eksternal/ayocpns/latihan/tkp-pembahasan-publik.md",
+        "soal/sumber-eksternal/ayocpns/latihan/tkp-pembahasan-publik.json",
+        "soal/sumber-eksternal/ayocpns/latihan/tkp-pembahasan-publik.pdf"
+      ],
+      "question_count": 11,
+      "assets": [],
+      "sha256": "7e35243c70dda9a2026f6dd44aad15b7cd8976fce5ab3dd787b4088558bea9c5",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 20,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/ayocpns/latihan/tkp-pembahasan-publik.pdf": "bac22a1d29acdffb6b52032bf193db4c90d224526f8c36b75dde321d110fb60f"
+      }
+    },
+    {
+      "provider": "ayocpns",
+      "kind": "scraped_public_article",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://blog.ayocpns.com/panduan/latihan-soal/tes-wawasan-kebangsaan-kamu-latihan-soal-pembahasan/",
+      "title": "Tes Wawasan Kebangsaan Kamu! Latihan Soal + Pembahasan!",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/ayocpns/materi/tes-wawasan-kebangsaan-kamu-latihan-soal-pembahasan.html",
+      "local_paths": [
+        "soal/sumber-eksternal/ayocpns/materi/tes-wawasan-kebangsaan-kamu-latihan-soal-pembahasan.sumber.html",
+        "soal/sumber-eksternal/ayocpns/materi/tes-wawasan-kebangsaan-kamu-latihan-soal-pembahasan.html",
+        "soal/sumber-eksternal/ayocpns/materi/tes-wawasan-kebangsaan-kamu-latihan-soal-pembahasan.md",
+        "soal/sumber-eksternal/ayocpns/materi/tes-wawasan-kebangsaan-kamu-latihan-soal-pembahasan.pdf"
+      ],
+      "question_count": 10,
+      "assets": [
+        "soal/sumber-eksternal/ayocpns/materi/aset/eb3947044770de414f.png"
+      ],
+      "sha256": "a409b0c580f4fd196fbefb3d3611daf1562bce279684751239dd0c0255b1ae21",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 6,
+      "question_count_basis": "Nomor 1–10 pada judul/paragraf soal; bagian gambar dipertahankan.",
+      "material_year": 2023,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/ayocpns/materi/tes-wawasan-kebangsaan-kamu-latihan-soal-pembahasan.pdf": "a69b5e78707e7d35d7fe3d10858b6e3786a382b2a4788e09a709af9a53c83a11"
+      }
+    },
+    {
+      "provider": "ayocpns",
+      "kind": "scraped_public_article",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://blog.ayocpns.com/panduan/latihan-soal/prediksi-soal-tiu-skd-cpns-2023-lengkap-dengan-pembahasan/",
+      "title": "Prediksi Soal TIU SKD CPNS 2023, Lengkap Dengan Pembahasan!",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/ayocpns/materi/prediksi-soal-tiu-skd-cpns-2023-lengkap-dengan-pembahasan.html",
+      "local_paths": [
+        "soal/sumber-eksternal/ayocpns/materi/prediksi-soal-tiu-skd-cpns-2023-lengkap-dengan-pembahasan.sumber.html",
+        "soal/sumber-eksternal/ayocpns/materi/prediksi-soal-tiu-skd-cpns-2023-lengkap-dengan-pembahasan.html",
+        "soal/sumber-eksternal/ayocpns/materi/prediksi-soal-tiu-skd-cpns-2023-lengkap-dengan-pembahasan.md",
+        "soal/sumber-eksternal/ayocpns/materi/prediksi-soal-tiu-skd-cpns-2023-lengkap-dengan-pembahasan.pdf"
+      ],
+      "question_count": 10,
+      "assets": [
+        "soal/sumber-eksternal/ayocpns/materi/aset/3929b3c13a6c8c4d97.png",
+        "soal/sumber-eksternal/ayocpns/materi/aset/b3b5077f0907cb0dac.png"
+      ],
+      "sha256": "ceed5101b86a845f2190811cbd7b52d5578f8750c69bae0eb1f9f5e612f7d8a1",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 5,
+      "question_count_basis": "Nomor 1–10 pada judul/paragraf soal; bagian gambar dipertahankan.",
+      "material_year": 2023,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/ayocpns/materi/prediksi-soal-tiu-skd-cpns-2023-lengkap-dengan-pembahasan.pdf": "94f7ccdc6a1c809aa2673eb532f4693d5268c605f0648ddce58db4435394ec0a"
+      }
+    },
+    {
+      "provider": "ayocpns",
+      "kind": "scraped_public_article",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://blog.ayocpns.com/panduan/latihan-soal/sesuai-kisi-kisi-latihan-soal-tiu-skd-cpns-2023-hots/",
+      "title": "Sesuai Kisi-Kisi! Latihan Soal TIU SKD CPNS 2023 HOTS!",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/ayocpns/materi/sesuai-kisi-kisi-latihan-soal-tiu-skd-cpns-2023-hots.html",
+      "local_paths": [
+        "soal/sumber-eksternal/ayocpns/materi/sesuai-kisi-kisi-latihan-soal-tiu-skd-cpns-2023-hots.sumber.html",
+        "soal/sumber-eksternal/ayocpns/materi/sesuai-kisi-kisi-latihan-soal-tiu-skd-cpns-2023-hots.html",
+        "soal/sumber-eksternal/ayocpns/materi/sesuai-kisi-kisi-latihan-soal-tiu-skd-cpns-2023-hots.md",
+        "soal/sumber-eksternal/ayocpns/materi/sesuai-kisi-kisi-latihan-soal-tiu-skd-cpns-2023-hots.pdf"
+      ],
+      "question_count": 10,
+      "assets": [
+        "soal/sumber-eksternal/ayocpns/materi/aset/0c35444a00a4fc8236.png",
+        "soal/sumber-eksternal/ayocpns/materi/aset/25aa1c76be596ee346.png",
+        "soal/sumber-eksternal/ayocpns/materi/aset/50ea0fa1e5fcfac924.png",
+        "soal/sumber-eksternal/ayocpns/materi/aset/831af0a80ca9920c09.png",
+        "soal/sumber-eksternal/ayocpns/materi/aset/902e171492aaddbd1b.png",
+        "soal/sumber-eksternal/ayocpns/materi/aset/a958c8aed5bdcf8898.png",
+        "soal/sumber-eksternal/ayocpns/materi/aset/b5f49f09a26a37518c.png",
+        "soal/sumber-eksternal/ayocpns/materi/aset/e5bb82f400713b7177.png"
+      ],
+      "sha256": "e6629cf7b1ac4e6173d5786b7ddf88885cd49e0289f0eb6b907aa711b31ccef0",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 5,
+      "question_count_basis": "Nomor 1–10 pada judul/paragraf soal; bagian gambar dipertahankan.",
+      "material_year": 2023,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/ayocpns/materi/sesuai-kisi-kisi-latihan-soal-tiu-skd-cpns-2023-hots.pdf": "44e2cba2558dd9b19d196d390581e0a3d732e4a859178efe0c79f244d27e200e"
+      }
+    },
+    {
+      "provider": "ayocpns",
+      "kind": "scraped_public_article",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://blog.ayocpns.com/panduan/latihan-soal/twk-cpns-2023-asah-wawasan-kebangsaan-kamu-di-sini/",
+      "title": "TWK CPNS 2023 - Asah Wawasan Kebangsaan Kamu Di Sini!",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/ayocpns/materi/twk-cpns-2023-asah-wawasan-kebangsaan-kamu-di-sini.html",
+      "local_paths": [
+        "soal/sumber-eksternal/ayocpns/materi/twk-cpns-2023-asah-wawasan-kebangsaan-kamu-di-sini.sumber.html",
+        "soal/sumber-eksternal/ayocpns/materi/twk-cpns-2023-asah-wawasan-kebangsaan-kamu-di-sini.html",
+        "soal/sumber-eksternal/ayocpns/materi/twk-cpns-2023-asah-wawasan-kebangsaan-kamu-di-sini.md",
+        "soal/sumber-eksternal/ayocpns/materi/twk-cpns-2023-asah-wawasan-kebangsaan-kamu-di-sini.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "b7af0df9a0b623afffc727bf4c70947d89b087fc3c5a771bafda91c4c7508e74",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 6,
+      "question_count_basis": "Nomor 1–10 pada judul/paragraf soal; bagian gambar dipertahankan.",
+      "material_year": 2023,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/ayocpns/materi/twk-cpns-2023-asah-wawasan-kebangsaan-kamu-di-sini.pdf": "7cd4147d762d8d51d5f4bae3c324ead3f16e73c33442ad08b204ee4f4f26bb96"
+      }
+    },
+    {
+      "provider": "ayocpns",
+      "kind": "scraped_public_article",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://blog.ayocpns.com/panduan/latihan-soal/latihan-soal-tiu-cpns-2023-dilengkapi-pembahasan-super-hots/",
+      "title": "Latihan Soal TIU CPNS 2023 Dilengkapi Pembahasan. Super HOTS!",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/ayocpns/materi/latihan-soal-tiu-cpns-2023-dilengkapi-pembahasan-super-hots.html",
+      "local_paths": [
+        "soal/sumber-eksternal/ayocpns/materi/latihan-soal-tiu-cpns-2023-dilengkapi-pembahasan-super-hots.sumber.html",
+        "soal/sumber-eksternal/ayocpns/materi/latihan-soal-tiu-cpns-2023-dilengkapi-pembahasan-super-hots.html",
+        "soal/sumber-eksternal/ayocpns/materi/latihan-soal-tiu-cpns-2023-dilengkapi-pembahasan-super-hots.md",
+        "soal/sumber-eksternal/ayocpns/materi/latihan-soal-tiu-cpns-2023-dilengkapi-pembahasan-super-hots.pdf"
+      ],
+      "question_count": 10,
+      "assets": [],
+      "sha256": "d63fa5f4dcc24b8d6e769793bf42c09396b184ae546fcacc71493e68102597cb",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 4,
+      "question_count_basis": "Nomor 1–10 pada judul/paragraf soal; bagian gambar dipertahankan.",
+      "material_year": 2023,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/ayocpns/materi/latihan-soal-tiu-cpns-2023-dilengkapi-pembahasan-super-hots.pdf": "75123f98439f73b0a33ec8e719cb4703b2dca23fd0d18f771280f03fdc183227"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "downloaded_original",
+      "status": "downloaded_and_opened",
+      "title": "latihan-twk",
+      "source_post": "https://jadiasn.id/soal-cpns-2026-pdf-kunci-jawaban-grati/",
+      "download_url": "https://drive.google.com/uc?export=download&id=13r-dhBZLjKs1tP9N1s2X6pzCr8fo5JNt",
+      "resolved_url": "https://drive.usercontent.google.com/download?id=13r-dhBZLjKs1tP9N1s2X6pzCr8fo5JNt&export=download",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/pdf/latihan-twk.pdf",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/pdf/latihan-twk.pdf",
+        "soal/sumber-eksternal/jadiasn/pdf/latihan-twk.teks.txt"
+      ],
+      "bytes": 12911019,
+      "sha256": "efb0711954ba2b9c99e5cc467c3a982ef666c8e8fb703d1a6b9236b25d18a791",
+      "pages": 31,
+      "question_count": 30,
+      "detected_number_markers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "notes": [
+        "Berkas asli diunduh tanpa perubahan. Jumlah soal harus diperiksa dari isi; judul artikel bukan dasar hitungan.",
+        "Jumlah soal diverifikasi dari urutan Nomor 1 sampai nomor terakhir dalam PDF; tidak memakai angka judul halaman."
+      ],
+      "contains_provider_answer_key": true
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "downloaded_original",
+      "status": "downloaded_and_opened",
+      "title": "latihan-tiu",
+      "source_post": "https://jadiasn.id/soal-cpns-2026-pdf-kunci-jawaban-grati/",
+      "download_url": "https://drive.google.com/uc?export=download&id=156vnMGHUkgBEIIzWde22iCOBFhAaKTwI",
+      "resolved_url": "https://drive.usercontent.google.com/download?id=156vnMGHUkgBEIIzWde22iCOBFhAaKTwI&export=download",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/pdf/latihan-tiu.pdf",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/pdf/latihan-tiu.pdf",
+        "soal/sumber-eksternal/jadiasn/pdf/latihan-tiu.teks.txt"
+      ],
+      "bytes": 20533790,
+      "sha256": "d005dd7c3d26020295e9286c704e74edf33f33eaf82f3d909a24073f1a8cb7c6",
+      "pages": 41,
+      "question_count": 35,
+      "detected_number_markers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "notes": [
+        "Berkas asli diunduh tanpa perubahan. Jumlah soal harus diperiksa dari isi; judul artikel bukan dasar hitungan.",
+        "Jumlah soal diverifikasi dari urutan Nomor 1 sampai nomor terakhir dalam PDF; tidak memakai angka judul halaman."
+      ],
+      "contains_provider_answer_key": true
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "downloaded_original",
+      "status": "downloaded_and_opened",
+      "title": "latihan-tkp",
+      "source_post": "https://jadiasn.id/soal-cpns-2026-pdf-kunci-jawaban-grati/",
+      "download_url": "https://drive.google.com/uc?export=download&id=1aHvDch5D7_L9v30w2S28zJLv08hgwIRr",
+      "resolved_url": "https://drive.usercontent.google.com/download?id=1aHvDch5D7_L9v30w2S28zJLv08hgwIRr&export=download",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/pdf/latihan-tkp.pdf",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/pdf/latihan-tkp.pdf",
+        "soal/sumber-eksternal/jadiasn/pdf/latihan-tkp.teks.txt"
+      ],
+      "bytes": 12961399,
+      "sha256": "e522c6731f6d9a7cfb140014b4886c0c7d007e1ef83b75626a897b65c67b69de",
+      "pages": 48,
+      "question_count": 45,
+      "detected_number_markers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "notes": [
+        "Berkas asli diunduh tanpa perubahan. Jumlah soal harus diperiksa dari isi; judul artikel bukan dasar hitungan.",
+        "Jumlah soal diverifikasi dari urutan Nomor 1 sampai nomor terakhir dalam PDF; tidak memakai angka judul halaman."
+      ],
+      "contains_provider_answer_key": true
+    },
+    {
+      "provider": "resmi",
+      "kind": "downloaded_original",
+      "status": "downloaded_and_opened",
+      "title": "materi-pokok-skb-cat-cpns-2024",
+      "source_post": "https://www.bkn.go.id/storage/2024/11/5457_Materi-Pokok-SKB-dengan-CAT-Pengadaan-CPNS-TA-2024.pdf",
+      "download_url": "https://www.bkn.go.id/storage/2024/11/5457_Materi-Pokok-SKB-dengan-CAT-Pengadaan-CPNS-TA-2024.pdf",
+      "resolved_url": "https://www.bkn.go.id/storage/2024/11/5457_Materi-Pokok-SKB-dengan-CAT-Pengadaan-CPNS-TA-2024.pdf",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/resmi/pdf/materi-pokok-skb-cat-cpns-2024.pdf",
+      "local_paths": [
+        "soal/sumber-eksternal/resmi/pdf/materi-pokok-skb-cat-cpns-2024.pdf",
+        "soal/sumber-eksternal/resmi/pdf/materi-pokok-skb-cat-cpns-2024.teks.txt"
+      ],
+      "bytes": 908483,
+      "sha256": "52bc6de65b077efe21cdf914ea55018e24ae12687394d22338f189f11ac71e85",
+      "pages": 104,
+      "question_count": 0,
+      "detected_number_markers": [],
+      "notes": [
+        "Berkas asli diunduh tanpa perubahan. Jumlah soal harus diperiksa dari isi; judul artikel bukan dasar hitungan."
+      ],
+      "material_year": 2024
+    },
+    {
+      "provider": "resmi",
+      "kind": "downloaded_original",
+      "status": "downloaded_and_opened",
+      "title": "kepmenpanrb-674-2026",
+      "source_post": "https://jdih.menpan.go.id/dokumen-hukum/keputusan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-nomor-674-tahun-2026-tentang-2140",
+      "download_url": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf",
+      "resolved_url": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/resmi/pdf/kepmenpanrb-674-2026.pdf",
+      "local_paths": [
+        "soal/sumber-eksternal/resmi/pdf/kepmenpanrb-674-2026.pdf",
+        "soal/sumber-eksternal/resmi/pdf/kepmenpanrb-674-2026.teks.txt"
+      ],
+      "bytes": 308192,
+      "sha256": "fd9ae6ee6a8fcab0fe4bbb77f8d938030536ed90024a4fce358502e744ec7081",
+      "pages": 24,
+      "question_count": 0,
+      "detected_number_markers": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "1",
+        "2",
+        "1",
+        "2",
+        "1",
+        "1",
+        "2",
+        "3",
+        "1",
+        "2",
+        "2",
+        "1",
+        "2",
+        "3",
+        "1",
+        "2",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "1",
+        "2",
+        "3",
+        "1",
+        "2",
+        "1",
+        "2",
+        "3",
+        "1",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "1",
+        "2",
+        "3",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "7",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "1",
+        "2",
+        "3",
+        "1",
+        "2",
+        "3"
+      ],
+      "notes": [
+        "Berkas asli diunduh tanpa perubahan. Jumlah soal harus diperiksa dari isi; judul artikel bukan dasar hitungan."
+      ],
+      "material_year": 2026
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_article",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/materi-cpns-2026-pdf/",
+      "title": "Materi CPNS 2026 PDF Gratis, Lengkap 21 Materi TWK, TIU, dan TKP!",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/materi/materi-cpns-2026-pdf.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/materi/materi-cpns-2026-pdf.sumber.html",
+        "soal/sumber-eksternal/jadiasn/materi/materi-cpns-2026-pdf.html",
+        "soal/sumber-eksternal/jadiasn/materi/materi-cpns-2026-pdf.md",
+        "soal/sumber-eksternal/jadiasn/materi/materi-cpns-2026-pdf.pdf"
+      ],
+      "question_count": null,
+      "assets": [
+        "soal/sumber-eksternal/jadiasn/materi/aset/6abdfc6f49bbd455f2.webp",
+        "soal/sumber-eksternal/jadiasn/materi/aset/cb09270adb38405cc2.webp"
+      ],
+      "sha256": "a37095508cf9d64fe1f421161f83fd90d6a426674025329cb378ac2396b6f326",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 7,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/materi/materi-cpns-2026-pdf.pdf": "a3a652aeb719e97f54ef78c828c6ba959c4aa430cd83eed537813e6f5c9e4e1c"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_article",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/materi-cpns-pdf/",
+      "title": "Materi CPNS PDF 2026 Gratis, Rangkuman Lengkap TWK, TIU, dan TKP",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/materi/materi-cpns-pdf.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/materi/materi-cpns-pdf.sumber.html",
+        "soal/sumber-eksternal/jadiasn/materi/materi-cpns-pdf.html",
+        "soal/sumber-eksternal/jadiasn/materi/materi-cpns-pdf.md",
+        "soal/sumber-eksternal/jadiasn/materi/materi-cpns-pdf.pdf"
+      ],
+      "question_count": null,
+      "assets": [
+        "soal/sumber-eksternal/jadiasn/materi/aset/cedac12681ea0128a4.webp",
+        "soal/sumber-eksternal/jadiasn/materi/aset/ea6e7ab22453263daf.webp"
+      ],
+      "sha256": "3170dc23f3b7da44de64393edb2c29f731e39e0c1f7f066a33a676a07eabe92c",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 11,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/materi/materi-cpns-pdf.pdf": "54a51255ef8eb767dd9dcab95ecdabc5e349611e004216907b3945564e3cd3be"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_article",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/penalaran-induktif-cpns/",
+      "title": "Penalaran Induktif TIU CPNS 2026 dan 50 Contoh Soal Pembahasan",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/materi/penalaran-induktif-cpns.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/materi/penalaran-induktif-cpns.sumber.html",
+        "soal/sumber-eksternal/jadiasn/materi/penalaran-induktif-cpns.html",
+        "soal/sumber-eksternal/jadiasn/materi/penalaran-induktif-cpns.md",
+        "soal/sumber-eksternal/jadiasn/materi/penalaran-induktif-cpns.pdf"
+      ],
+      "question_count": 50,
+      "assets": [
+        "soal/sumber-eksternal/jadiasn/materi/aset/20afc4b447bc41e7fe.webp",
+        "soal/sumber-eksternal/jadiasn/materi/aset/e461855fc29278376e.webp"
+      ],
+      "sha256": "da5b418efe6b4414785dba83c16c9cf3be34b7127b87db32d25756da82888c3d",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 31,
+      "question_count_basis": "50 judul soal berurutan pada #ji-quiz50.",
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/materi/penalaran-induktif-cpns.pdf": "83de5fa7f8d0d24630c166b02e5ce16333a45f0657c524040a28aba73992fbec"
+      }
+    },
+    {
+      "provider": "alfaiz",
+      "kind": "downloaded_public_question_images",
+      "status": "downloaded_and_visually_checked",
+      "checked_on": "2026-12-16",
+      "title": "Alfaiz: 17 soal bergambar dari kanal publik",
+      "source_urls": [
+        "https://t.me/privat_alfaiz/4280",
+        "https://t.me/privat_alfaiz/4286",
+        "https://t.me/privat_alfaiz/4288",
+        "https://t.me/privat_alfaiz/4292",
+        "https://t.me/privat_alfaiz/4294",
+        "https://t.me/privat_alfaiz/4232",
+        "https://t.me/privat_alfaiz/4234",
+        "https://t.me/privat_alfaiz/4239",
+        "https://t.me/privat_alfaiz/4241",
+        "https://t.me/privat_alfaiz/4246",
+        "https://t.me/privat_alfaiz/4248",
+        "https://t.me/privat_alfaiz/4181",
+        "https://t.me/privat_alfaiz/4183",
+        "https://t.me/privat_alfaiz/4188",
+        "https://t.me/privat_alfaiz/4190",
+        "https://t.me/privat_alfaiz/4194",
+        "https://t.me/privat_alfaiz/4196"
+      ],
+      "local_path": "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/kumpulan-soal.pdf",
+      "local_paths": [
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/kumpulan-soal.pdf",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/kumpulan-soal.html",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/sumber.json",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4280.jpg",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4280.post.html",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4286.jpg",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4286.post.html",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4288.jpg",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4288.post.html",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4292.jpg",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4292.post.html",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4294.jpg",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4294.post.html",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4232.jpg",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4232.post.html",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4234.jpg",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4234.post.html",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4239.jpg",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4239.post.html",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4241.jpg",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4241.post.html",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4246.jpg",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4246.post.html",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4248.jpg",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4248.post.html",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4181.jpg",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4181.post.html",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4183.jpg",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4183.post.html",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4188.jpg",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4188.post.html",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4190.jpg",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4190.post.html",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4194.jpg",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4194.post.html",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4196.jpg",
+        "soal/sumber-eksternal/alfaiz/soal-gambar-telegram/privat_alfaiz-4196.post.html"
+      ],
+      "question_count": 17,
+      "pages": 18,
+      "sha256": "5fa5f245fdc135f260e6804803a2fe1cd13efceb0bcb7f7d6a88e27fe5083f50",
+      "notes": [
+        "Setiap gambar diperiksa berisi satu soal; gambar asli dipertahankan.",
+        "Tidak ada kunci jawaban yang disimpulkan dari hasil polling. Tahun postingan dan label tahun materi bisa berbeda."
+      ]
+    },
+    {
+      "provider": "viracun",
+      "kind": "downloaded_public_question_images",
+      "status": "downloaded_and_visually_checked",
+      "checked_on": "2026-12-16",
+      "title": "Viracun: 13 soal bergambar dari kanal publik",
+      "source_urls": [
+        "https://t.me/viracunid/20",
+        "https://t.me/viracunid/21",
+        "https://t.me/viracunid/23",
+        "https://t.me/viracunid/24",
+        "https://t.me/viracunid/25",
+        "https://t.me/viracunid/27",
+        "https://t.me/viracunid/28",
+        "https://t.me/viracunid/32",
+        "https://t.me/viracunid/33",
+        "https://t.me/viracunid/34",
+        "https://t.me/viracunid/35",
+        "https://t.me/viracunid/36",
+        "https://t.me/viracunid/37"
+      ],
+      "local_path": "soal/sumber-eksternal/viracun/soal-gambar-telegram/kumpulan-soal.pdf",
+      "local_paths": [
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/kumpulan-soal.pdf",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/kumpulan-soal.html",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/sumber.json",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-20.jpg",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-20.post.html",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-21.jpg",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-21.post.html",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-23.jpg",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-23.post.html",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-24.jpg",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-24.post.html",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-25.jpg",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-25.post.html",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-27.jpg",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-27.post.html",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-28.jpg",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-28.post.html",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-32.jpg",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-32.post.html",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-33.jpg",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-33.post.html",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-34.jpg",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-34.post.html",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-35.jpg",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-35.post.html",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-36.jpg",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-36.post.html",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-37.jpg",
+        "soal/sumber-eksternal/viracun/soal-gambar-telegram/viracunid-37.post.html"
+      ],
+      "question_count": 13,
+      "pages": 14,
+      "sha256": "34a8dec03148723e2becca66b2f3ba49c8dadc9696ee413c75bbe6d94a1d1fc5",
+      "notes": [
+        "Setiap gambar diperiksa berisi satu soal; gambar asli dipertahankan.",
+        "Tidak ada kunci jawaban yang disimpulkan dari hasil polling. Tahun postingan dan label tahun materi bisa berbeda."
+      ]
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_article",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/kisi-kisi-cpns/",
+      "title": "Kisi-Kisi SKD CPNS 2026",
+      "checked_on": "2026-12-16",
+      "local_path": "soal/sumber-eksternal/jadiasn/materi/kisi-kisi-cpns.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/materi/kisi-kisi-cpns.sumber.html",
+        "soal/sumber-eksternal/jadiasn/materi/kisi-kisi-cpns.html",
+        "soal/sumber-eksternal/jadiasn/materi/kisi-kisi-cpns.md",
+        "soal/sumber-eksternal/jadiasn/materi/kisi-kisi-cpns.pdf"
+      ],
+      "question_count": null,
+      "assets": [
+        "soal/sumber-eksternal/jadiasn/materi/aset/676a65ca5008c5341d.webp",
+        "soal/sumber-eksternal/jadiasn/materi/aset/de5ddc2de7990fb08e.webp"
+      ],
+      "sha256": "e2224125bd73708b4d6b4a9063ace09b69c1397006a403e54b258bb7ee54277c",
+      "notes": [
+        "Salinan redaksi dan pembahasan penyedia tanpa koreksi AI.",
+        "HTML menyimpan diagram SVG; Markdown hanya versi teks."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/materi/kisi-kisi-cpns.pdf": "73c7fa7b0f8f4729546a505858a13329a1c7ae78a3f420e76aba37377969362e"
+      }
     }
   ]
 }
