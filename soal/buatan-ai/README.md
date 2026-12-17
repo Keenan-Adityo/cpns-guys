@@ -6,6 +6,7 @@ Semua materi di folder ini disusun oleh AI (asisten). Asal dan jenis materi dica
 
 - [Soal PDF](latihan-dasar/latihan-dasar-30-soal.pdf) atau [Markdown](latihan-dasar/latihan-dasar-30-soal.md).
 - [Kunci dan pembahasan PDF](latihan-dasar/kunci-dan-pembahasan.pdf) atau [Markdown](latihan-dasar/kunci-dan-pembahasan.md).
+- [Kuis interaktif](latihan-dasar/kuis.html): soal dan kunci yang sama dalam bentuk kuis; dibuat oleh `scripts/buat-kuis.py` dari kedua berkas Markdown di atas.
 
 Komposisi: 10 TWK, 10 TIU, dan 10 TKP. Soal, kunci, dan penilaian TKP merupakan rancangan latihan AI, bukan hasil scraping atau bank soal penyedia.
 

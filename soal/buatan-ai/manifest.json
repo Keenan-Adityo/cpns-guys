@@ -8,7 +8,11 @@
       "status": "created_locally",
       "created_on": "2026-12-16",
       "question_count": 30,
-      "composition": {"TWK": 10, "TIU": 10, "TKP": 10},
+      "composition": {
+        "TWK": 10,
+        "TIU": 10,
+        "TKP": 10
+      },
       "local_paths": [
         "soal/buatan-ai/latihan-dasar/latihan-dasar-30-soal.md",
         "soal/buatan-ai/latihan-dasar/latihan-dasar-30-soal.pdf"
@@ -29,7 +33,9 @@
         "soal/buatan-ai/latihan-dasar/kunci-dan-pembahasan.md",
         "soal/buatan-ai/latihan-dasar/kunci-dan-pembahasan.pdf"
       ],
-      "notes": ["Kunci, pembahasan, dan bobot TKP disusun AI untuk latihan, bukan penilaian resmi."]
+      "notes": [
+        "Kunci, pembahasan, dan bobot TKP disusun AI untuk latihan, bukan penilaian resmi."
+      ]
     },
     {
       "creator": "AI (asisten)",
@@ -47,6 +53,28 @@
       "notes": [
         "Soal berasal dari Alfaiz, sedangkan pembahasan disusun AI; bukan kunci resmi penyedia.",
         "Pembahasan ini tidak menambah jumlah soal orisinal AI."
+      ]
+    },
+    {
+      "creator": "AI (asisten)",
+      "kind": "assistant_authored_interactive_quiz",
+      "status": "created_locally",
+      "created_on": "2026-12-17",
+      "question_count": 30,
+      "composition": {
+        "TWK": 10,
+        "TIU": 10,
+        "TKP": 10
+      },
+      "question_source": "soal/buatan-ai/latihan-dasar/latihan-dasar-30-soal.md",
+      "answer_source": "soal/buatan-ai/latihan-dasar/kunci-dan-pembahasan.md",
+      "generator": "scripts/buat-kuis.py",
+      "local_paths": [
+        "soal/buatan-ai/latihan-dasar/kuis.html"
+      ],
+      "notes": [
+        "Tampilan kuis untuk 30 soal buatan AI yang sudah ada; tidak menambah soal baru.",
+        "Kuis soal penyedia dibuat terpisah di soal/sumber-eksternal/kuis.html."
       ]
     }
   ]

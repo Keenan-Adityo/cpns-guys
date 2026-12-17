@@ -81,11 +81,23 @@ Rekomendasi praktis: gunakan satu platform utama, lalu satu sumber tambahan untu
 
 Memenuhi ambang batas belum otomatis menjamin lanjut ke tahap berikutnya. Perhatikan pemeringkatan, kuota, dan ketentuan resmi periode seleksi. Skor dan peringkat tryout antarplatform juga tidak selalu sebanding karena tingkat kesulitan dan kelompok pesertanya berbeda.
 
+## 8. Belajar lewat halaman HTML dan kuis interaktif
+
+Buka [belajar.html](belajar.html) di browser (klik dua kali di Finder atau `open belajar.html`). Halaman ini menautkan semua materi per topik dan memisahkan sumber eksternal dari materi buatan AI.
+
+- **Kerjakan**: membuka paket sebagai kuis. Pembahasan muncul setelah kamu memilih jawaban.
+- **Simulasi berwaktu**: 1 menit per soal, nilai dan pembahasan muncul di akhir.
+- **Ulangi soal yang pernah salah**: daftar soal salah tersimpan di browser dan berkurang setelah dijawab tepat.
+- Nilai kuis hanya untuk latihan (benar TWK/TIU = 5, TKP = bobot 1–5 dari sumber soal), bukan perkiraan nilai SKD resmi.
+- Pilih `*.html` atau `*.pdf`. Berkas `*.sumber.html`, `*.json`, dan `*.post.html` adalah arsip mentah, tidak perlu dibuka.
+
+Setelah menambah atau memperbarui soal, buat ulang halaman ini dengan `python3 scripts/buat-kuis.py`.
+
 ## Langkah pertama yang bisa dilakukan sekarang
 
 - [ ] Tentukan jam belajar tetap.
 - [ ] Baca daftar sumber dan pilih satu sumber utama.
-- [ ] Kerjakan latihan dasar 30 soal tanpa melihat kunci.
+- [ ] Kerjakan latihan dasar 30 soal tanpa melihat kunci (bisa lewat [kuis interaktif](soal/buatan-ai/latihan-dasar/kuis.html)).
 - [ ] Catat tiga topik terlemah.
 - [ ] Kerjakan 11 soal perbandingan Alfaiz, lalu baca pembahasan pendamping.
 - [ ] Coba simulasi CAT resmi dan jadwalkan tryout penuh.
