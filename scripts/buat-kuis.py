@@ -3,11 +3,13 @@
 
 Keluaran (relatif terhadap --keluaran, bawaan: akar workspace):
   belajar.html                              indeks semua materi, dipisah per asal
-  soal/sumber-eksternal/kuis.html           kuis soal penyedia (JadiASN, AYOCPNS)
+  soal/sumber-eksternal/kuis.html           kuis soal penyedia (JadiASN, AYOCPNS, Detik, Eksam.id)
   soal/buatan-ai/latihan-dasar/kuis.html    kuis 30 soal buatan AI
 
 Soal eksternal dibaca dari soal/sumber-eksternal/<penyedia>/latihan/*.json dan
-ditampilkan tanpa perubahan isi (hanya tampilannya yang berbeda). Soal buatan AI
+soal/sumber-eksternal/<penyedia>/2025/*.json (satu artikel = satu sumber). Soal 2025
+yang kuncinya bermasalah menurut soal/buatan-ai/pemeriksaan-2025/catatan-kunci.json
+tidak dimasukkan ke kuis, tetapi tetap ada di arsip. Soal eksternal ditampilkan tanpa perubahan isi (hanya tampilannya yang berbeda). Soal buatan AI
 dibaca dari berkas Markdown di soal/buatan-ai/latihan-dasar/. Kedua jenis soal
 tidak pernah digabung dalam satu berkas.
 
@@ -29,7 +31,8 @@ NAMA_KATEGORI = {
     "TIU": "Tes Intelegensia Umum",
     "TKP": "Tes Karakteristik Pribadi",
 }
-PENYEDIA = {"jadiasn": "JadiASN", "ayocpns": "AYOCPNS", "alfaiz": "Alfaiz", "viracun": "Viracun"}
+PENYEDIA = {"jadiasn": "JadiASN", "ayocpns": "AYOCPNS", "alfaiz": "Alfaiz", "viracun": "Viracun",
+            "detik": "Detik", "eksam": "Eksam.id"}
 HURUF = "ABCDE"
 
 POLA_OPSI_JADIASN = re.compile(
@@ -84,8 +87,40 @@ def baca_paket_eksternal(sumber: Path):
                 "qs": soal,
             }
         )
+    paket += baca_paket_2025(sumber)
     urutan = list(KATEGORI.values())
-    return sorted(paket, key=lambda p: (urutan.index(p["kat"]), p["penyedia"] != "JadiASN", p["judul"]))
+    return sorted(paket, key=lambda p: (urutan.index(p["kat"]), "tahun" in p, p["penyedia"] != "JadiASN", p["judul"]))
+
+
+def baca_paket_2025(sumber: Path):
+    """Satu artikel bisa memuat TWK, TIU, dan TKP; pecah per kategori, tetap satu sumber per paket."""
+    catatan = json.loads((sumber / "soal/buatan-ai/pemeriksaan-2025/catatan-kunci.json").read_text(encoding="utf-8"))
+    lewati = {(c["berkas"], c["nomor"]) for c in catatan["catatan"] if c["keluarkan_dari_kuis"]}
+    paket = []
+    for berkas in sorted(sumber.glob("soal/sumber-eksternal/*/2025/*.json")):
+        data = json.loads(berkas.read_text(encoding="utf-8"))
+        rel = str(berkas.relative_to(sumber))
+        dasar = rel[: -len(".json")]
+        folder = str(Path(rel).parent.relative_to("soal/sumber-eksternal"))
+        for kat in KATEGORI.values():
+            soal = []
+            for q in data["questions"]:
+                if q["category"] != kat or (rel, q["number"]) in lewati:
+                    continue
+                gambar = lambda h: bersihkan(h).replace('src="aset/', f'src="{folder}/aset/')
+                skor = q["scores_from_source"]
+                soal.append({
+                    "n": q["number"], "q": gambar(q["question_html"]),
+                    "o": [gambar(re.search(r"<span>(.*)</span>", o, re.S).group(1)) for o in q["options_html"]],
+                    # TKP tanpa bobot lengkap dari penyedia dinilai dari kunci terbaiknya saja.
+                    "t": "s" if skor else "b", "k": int(q["answer_index_from_source"]), "s": skor,
+                    "p": gambar(q["answer_html"]), "u": q["source_url"]})
+            if soal:
+                paket.append({"id": f"{Path(dasar).parts[2]}/2025/{berkas.stem}/{kat.lower()}",
+                              "penyedia": PENYEDIA[data["provider"]], "kat": kat, "tahun": 2025,
+                              "judul": "[2025] " + data["title"], "url": data["source_url"],
+                              "diperiksa": data["checked_on"], "rel": dasar, "qs": soal})
+    return paket
 
 
 def ubah_soal_eksternal(penyedia, kat, q, berkas):
@@ -620,11 +655,14 @@ background:var(--aksen);color:#fff;text-align:center;font-weight:700;font-size:.
 <div class="kartu"><b>Cara belajar harian</b>
 <ol class="langkah">
 <li>Ikuti urutan topik di <a href="panduan-belajar.md">panduan belajar</a> (jadwal 8 minggu).</li>
-<li>Baca <b>materi</b> topiknya dulu, lalu klik <b>Kerjakan</b> pada latihan dengan topik yang sama.</li>
+<li>Baca <b>materi</b> topiknya dulu di <a href="materi.html">halaman belajar materi</a>, lalu klik <b>Kerjakan</b> pada latihan dengan topik yang sama.</li>
 <li>Pakai mode <b>Latihan</b> saat belajar konsep, mode <b>Simulasi berwaktu</b> untuk melatih kecepatan (±1 menit/soal).</li>
 <li>Soal yang salah tersimpan otomatis di browser. Tekan <b>Ulangi soal yang pernah salah</b> di halaman kuis sampai habis.</li>
 <li>Tulis pola kesalahanmu di <a href="catatan-belajar.md">catatan belajar</a>, ulangi setiap akhir minggu.</li>
 </ol></div>
+
+<div class="kartu"><b>Belajar materi</b><br><span class="redup">165 subab TWK, TIU, dan TKP, jadwal 42 hari, penanda paham/perlu diulang, dan catatan. Daftar materi dari ImajinasiFAS Learning; penjelasan yang tersedia buatan AI dan diberi label.</span>
+<p><a class="tombol utama" href="materi.html">Buka materi</a> <a class="tombol" href="materi.html#jadwal">Jadwal 42 hari</a></p></div>
 
 <div class="dua">
 <div class="kartu"><b>Kuis soal sumber eksternal</b><br><span class="redup">{total_eks} soal: {rincian_eks}. Isi dari penyedia, tanpa perubahan.</span>
@@ -638,7 +676,8 @@ background:var(--aksen);color:#fff;text-align:center;font-weight:700;font-size:.
 <ul>{"".join(resmi) or "<li class='redup'>Belum ada berkas resmi di folder ini.</li>"}</ul>
 
 <h2>Soal dari sumber eksternal</h2>
-<div class="asal">Soal, kunci, dan pembahasan berasal dari penyedia (JadiASN, AYOCPNS, Alfaiz, Viracun) — bukan soal resmi BKN.
+<div class="asal">Soal, kunci, dan pembahasan berasal dari penyedia (JadiASN, AYOCPNS, Detik, Eksam.id, Alfaiz, Viracun) — bukan soal resmi BKN.
+Paket berlabel <b>[2025]</b> berasal dari artikel terbitan 2025; satu paket hanya memuat satu sumber.
 Tombol <b>Kerjakan</b> membuka soal yang sama dalam mode kuis; tautan <b>Baca</b> membuka halaman arsip dengan pembahasan terlipat.</div>
 {"".join(blok_latihan)}
 
@@ -676,9 +715,9 @@ def main():
         raise SystemExit(f"Tidak ada soal eksternal di {sumber}/soal/sumber-eksternal/*/latihan/")
     ai = baca_paket_ai(sumber)
 
-    asal_eks = ("<b>Asal soal: sumber eksternal</b> (JadiASN dan AYOCPNS). Soal, pilihan, kunci, bobot TKP, dan pembahasan "
+    asal_eks = ("<b>Asal soal: sumber eksternal</b> (JadiASN, AYOCPNS, Detik, dan Eksam.id; tiap paket satu sumber). Soal, pilihan, kunci, bobot TKP, dan pembahasan "
                 "ditampilkan apa adanya dari arsip penyedia; hanya tampilan kuisnya yang dibuat ulang oleh skrip. "
-                "Bukan soal resmi BKN. Tautan “Lihat di sumber asli” menuju halaman penyedia.")
+                "Bukan soal resmi BKN. Beberapa soal 2025 dengan kunci sumber yang bermasalah tidak dimasukkan ke kuis. Tautan “Lihat di sumber asli” menuju halaman penyedia.")
     asal_ai = ("<b>Buatan AI (asisten).</b> 30 soal latihan dasar beserta kunci, pembahasan, dan bobot TKP disusun AI. "
                "Bukan soal resmi BKN, bukan hasil scraping, dan bukan kunci resmi penyedia mana pun.")
 

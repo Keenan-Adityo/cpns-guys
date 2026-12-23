@@ -93,6 +93,15 @@ Buka [belajar.html](belajar.html) di browser (klik dua kali di Finder atau `open
 
 Setelah menambah atau memperbarui soal, buat ulang halaman ini dengan `python3 scripts/buat-kuis.py`.
 
+### Belajar materi per subab
+
+Buka [materi.html](materi.html). Isinya 165 subab TWK, TIU, dan TKP menurut kisi-kisi ImajinasiFAS Learning.
+
+- **Jadwal**: pilih satu dari empat jadwal 42 hari dan tentukan tanggal mulainya. Jadwal ini alternatif dari rencana 8 minggu di atas; pakai salah satu saja.
+- **Subab**: baca pokok bahasan dan penjelasannya, kerjakan latihan terkait, lalu tandai **Sudah paham** atau **Perlu diulang**.
+- Penjelasan berlabel **buatan AI** baru tersedia untuk 17 subab: TWK Bab 1, TIU Bab 2 subab 1–6, dan TKP Bab 1.
+- Untuk menambah penjelasan, tulis bagian `## Subab N. Judul` di `soal/buatan-ai/materi/<bab>.md`, lalu jalankan `python3 scripts/buat-materi.py`.
+
 ## Langkah pertama yang bisa dilakukan sekarang
 
 - [ ] Tentukan jam belajar tetap.

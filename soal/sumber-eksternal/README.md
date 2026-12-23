@@ -4,12 +4,14 @@ Folder ini khusus materi yang diperoleh dari penyedia melalui unduhan, scraping,
 
 ## Koleksi lengkap
 
-Buka [KATALOG.md](KATALOG.md) untuk semua tautan PDF, HTML offline, dan teks. Arsip berisi **528 butir dari sumber eksternal** (bukan jumlah soal unik antarartikel/paket): JadiASN 400, AYOCPNS 87, Alfaiz 28, Viracun 13. Sebanyak 11 soal Alfaiz sudah ada sebelumnya; tambahan pengumpulan ini 517 butir. Salinan halaman/versi format tidak dihitung dua kali.
+Buka [KATALOG.md](KATALOG.md) untuk semua tautan PDF, HTML offline, dan teks. Arsip berisi **711 butir dari sumber eksternal** (bukan jumlah soal unik antarartikel/paket). Koleksi 16 Desember 2026 berisi 528 butir: JadiASN 400, AYOCPNS 87, Alfaiz 28, Viracun 13; 11 soal Alfaiz di antaranya sudah ada sebelumnya. Koleksi 23 Desember 2026 menambah 183 butir terbitan 2025. Salinan halaman/versi format tidak dihitung dua kali.
 
 - JadiASN: 24 paket per topik (240 soal), tiga PDF asli (110 soal), serta materi induktif (50 soal).
 - AYOCPNS: tiga halaman pembahasan publik (37 soal) serta lima artikel 2023 (50 soal).
 - Alfaiz: 17 gambar soal kanal publik dan 11 soal modul yang sudah ada.
 - Viracun: 13 gambar soal kanal publik. PDF perbandingan di Telegram masih belum terunduh.
+- Terbitan 2025: JadiASN 107 (8 artikel), Detik 46 (2 artikel), dan Eksam.id 30 (1 artikel), masing-masing di `<penyedia>/2025/`. Rincian ada di [daftar paket](../README.md#paket-terbitan-2025).
+- Kisi-kisi dan jadwal: ImajinasiFAS Learning, 3 PDF (165 subab) dan 4 gambar jadwal di `imajinasifas/materi-2026/`; tidak berisi soal. `kisi-kisi.json` dan `jadwal-transkripsi.txt` adalah ekstraksi dari berkas asli.
 - Materi belajar: rangkuman TWK/TIU/TKP, kisi-kisi, penalaran induktif, KepmenPANRB 674/2026, dan materi pokok SKB 2024 dari BKN.
 
 Untuk mulai belajar, gunakan [TWK JadiASN](jadiasn/pdf/latihan-twk.pdf), [TIU JadiASN](jadiasn/pdf/latihan-tiu.pdf), dan [TKP JadiASN](jadiasn/pdf/latihan-tkp.pdf), lalu pilih latihan topik dari katalog.

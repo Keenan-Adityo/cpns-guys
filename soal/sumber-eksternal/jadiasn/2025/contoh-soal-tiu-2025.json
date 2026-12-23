@@ -1,0 +1,129 @@
+{
+  "provider": "jadiasn",
+  "title": "CPNS 2025 Contoh Soal TIU Materi Penting Harus Diketahui",
+  "year": 2025,
+  "published_on": "2025-07-18",
+  "source_url": "https://jadiasn.id/contoh-soal-tiu-2/",
+  "checked_on": "2026-12-23",
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>1. Sinonim</p><p>Soal: Sinonim dari kata “Integritas” adalah…</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Kecerdasan</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Kejujuran</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Keramahan</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Keberanian</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: B</p><p>Pembahasan: Integritas adalah sifat jujur dan konsisten terhadap prinsip.</p></div>",
+      "answer_index_from_source": "1",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-tiu-2/",
+      "options_in_image": false,
+      "fingerprint": "90ed6b47c60c27e7fe508c11c2732fe57fe5415286ca799793f7fbae0ed15d53"
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>2. Antonim</p><p>Soal: Antonim dari kata “Konservatif” adalah…</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Tradisional</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Kolot</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Modern</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Klasik</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C</p><p>Pembahasan: Konservatif berarti mempertahankan tradisi, lawannya adalah modern.</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-tiu-2/",
+      "options_in_image": false,
+      "fingerprint": "7c7e0c2643a040e59430af5a3bccc01c6e56e71aa375589b71a190a1c098b28c"
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>3. Analogi</p><p>Soal: GARAM : ASIN = GULA : …</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Asam</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Manis</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Pedas</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Pahit</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: B</p><p>Pembahasan: Garam rasanya asin, gula rasanya manis.</p></div>",
+      "answer_index_from_source": "1",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-tiu-2/",
+      "options_in_image": false,
+      "fingerprint": "35aaea302b720ca3c4add791f58ae6bb38ff25279aa3a6a4eefdc804b579fa18"
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>4. Deret Angka</p><p>Soal: 2, 6, 18, 54, …</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>108</span></div>",
+        "<div class=\"opt\"><b>B</b><span>162</span></div>",
+        "<div class=\"opt\"><b>C</b><span>180</span></div>",
+        "<div class=\"opt\"><b>D</b><span>196</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: B</p><p>Pembahasan: Pola ×3 → 2×3=6, 6×3=18, 18×3=54, 54×3=162.</p></div>",
+      "answer_index_from_source": "1",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-tiu-2/",
+      "options_in_image": false,
+      "fingerprint": "ea9a6823fa125165a78fba96b474bddbe82fb28de9ad3d4273db8c361f651eb2"
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>5. Aritmatika Cerita</p><p>Soal: Dalam satu kotak ada 56 apel. Jika dibagi rata ke 7 orang, maka masing-masing mendapat…</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>6</span></div>",
+        "<div class=\"opt\"><b>B</b><span>7</span></div>",
+        "<div class=\"opt\"><b>C</b><span>8</span></div>",
+        "<div class=\"opt\"><b>D</b><span>9</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C</p><p>Pembahasan: 56 ÷ 7 = 8.</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-tiu-2/",
+      "options_in_image": false,
+      "fingerprint": "cd1d6d719504944a67dfca3483238b811a09bac65cded51bfb008611fe9370e8"
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>6. Persentase</p><p>Soal: Diskon 25% dari Rp200.000 adalah…</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Rp150.000</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Rp175.000</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Rp100.000</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Rp180.000</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: A</p><p>Pembahasan: 25% dari 200.000 = 0,25×200.000 = 50.000 → 200.000−50.000 = 150.000.</p></div>",
+      "answer_index_from_source": "0",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-tiu-2/",
+      "options_in_image": false,
+      "fingerprint": "aaafd3ac9c9fd6c54da5d48b887cbe8e15b4cc2a0e95f616d32772a0c832ffcb"
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>7. Pola Gambar</p><p>Soal: Jika pola gambar ◯▲◯▲◯… berulang, gambar selanjutnya adalah…</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>▲</span></div>",
+        "<div class=\"opt\"><b>B</b><span>◯</span></div>",
+        "<div class=\"opt\"><b>C</b><span>◯◯</span></div>",
+        "<div class=\"opt\"><b>D</b><span>◯▲</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: A</p><p>Pembahasan: Pola dua gambar berulang, urutan setelah ◯ adalah ▲.</p></div>",
+      "answer_index_from_source": "0",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-tiu-2/",
+      "options_in_image": false,
+      "fingerprint": "b7837f80debeba1b98d346e523588c99b86e691e351d18fe05999f3db27b84bc"
+    }
+  ]
+}

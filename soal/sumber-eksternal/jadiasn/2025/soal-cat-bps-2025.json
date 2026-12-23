@@ -1,0 +1,265 @@
+{
+  "provider": "jadiasn",
+  "title": "Contoh Soal CAT CPNS BPS  Lengkap : TWK, TIU, dan TKP yang Sering Muncul!",
+  "year": 2025,
+  "published_on": "2025-07-16",
+  "source_url": "https://jadiasn.id/contoh-soal-cat-cpns-bps/",
+  "checked_on": "2026-12-23",
+  "questions": [
+    {
+      "number": 1,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><ul><li>Lembaga yang memiliki kewenangan membentuk undang-undang adalah:</li></ul></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Presiden</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Mahkamah Agung</span></div>",
+        "<div class=\"opt\"><b>C</b><span>DPR</span></div>",
+        "<div class=\"opt\"><b>D</b><span>KPU</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C. DPR</p><p>Pembahasan:</p><p>DPR bersama Presiden memiliki kewenangan membentuk UU sesuai Pasal 20 UUD 1945. Presiden hanya mengajukan rancangan, sementara DPR yang membahas dan menyetujui.</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-cat-cpns-bps/",
+      "options_in_image": false,
+      "fingerprint": "ee5c6dc3b709306f63034f993f957f173eaf4ae7e7212afd8fb04d28e3231e4d"
+    },
+    {
+      "number": 2,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><ul><li>Sila pertama Pancasila adalah:</li></ul></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Kemanusiaan yang Adil dan Beradab</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Ketuhanan yang Maha Esa</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Persatuan Indonesia</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Kerakyatan yang Dipimpin oleh Hikmat</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: B. Ketuhanan yang Maha Esa</p><p>Pembahasan:</p><p>Sila pertama mencerminkan dasar spiritual bangsa Indonesia, menjadi fondasi moral dalam bernegara.</p></div>",
+      "answer_index_from_source": "1",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-cat-cpns-bps/",
+      "options_in_image": false,
+      "fingerprint": "6f4676d8fef2f013f22e57f6753a4d58c222b06b219fdae394f5e5532927ab78"
+    },
+    {
+      "number": 3,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><ul><li>Pancasila sebagai dasar negara pertama kali disahkan secara sah pada:</li></ul></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>17 Agustus 1945</span></div>",
+        "<div class=\"opt\"><b>B</b><span>18 Agustus 1945</span></div>",
+        "<div class=\"opt\"><b>C</b><span>1 Juni 1945</span></div>",
+        "<div class=\"opt\"><b>D</b><span>20 Oktober 1945</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: B. 18 Agustus 1945</p><p>Pembahasan:</p><p>Pancasila secara resmi disahkan oleh PPKI pada 18 Agustus 1945 sebagai dasar negara dalam Pembukaan UUD 1945.</p></div>",
+      "answer_index_from_source": "1",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-cat-cpns-bps/",
+      "options_in_image": false,
+      "fingerprint": "a99f52a5762355766fa3f95ba83906b31b3ab86c74d9ce234be0984515ff3c61"
+    },
+    {
+      "number": 4,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><ul><li>Makna “Bhineka Tunggal Ika” adalah:</li></ul></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Bersatu dalam budaya</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Berbeda-beda tetapi tetap satu</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Semua daerah sama</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Keragaman dilarang</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: B. Berbeda-beda tetapi tetap satu</p><p>Pembahasan:</p><p>Semboyan ini menggambarkan keberagaman suku, agama, dan budaya di Indonesia yang tetap bersatu sebagai bangsa.</p></div>",
+      "answer_index_from_source": "1",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-cat-cpns-bps/",
+      "options_in_image": false,
+      "fingerprint": "b5fe741721cb8552f7ef7b7d335ba0ba5e5767b2e0549d18a1b105b42256ed69"
+    },
+    {
+      "number": 5,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><ul><li>Lembaga yang mengawasi pelaksanaan undang-undang dan kebijakan publik adalah:</li></ul></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>KPU</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Mahkamah Konstitusi</span></div>",
+        "<div class=\"opt\"><b>C</b><span>DPR</span></div>",
+        "<div class=\"opt\"><b>D</b><span>DPD</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C. DPR</p><p>Pembahasan:</p><p>DPR tidak hanya membuat UU, tetapi juga melakukan fungsi pengawasan terhadap pemerintah dan pelaksanaan undang-undang.</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-cat-cpns-bps/",
+      "options_in_image": false,
+      "fingerprint": "abbed8ac8f0311a45dcd1a035a1c62b2574d713139184c1dd394d7db460cc039"
+    },
+    {
+      "number": 6,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><ul><li>Presiden Indonesia dipilih melalui:</li></ul></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>DPR</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Pemilu langsung oleh rakyat</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Majelis Permusyawaratan Rakyat</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Komite Pemilih Nasional</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: B. Pemilu langsung oleh rakyat</p><p>Pembahasan:</p><p>Sejak amandemen UUD 1945, presiden dan wakil presiden dipilih langsung oleh rakyat setiap lima tahun sekali.</p></div>",
+      "answer_index_from_source": "1",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-cat-cpns-bps/",
+      "options_in_image": false,
+      "fingerprint": "96b7b789d59af64438541233b793ad33f1125e8b4ac41e27454162ce428bf561"
+    },
+    {
+      "number": 7,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><ul><li>Lembaga yang menyelenggarakan pemilu di Indonesia adalah:</li></ul></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>DPR</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Bawaslu</span></div>",
+        "<div class=\"opt\"><b>C</b><span>KPU</span></div>",
+        "<div class=\"opt\"><b>D</b><span>MK</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C. KPU</p><p>Pembahasan:</p><p>KPU adalah lembaga independen yang bertugas menyelenggarakan pemilu mulai dari perencanaan hingga pengumuman hasil.</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-cat-cpns-bps/",
+      "options_in_image": false,
+      "fingerprint": "df6bc1db340770a72589d99cc63d4648eb3d37ca945be24e39967c95c424aed8"
+    },
+    {
+      "number": 8,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><ul><li>Negara Indonesia berbentuk:</li></ul></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Kerajaan</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Negara bagian</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Negara kesatuan</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Negara federal</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C. Negara kesatuan</p><p>Pembahasan:</p><p>Indonesia adalah negara kesatuan berbentuk republik, sesuai Pasal 1 ayat (1) UUD 1945.</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-cat-cpns-bps/",
+      "options_in_image": false,
+      "fingerprint": "751a80a244c5351aa9119a10b8791157c8f45999f89b4364f91be9721d24aeff"
+    },
+    {
+      "number": 9,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><ul><li>Tanggal bersejarah proklamasi kemerdekaan Indonesia adalah:</li></ul></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>1 Juni 1945</span></div>",
+        "<div class=\"opt\"><b>B</b><span>17 Agustus 1945</span></div>",
+        "<div class=\"opt\"><b>C</b><span>18 Agustus 1945</span></div>",
+        "<div class=\"opt\"><b>D</b><span>5 Juli 1959</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: B. 17 Agustus 1945</p><p>Pembahasan:</p><p>Pada tanggal inilah Ir. Soekarno dan Drs. Moh. Hatta memproklamasikan kemerdekaan Republik Indonesia di Jakarta.</p></div>",
+      "answer_index_from_source": "1",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-cat-cpns-bps/",
+      "options_in_image": false,
+      "fingerprint": "4347ff907135f59f3999a7ec20ae8a24bf569ac31a0a3d5a207a9268d3579406"
+    },
+    {
+      "number": 10,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><ul><li>UUD 1945 telah diamandemen sebanyak:</li></ul></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>2 kali</span></div>",
+        "<div class=\"opt\"><b>B</b><span>3 kali</span></div>",
+        "<div class=\"opt\"><b>C</b><span>4 kali</span></div>",
+        "<div class=\"opt\"><b>D</b><span>5 kali</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C. 4 kali</p><p>Pembahasan:</p><p>Amandemen dilakukan pada tahun 1999, 2000, 2001, dan 2002 untuk menyempurnakan sistem ketatanegaraan Indonesia.</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-cat-cpns-bps/",
+      "options_in_image": false,
+      "fingerprint": "18e7391860ba6a3a00539576f9570c5aa4b200119757a0164fe26e97bb90021f"
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>Harga sebuah barang adalah Rp640.000 setelah mendapat diskon 20%. Berapa harga sebelum diskon?</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Rp700.000</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Rp750.000</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Rp800.000</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Rp820.000</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C. Rp800.000</p><p>Pembahasan:</p><p>Rp640.000 = 80% dari harga awal → 640.000 ÷ 0,8 = Rp800.000</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-cat-cpns-bps/",
+      "options_in_image": false,
+      "fingerprint": "ae6385e890a10f677be04bf3a23104beffc0a575612dc8595493e13d350ca820"
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>Jika hari ini hari Selasa, maka 16 hari lagi adalah hari…</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Jumat</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Rabu</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Kamis</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Senin</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C. Kamis</p><p>Pembahasan:</p><p>16 ÷ 7 = 2 sisa 2 → Selasa + 2 hari = Kamis</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-cat-cpns-bps/",
+      "options_in_image": false,
+      "fingerprint": "0d65fdb40e19fad21a5537c35e78d732afb5a7f1c8f775fda8ae3a9eb932c862"
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>Sinonim dari kata ambisius adalah…</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Sombong</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Rakus</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Bersemangat tinggi</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Pemalas</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C. Bersemangat tinggi</p><p>Pembahasan:</p><p>Ambisius berarti penuh motivasi dan semangat untuk mencapai tujuan.</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-cat-cpns-bps/",
+      "options_in_image": false,
+      "fingerprint": "5ea10575dea202729481c8b01be80ca0f5a3e3e1cdac09b4607920e58603ba27"
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>Lengkapi pola berikut: 2, 4, 8, 16, …</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>20</span></div>",
+        "<div class=\"opt\"><b>B</b><span>30</span></div>",
+        "<div class=\"opt\"><b>C</b><span>32</span></div>",
+        "<div class=\"opt\"><b>D</b><span>36</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C. 32</p><p>Pembahasan:</p><p>Pola: ×2 → 2, 4, 8, 16, 32.</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-cat-cpns-bps/",
+      "options_in_image": false,
+      "fingerprint": "b239761251bdd5cf781e392b205edb6ff64e22504c45356470a0701cbc67c773"
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>Semua ASN wajib netral. Roni adalah ASN. Maka…</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Roni boleh berpihak</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Roni wajib netral</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Roni bukan ASN</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Roni tidak netral</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: B. Roni wajib netral</p><p>Pembahasan:</p><p>Semua A adalah B, Roni adalah A → Roni adalah B.</p></div>",
+      "answer_index_from_source": "1",
+      "scores_from_source": null,
+      "source_url": "https://jadiasn.id/contoh-soal-cat-cpns-bps/",
+      "options_in_image": false,
+      "fingerprint": "6ee4fafcac4cd81ede13b06efcf4c8d9d1b14b3a9c79eb693e2baf1985758b04"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "asal": "buatan AI (asisten)",
+  "dibuat": "2026-12-23",
+  "keterangan": "Catatan pemeriksaan AI atas kunci sumber soal 2025. Bukan koreksi resmi penyedia; berkas sumber tidak diubah.",
+  "catatan": [
+    {
+      "berkas": "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detikedu.json",
+      "nomor": 5,
+      "keluarkan_dari_kuis": true,
+      "alasan": "Kunci E (hak legislatif), tetapi \"hak mosi tidak percaya\" (D) juga tidak termasuk hak DPR dalam Pasal 20A UUD 1945. Ada dua jawaban yang mungkin."
+    },
+    {
+      "berkas": "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detikedu.json",
+      "nomor": 8,
+      "keluarkan_dari_kuis": false,
+      "alasan": "Kunci C benar (5/13 × 3/10 = 3/26), tetapi pembahasan sumber salah tulis \"5/3 × 3/10\"."
+    },
+    {
+      "berkas": "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detiksumut.json",
+      "nomor": 21,
+      "keluarkan_dari_kuis": true,
+      "alasan": "128 dan 130 sama-sama tidak habis dibagi 3, jadi ada dua jawaban benar. Sumber hanya mengunci B."
+    },
+    {
+      "berkas": "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detiksumut.json",
+      "nomor": 28,
+      "keluarkan_dari_kuis": true,
+      "alasan": "Bobot tertinggi sumber diberikan pada opsi yang menyatakan emoji hanya melanggar bila disertai komentar tertulis. Bobot ini meragukan; opsi C (skor 4) lebih masuk akal."
+    },
+    {
+      "berkas": "soal/sumber-eksternal/eksam/2025/simulasi-skd-sekdin-2025.json",
+      "nomor": 2,
+      "keluarkan_dari_kuis": false,
+      "alasan": "Opsi B dan C pada sumber sama-sama tertulis \"II\"; kunci E tidak terpengaruh."
+    },
+    {
+      "berkas": "soal/sumber-eksternal/eksam/2025/simulasi-skd-sekdin-2025.json",
+      "nomor": 4,
+      "keluarkan_dari_kuis": true,
+      "alasan": "Kunci A (\"tanpa konsensus\") bertentangan dengan pembahasan sumber yang menyebut tetap perlu kesepakatan nasional."
+    },
+    {
+      "berkas": "soal/sumber-eksternal/eksam/2025/simulasi-skd-sekdin-2025.json",
+      "nomor": 16,
+      "keluarkan_dari_kuis": true,
+      "alasan": "Hitungan sumber menghasilkan 85 (opsi A), tetapi kunci tertulis C (80)."
+    },
+    {
+      "berkas": "soal/sumber-eksternal/jadiasn/2025/contoh-soal-tiu-2025.json",
+      "nomor": 6,
+      "keluarkan_dari_kuis": true,
+      "alasan": "Yang ditanya besar diskon (Rp50.000), sedangkan kunci Rp150.000 adalah harga setelah diskon."
+    },
+    {
+      "berkas": "soal/sumber-eksternal/jadiasn/2025/tiu-cpns-2025-apa-saja.json",
+      "nomor": 5,
+      "keluarkan_dari_kuis": false,
+      "alasan": "Kunci C benar, tetapi alur pembahasan sumber keliru. Susunan yang memenuhi syarat: Kangguru, Gajah, Singa, Harimau, Kuda Nil."
+    },
+    {
+      "berkas": "soal/sumber-eksternal/jadiasn/2025/tiu-cpns-2025-apa-saja.json",
+      "nomor": 7,
+      "keluarkan_dari_kuis": true,
+      "alasan": "Pembahasan sumber hanya memperkirakan pola; kunci tidak dapat diverifikasi."
+    },
+    {
+      "berkas": "soal/sumber-eksternal/jadiasn/2025/tiu-sering-keluar-2025.json",
+      "nomor": 2,
+      "keluarkan_dari_kuis": true,
+      "alasan": "Opsi A, B, D, dan E semuanya dapat disimpulkan dari premis. Kunci B hanya salah satunya."
+    },
+    {
+      "berkas": "soal/sumber-eksternal/jadiasn/2025/tiu-sering-keluar-2025.json",
+      "nomor": 7,
+      "keluarkan_dari_kuis": true,
+      "alasan": "Hasil yang benar 4/5 karena a/b × b/a = 1. Kunci B (8/25) salah dan 4/5 tidak ada di opsi."
+    },
+    {
+      "berkas": "soal/sumber-eksternal/jadiasn/2025/prediksi-soal-cpns-2025.json",
+      "nomor": 2,
+      "keluarkan_dari_kuis": true,
+      "alasan": "Soekarno dan Mohammad Hatta sama-sama Proklamator, jadi ada dua jawaban benar."
+    },
+    {
+      "berkas": "soal/sumber-eksternal/jadiasn/2025/prediksi-soal-cpns-2025.json",
+      "nomor": 11,
+      "keluarkan_dari_kuis": true,
+      "alasan": "Pernyataan soal tidak konsisten secara matematis (12 = 2 × 2), sehingga kunci tidak bermakna."
+    },
+    {
+      "berkas": "soal/sumber-eksternal/jadiasn/2025/prediksi-soal-cpns-2025.json",
+      "nomor": 15,
+      "keluarkan_dari_kuis": true,
+      "alasan": "Kunci a = 4, b = 2 menghasilkan 3a + 2b = 16, bukan 10. Tidak ada opsi yang benar."
+    },
+    {
+      "berkas": "soal/sumber-eksternal/jadiasn/2025/prediksi-soal-cpns-2025.json",
+      "nomor": 16,
+      "keluarkan_dari_kuis": false,
+      "alasan": "Opsi A (1:3) dan C (5:15) senilai. Kunci A adalah bentuk paling sederhana."
+    },
+    {
+      "berkas": "soal/sumber-eksternal/jadiasn/2025/prediksi-soal-cpns-2025.json",
+      "nomor": 20,
+      "keluarkan_dari_kuis": true,
+      "alasan": "Deret bertambah 3 sehingga jawabannya 15 (opsi A), bukan 18 (kunci B)."
+    },
+    {
+      "berkas": "soal/sumber-eksternal/jadiasn/2025/twk-sejarah-2025.json",
+      "nomor": 2,
+      "keluarkan_dari_kuis": false,
+      "alasan": "Kunci B benar; pengetikan naskah berlangsung dini hari 17 Agustus 1945, bukan 16 Agustus seperti di pembahasan sumber."
+    }
+  ]
+}

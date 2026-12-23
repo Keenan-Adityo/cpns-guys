@@ -76,6 +76,50 @@
         "Tampilan kuis untuk 30 soal buatan AI yang sudah ada; tidak menambah soal baru.",
         "Kuis soal penyedia dibuat terpisah di soal/sumber-eksternal/kuis.html."
       ]
+    },
+    {
+      "creator": "AI (asisten)",
+      "kind": "assistant_authored_answer_key_review",
+      "status": "created_locally",
+      "created_on": "2026-12-23",
+      "noted_question_count": 18,
+      "excluded_from_quiz_count": 13,
+      "question_sources": [
+        "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detikedu.json",
+        "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detiksumut.json",
+        "soal/sumber-eksternal/eksam/2025/simulasi-skd-sekdin-2025.json",
+        "soal/sumber-eksternal/jadiasn/2025/contoh-soal-tiu-2025.json",
+        "soal/sumber-eksternal/jadiasn/2025/prediksi-soal-cpns-2025.json",
+        "soal/sumber-eksternal/jadiasn/2025/tiu-cpns-2025-apa-saja.json",
+        "soal/sumber-eksternal/jadiasn/2025/tiu-sering-keluar-2025.json",
+        "soal/sumber-eksternal/jadiasn/2025/twk-sejarah-2025.json"
+      ],
+      "local_paths": [
+        "soal/buatan-ai/pemeriksaan-2025/catatan-kunci.md",
+        "soal/buatan-ai/pemeriksaan-2025/catatan-kunci.json"
+      ],
+      "notes": [
+        "Catatan AI atas kunci sumber; bukan kunci resmi penyedia dan tidak menambah jumlah soal AI.",
+        "Dibaca oleh scripts/buat-kuis.py."
+      ]
+    },
+    {
+      "creator": "AI (asisten)",
+      "kind": "assistant_authored_study_notes",
+      "status": "created_locally",
+      "created_on": "2026-12-23",
+      "subtopic_count": 17,
+      "outline_source": "soal/sumber-eksternal/imajinasifas/materi-2026/kisi-kisi.json",
+      "local_paths": [
+        "soal/buatan-ai/materi/twk-1.md",
+        "soal/buatan-ai/materi/tiu-2.md",
+        "soal/buatan-ai/materi/tkp-1.md"
+      ],
+      "notes": [
+        "Penjelasan mengikuti daftar pokok bahasan ImajinasiFAS Learning; bukan tulisan penyedia dan bukan materi resmi BKN.",
+        "Contoh di dalamnya adalah ilustrasi dan tidak dihitung sebagai soal buatan AI.",
+        "Dibaca oleh scripts/buat-materi.py."
+      ]
     }
   ]
 }

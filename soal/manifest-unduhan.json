@@ -1550,6 +1550,571 @@
       "pdf_sha256": {
         "soal/sumber-eksternal/jadiasn/materi/kisi-kisi-cpns.pdf": "73c7fa7b0f8f4729546a505858a13329a1c7ae78a3f420e76aba37377969362e"
       }
+    },
+    {
+      "provider": "detik",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://www.detik.com/edu/detikpedia/d-8047800/15-contoh-soal-skd-sekolah-kedinasan-2025-twk-tiu-dan-tkp-lengkap-dengan-jawaban",
+      "title": "15 Contoh Soal SKD Sekolah Kedinasan 2025 TWK, TIU, dan TKP Lengkap dengan Jawaban",
+      "year": 2025,
+      "published_on": "2025-08-07",
+      "checked_on": "2026-12-23",
+      "local_path": "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detikedu.html",
+      "local_paths": [
+        "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detikedu.sumber.html",
+        "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detikedu.html",
+        "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detikedu.md",
+        "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detikedu.json",
+        "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detikedu.pdf"
+      ],
+      "question_count": 15,
+      "question_count_by_category": {
+        "TWK": 5,
+        "TIU": 5,
+        "TKP": 5
+      },
+      "assets": [],
+      "sha256": "53691f1e4c874e5687ba8fafe4ec28d7655798f83d99ede5e789c8ae8831ae15",
+      "source_snapshot_sha256": "c17fc57a7b4f2a9003b60d11d19bdd01ec8dbfab81b59fe138f1964dce70760a",
+      "notes": [
+        "Redaksi soal, kunci, dan pembahasan dari penyedia tanpa koreksi AI; iklan dan tautan promosi tidak disertakan.",
+        "Tahun 2025 berdasarkan tanggal terbit pada halaman penyedia.",
+        "Menurut artikel, soal dikutip dari buku Tim Garuda Eduka (2024), Taufik Hidayat (2020), dan modul Garda Cendekia."
+      ],
+      "pdf_pages": 19,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detikedu.pdf": "b4ef51686794265c3790453d1a7614399dccad77629a1b79635a4a1485b26194"
+      }
+    },
+    {
+      "provider": "detik",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://www.detik.com/sumut/berita/d-8015520/30-contoh-soal-skd-kedinasan-2025-lengkap-dengan-kunci-jawaban",
+      "title": "30+ Contoh Soal SKD Kedinasan 2025, Lengkap dengan Kunci Jawaban",
+      "year": 2025,
+      "published_on": "2025-07-17",
+      "checked_on": "2026-12-23",
+      "local_path": "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detiksumut.html",
+      "local_paths": [
+        "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detiksumut.sumber.html",
+        "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detiksumut.html",
+        "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detiksumut.md",
+        "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detiksumut.json",
+        "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detiksumut.pdf"
+      ],
+      "question_count": 31,
+      "question_count_by_category": {
+        "TWK": 10,
+        "TIU": 11,
+        "TKP": 10
+      },
+      "assets": [],
+      "sha256": "f2255e069ba4fc70fda2c7eca13a40cab1e83bd2f1796c47a1c8223234660a27",
+      "source_snapshot_sha256": "549377470adfe32a3fc5fffab16776ecf08b1eccb367683489cb245668f8fc4a",
+      "notes": [
+        "Redaksi soal, kunci, dan pembahasan dari penyedia tanpa koreksi AI; iklan dan tautan promosi tidak disertakan.",
+        "Tahun 2025 berdasarkan tanggal terbit pada halaman penyedia."
+      ],
+      "pdf_pages": 35,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/detik/2025/skd-sekdin-2025-detiksumut.pdf": "1f263eb6cb33c2bb3022f8bf249132e160a8bc6e1b552bc0b725efeab34690d2"
+      }
+    },
+    {
+      "provider": "eksam",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "title": "Simulasi SKD Sekdin 2025: Lengkap dengan Pembahasan",
+      "year": 2025,
+      "published_on": "2025-08-04",
+      "checked_on": "2026-12-23",
+      "local_path": "soal/sumber-eksternal/eksam/2025/simulasi-skd-sekdin-2025.html",
+      "local_paths": [
+        "soal/sumber-eksternal/eksam/2025/simulasi-skd-sekdin-2025.sumber.html",
+        "soal/sumber-eksternal/eksam/2025/simulasi-skd-sekdin-2025.html",
+        "soal/sumber-eksternal/eksam/2025/simulasi-skd-sekdin-2025.md",
+        "soal/sumber-eksternal/eksam/2025/simulasi-skd-sekdin-2025.json",
+        "soal/sumber-eksternal/eksam/2025/simulasi-skd-sekdin-2025.pdf"
+      ],
+      "question_count": 30,
+      "question_count_by_category": {
+        "TWK": 10,
+        "TIU": 10,
+        "TKP": 10
+      },
+      "assets": [],
+      "sha256": "75676eb89c858676cf88f73ef95b6d199da0eb90612000028ba702bba47e16ab",
+      "source_snapshot_sha256": "2e532a3dff1d4a6ff0902f004c5cb1e50e272504538ae48aaf42168f05475565",
+      "notes": [
+        "Redaksi soal, kunci, dan pembahasan dari penyedia tanpa koreksi AI; iklan dan tautan promosi tidak disertakan.",
+        "Tahun 2025 berdasarkan tanggal terbit pada halaman penyedia."
+      ],
+      "pdf_pages": 35,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/eksam/2025/simulasi-skd-sekdin-2025.pdf": "7b479bd008b2f885dbfc5d8fc52601d7fcff7422425b3fcdc1ac39f31dc27a01"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/tiu-cpns-2025-apa-saja/",
+      "title": "TIU CPNS 2025 Apa Saja? Lengkap dengan Contoh Soal!",
+      "year": 2025,
+      "published_on": "2025-06-12",
+      "checked_on": "2026-12-23",
+      "local_path": "soal/sumber-eksternal/jadiasn/2025/tiu-cpns-2025-apa-saja.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/2025/tiu-cpns-2025-apa-saja.sumber.html",
+        "soal/sumber-eksternal/jadiasn/2025/tiu-cpns-2025-apa-saja.html",
+        "soal/sumber-eksternal/jadiasn/2025/tiu-cpns-2025-apa-saja.md",
+        "soal/sumber-eksternal/jadiasn/2025/tiu-cpns-2025-apa-saja.json",
+        "soal/sumber-eksternal/jadiasn/2025/tiu-cpns-2025-apa-saja.pdf"
+      ],
+      "question_count": 15,
+      "question_count_by_category": {
+        "TWK": 0,
+        "TIU": 15,
+        "TKP": 0
+      },
+      "assets": [
+        "soal/sumber-eksternal/jadiasn/2025/aset/291dd6c64d217c0705.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/43a0a19e3a5d4c142b.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/484a2f53666da41439.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/62c329ced3684546f8.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/6e201973af292ace01.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/88bea29e84925bd3bc.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/8d608cb606dabca845.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/986630790aa0a014a6.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/a4d77e377557133394.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/b06436c4738cdb6b53.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/bfe85038e722366fbd.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/c38080a5b84e3a4add.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/efec149ceadb5bfb49.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/f9505fe5b9d06fa838.webp"
+      ],
+      "sha256": "1163831ab4588e70ed767adbfeab0734c2902bfd1908d4afd2de106d36bb3dda",
+      "source_snapshot_sha256": "6317224993103cd6d609d5a6ea828f0887757a4d6cb97c7dd40c0042acc19999",
+      "notes": [
+        "Redaksi soal, kunci, dan pembahasan dari penyedia tanpa koreksi AI; iklan dan tautan promosi tidak disertakan.",
+        "Tahun 2025 berdasarkan tanggal terbit pada halaman penyedia."
+      ],
+      "pdf_pages": 24,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/2025/tiu-cpns-2025-apa-saja.pdf": "40ba795fb44c3a344971288b5297370ec01c1605ac8b6873ac3e5e1a00b1ac66"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/contoh-soal-tiu-2/",
+      "title": "CPNS 2025 Contoh Soal TIU Materi Penting Harus Diketahui",
+      "year": 2025,
+      "published_on": "2025-07-18",
+      "checked_on": "2026-12-23",
+      "local_path": "soal/sumber-eksternal/jadiasn/2025/contoh-soal-tiu-2025.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/2025/contoh-soal-tiu-2025.sumber.html",
+        "soal/sumber-eksternal/jadiasn/2025/contoh-soal-tiu-2025.html",
+        "soal/sumber-eksternal/jadiasn/2025/contoh-soal-tiu-2025.md",
+        "soal/sumber-eksternal/jadiasn/2025/contoh-soal-tiu-2025.json",
+        "soal/sumber-eksternal/jadiasn/2025/contoh-soal-tiu-2025.pdf"
+      ],
+      "question_count": 7,
+      "question_count_by_category": {
+        "TWK": 0,
+        "TIU": 7,
+        "TKP": 0
+      },
+      "assets": [],
+      "sha256": "5144c76efb42a1e04aaa6e9f0b8194c250ada4d951e7e7b096bf4114c28f24c2",
+      "source_snapshot_sha256": "a52557e5e8573ee494185d1dc6e4de22dd30fd8b68f2a912deeb44122e7963d9",
+      "notes": [
+        "Redaksi soal, kunci, dan pembahasan dari penyedia tanpa koreksi AI; iklan dan tautan promosi tidak disertakan.",
+        "Tahun 2025 berdasarkan tanggal terbit pada halaman penyedia."
+      ],
+      "pdf_pages": 9,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/2025/contoh-soal-tiu-2025.pdf": "08f4cd9e2e054ecf394f0872b8848ab1a9e5ed8ddc36fa82bdd1e2579f3a52b2"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/soal-cpns-tiu-yang-sering-keluar-2/",
+      "title": "Cek Soal CPNS TIU yang Sering Keluar dan Pembahasannya!",
+      "year": 2025,
+      "published_on": "2025-06-12",
+      "checked_on": "2026-12-23",
+      "local_path": "soal/sumber-eksternal/jadiasn/2025/tiu-sering-keluar-2025.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/2025/tiu-sering-keluar-2025.sumber.html",
+        "soal/sumber-eksternal/jadiasn/2025/tiu-sering-keluar-2025.html",
+        "soal/sumber-eksternal/jadiasn/2025/tiu-sering-keluar-2025.md",
+        "soal/sumber-eksternal/jadiasn/2025/tiu-sering-keluar-2025.json",
+        "soal/sumber-eksternal/jadiasn/2025/tiu-sering-keluar-2025.pdf"
+      ],
+      "question_count": 10,
+      "question_count_by_category": {
+        "TWK": 0,
+        "TIU": 10,
+        "TKP": 0
+      },
+      "assets": [
+        "soal/sumber-eksternal/jadiasn/2025/aset/01908ee26a0673d4a3.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/293932ef4f185a401f.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/2990edf48370537bda.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/2c5b4df7dacb64982c.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/5e2ffd798fdd583965.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/7263801ea5f62d8543.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/7c03f19a27b2db4a64.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/97757bf519e306d8bd.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/ad065b04989a47fdcc.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/bd081304db8272a57e.webp",
+        "soal/sumber-eksternal/jadiasn/2025/aset/ed3060fc54d533e11c.webp"
+      ],
+      "sha256": "1e7759fce593ff6e236ac30924991818b83878d5e903ed85d6610db29fe43cb4",
+      "source_snapshot_sha256": "21ffdf0ccf7549ae29d9adaaed2a8b5bbc900cc12d853af965700e525b748d5c",
+      "notes": [
+        "Redaksi soal, kunci, dan pembahasan dari penyedia tanpa koreksi AI; iklan dan tautan promosi tidak disertakan.",
+        "Tahun 2025 berdasarkan tanggal terbit pada halaman penyedia."
+      ],
+      "pdf_pages": 15,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/2025/tiu-sering-keluar-2025.pdf": "ff98c02c28b5972e59205ac6293ab064fff89dff33d64237b7e9b4026b58d84e"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/soal-cpns-2025/",
+      "title": "Prediksi contoh Soal CPNS 2025 : Apa yang Akan Muncul di Tes Tahun Ini?",
+      "year": 2025,
+      "published_on": "2025-07-24",
+      "checked_on": "2026-12-23",
+      "local_path": "soal/sumber-eksternal/jadiasn/2025/prediksi-soal-cpns-2025.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/2025/prediksi-soal-cpns-2025.sumber.html",
+        "soal/sumber-eksternal/jadiasn/2025/prediksi-soal-cpns-2025.html",
+        "soal/sumber-eksternal/jadiasn/2025/prediksi-soal-cpns-2025.md",
+        "soal/sumber-eksternal/jadiasn/2025/prediksi-soal-cpns-2025.json",
+        "soal/sumber-eksternal/jadiasn/2025/prediksi-soal-cpns-2025.pdf"
+      ],
+      "question_count": 30,
+      "question_count_by_category": {
+        "TWK": 10,
+        "TIU": 10,
+        "TKP": 10
+      },
+      "assets": [
+        "soal/sumber-eksternal/jadiasn/2025/aset/70c5f4346c2e658a40.webp"
+      ],
+      "sha256": "024ec4640beabccc0fc87087703bf0801581c6d39f94fa855cadb140ead924c4",
+      "source_snapshot_sha256": "9afadea57116d068d18ff0d5229950a117f6c1e5cad9464cee5216fbeec9d482",
+      "notes": [
+        "Redaksi soal, kunci, dan pembahasan dari penyedia tanpa koreksi AI; iklan dan tautan promosi tidak disertakan.",
+        "Tahun 2025 berdasarkan tanggal terbit pada halaman penyedia."
+      ],
+      "pdf_pages": 36,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/2025/prediksi-soal-cpns-2025.pdf": "12fc68b2474d8eb571d891e778873dc634ae5abef68872927f859e4a18f0aa3a"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/soal-tkp-cpns-3/",
+      "title": "10 Soal TKP CPNS yang Sering Keluar, Coba Sekarang!",
+      "year": 2025,
+      "published_on": "2025-08-04",
+      "checked_on": "2026-12-23",
+      "local_path": "soal/sumber-eksternal/jadiasn/2025/soal-tkp-sering-keluar-2025.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/2025/soal-tkp-sering-keluar-2025.sumber.html",
+        "soal/sumber-eksternal/jadiasn/2025/soal-tkp-sering-keluar-2025.html",
+        "soal/sumber-eksternal/jadiasn/2025/soal-tkp-sering-keluar-2025.md",
+        "soal/sumber-eksternal/jadiasn/2025/soal-tkp-sering-keluar-2025.json",
+        "soal/sumber-eksternal/jadiasn/2025/soal-tkp-sering-keluar-2025.pdf"
+      ],
+      "question_count": 10,
+      "question_count_by_category": {
+        "TWK": 0,
+        "TIU": 0,
+        "TKP": 10
+      },
+      "assets": [],
+      "sha256": "194e4fc45974803f604e1338421598640a2fb4fe536a195020ae451d03108c6a",
+      "source_snapshot_sha256": "f0b1e1e73f306db5b67a1efab2f9873da23c81f780037b350117e2b3c5c1be9a",
+      "notes": [
+        "Redaksi soal, kunci, dan pembahasan dari penyedia tanpa koreksi AI; iklan dan tautan promosi tidak disertakan.",
+        "Tahun 2025 berdasarkan tanggal terbit pada halaman penyedia."
+      ],
+      "pdf_pages": 12,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/2025/soal-tkp-sering-keluar-2025.pdf": "1588ef7c46a1a9e2de6fe0a0d7215564d37033d58cc6b9cfcdcf02e69b326712"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/kumpulan-soal-tkp-cpns-terbaru-2025/",
+      "title": "Kumpulan Soal TKP CPNS Terbaru 2025 : Strategi Jitu Raih Skor Maksimal",
+      "year": 2025,
+      "published_on": "2025-07-16",
+      "checked_on": "2026-12-23",
+      "local_path": "soal/sumber-eksternal/jadiasn/2025/kumpulan-soal-tkp-2025.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/2025/kumpulan-soal-tkp-2025.sumber.html",
+        "soal/sumber-eksternal/jadiasn/2025/kumpulan-soal-tkp-2025.html",
+        "soal/sumber-eksternal/jadiasn/2025/kumpulan-soal-tkp-2025.md",
+        "soal/sumber-eksternal/jadiasn/2025/kumpulan-soal-tkp-2025.json",
+        "soal/sumber-eksternal/jadiasn/2025/kumpulan-soal-tkp-2025.pdf"
+      ],
+      "question_count": 10,
+      "question_count_by_category": {
+        "TWK": 0,
+        "TIU": 0,
+        "TKP": 10
+      },
+      "assets": [],
+      "sha256": "03a4deb0310a8d5bc2523cae02de1d896a27742b9ddcdf2fdb0a52b3bf9c9834",
+      "source_snapshot_sha256": "229c61953edf9c7bdb958497e771ccaf577329f1a3da21bb4c972a79d71ecd88",
+      "notes": [
+        "Redaksi soal, kunci, dan pembahasan dari penyedia tanpa koreksi AI; iklan dan tautan promosi tidak disertakan.",
+        "Tahun 2025 berdasarkan tanggal terbit pada halaman penyedia."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/2025/kumpulan-soal-tkp-2025.pdf": "1fd526f21c09bb80fb2b1e025ec9e97d527ce6f9648b07384e7405c77cbc173b"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/twk-sejarah-cpns-2025/",
+      "title": "TWK Sejarah CPNS 2025 Beserta Contoh Soal dan Pembahasan",
+      "year": 2025,
+      "published_on": "2025-07-16",
+      "checked_on": "2026-12-23",
+      "local_path": "soal/sumber-eksternal/jadiasn/2025/twk-sejarah-2025.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/2025/twk-sejarah-2025.sumber.html",
+        "soal/sumber-eksternal/jadiasn/2025/twk-sejarah-2025.html",
+        "soal/sumber-eksternal/jadiasn/2025/twk-sejarah-2025.md",
+        "soal/sumber-eksternal/jadiasn/2025/twk-sejarah-2025.json",
+        "soal/sumber-eksternal/jadiasn/2025/twk-sejarah-2025.pdf"
+      ],
+      "question_count": 10,
+      "question_count_by_category": {
+        "TWK": 10,
+        "TIU": 0,
+        "TKP": 0
+      },
+      "assets": [],
+      "sha256": "5e047b717724fec332b0b754be936f15a1f9292ef4487f9ccb445e51194027a9",
+      "source_snapshot_sha256": "7e7d3ba182682f745040e64b510c307d3744a67e3a5c69de8b5e029171d56b81",
+      "notes": [
+        "Redaksi soal, kunci, dan pembahasan dari penyedia tanpa koreksi AI; iklan dan tautan promosi tidak disertakan.",
+        "Tahun 2025 berdasarkan tanggal terbit pada halaman penyedia."
+      ],
+      "pdf_pages": 13,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/2025/twk-sejarah-2025.pdf": "82014cd448022e17a6b0fb7968d1fbc6fb7c817bc01fa83da1ff3ed51a3d314e"
+      }
+    },
+    {
+      "provider": "jadiasn",
+      "kind": "scraped_public_questions",
+      "status": "downloaded_and_extracted",
+      "source_url": "https://jadiasn.id/contoh-soal-cat-cpns-bps/",
+      "title": "Contoh Soal CAT CPNS BPS  Lengkap : TWK, TIU, dan TKP yang Sering Muncul!",
+      "year": 2025,
+      "published_on": "2025-07-16",
+      "checked_on": "2026-12-23",
+      "local_path": "soal/sumber-eksternal/jadiasn/2025/soal-cat-bps-2025.html",
+      "local_paths": [
+        "soal/sumber-eksternal/jadiasn/2025/soal-cat-bps-2025.sumber.html",
+        "soal/sumber-eksternal/jadiasn/2025/soal-cat-bps-2025.html",
+        "soal/sumber-eksternal/jadiasn/2025/soal-cat-bps-2025.md",
+        "soal/sumber-eksternal/jadiasn/2025/soal-cat-bps-2025.json",
+        "soal/sumber-eksternal/jadiasn/2025/soal-cat-bps-2025.pdf"
+      ],
+      "question_count": 15,
+      "question_count_by_category": {
+        "TWK": 10,
+        "TIU": 5,
+        "TKP": 0
+      },
+      "assets": [],
+      "sha256": "9be0a5488f6249f85dd0d63fb3ff2eb324cf9ad35fa1054ed9b231c66afeaa15",
+      "source_snapshot_sha256": "2fd329ee093cd0431de1cd6c68842ecea893add19c7a10b26847fad8c37aed64",
+      "notes": [
+        "Redaksi soal, kunci, dan pembahasan dari penyedia tanpa koreksi AI; iklan dan tautan promosi tidak disertakan.",
+        "Tahun 2025 berdasarkan tanggal terbit pada halaman penyedia."
+      ],
+      "pdf_pages": 19,
+      "pdf_sha256": {
+        "soal/sumber-eksternal/jadiasn/2025/soal-cat-bps-2025.pdf": "c7b4eab71be3ec327264c7e8783e19e0be55aa92962744c1c1bc310a5dbf0009"
+      }
+    },
+    {
+      "provider": "imajinasifas",
+      "kind": "study_outline",
+      "status": "downloaded_and_checked",
+      "source_url": "https://drive.google.com/file/d/1IFjhLOtQxjMk1pGqY3x35S0oGEFefLg2/view",
+      "source_folder": "https://drive.google.com/drive/folders/1Fg6srmbqh3ThA_O0T0W3gPP3PRRGPaNB",
+      "title": "Rangkuman Materi CPNS TWK",
+      "material_year": "2026–2027",
+      "checked_on": "2026-12-23",
+      "local_path": "soal/sumber-eksternal/imajinasifas/materi-2026/Rangkuman_Materi_CPNS_TWK.pdf",
+      "local_paths": [
+        "soal/sumber-eksternal/imajinasifas/materi-2026/Rangkuman_Materi_CPNS_TWK.pdf",
+        "soal/sumber-eksternal/imajinasifas/materi-2026/kisi-kisi.json"
+      ],
+      "sha256": "5a2f933b1ad5f58bf84cd6937359f853f289c0693586f8905221b4e1e342ff41",
+      "notes": [
+        "Tautan folder diberikan pengguna, yang menemukannya di Threads; tautan postingan asal tidak dicatat.",
+        "Diperiksa 23 Desember 2026: tidak ditemukan JavaScript, aksi otomatis, lampiran, atau data tambahan setelah akhir berkas. Bukan pemindaian antivirus.",
+        "Materi penyusun, bukan dokumen resmi BKN."
+      ],
+      "pages": 18
+    },
+    {
+      "provider": "imajinasifas",
+      "kind": "study_outline",
+      "status": "downloaded_and_checked",
+      "source_url": "https://drive.google.com/file/d/1H6L6plQWbjBg0eDzgoifGxR_OOnKykbk/view",
+      "source_folder": "https://drive.google.com/drive/folders/1Fg6srmbqh3ThA_O0T0W3gPP3PRRGPaNB",
+      "title": "Rangkuman Materi CPNS TIU",
+      "material_year": "2026–2027",
+      "checked_on": "2026-12-23",
+      "local_path": "soal/sumber-eksternal/imajinasifas/materi-2026/Rangkuman_Materi_CPNS_TIU.pdf",
+      "local_paths": [
+        "soal/sumber-eksternal/imajinasifas/materi-2026/Rangkuman_Materi_CPNS_TIU.pdf",
+        "soal/sumber-eksternal/imajinasifas/materi-2026/kisi-kisi.json"
+      ],
+      "sha256": "efd8b7300b5165c31c2571f7027168d687813b2f4e7116c0c042e941e316f2bd",
+      "notes": [
+        "Tautan folder diberikan pengguna, yang menemukannya di Threads; tautan postingan asal tidak dicatat.",
+        "Diperiksa 23 Desember 2026: tidak ditemukan JavaScript, aksi otomatis, lampiran, atau data tambahan setelah akhir berkas. Bukan pemindaian antivirus.",
+        "Materi penyusun, bukan dokumen resmi BKN."
+      ],
+      "pages": 15
+    },
+    {
+      "provider": "imajinasifas",
+      "kind": "study_outline",
+      "status": "downloaded_and_checked",
+      "source_url": "https://drive.google.com/file/d/1C51iDAUdTJxgcfZun1rcElmDOpEgOp5Y/view",
+      "source_folder": "https://drive.google.com/drive/folders/1Fg6srmbqh3ThA_O0T0W3gPP3PRRGPaNB",
+      "title": "Rangkuman Materi CPNS TKP",
+      "material_year": "2026–2027",
+      "checked_on": "2026-12-23",
+      "local_path": "soal/sumber-eksternal/imajinasifas/materi-2026/Rangkuman_Materi_CPNS_TKP.pdf",
+      "local_paths": [
+        "soal/sumber-eksternal/imajinasifas/materi-2026/Rangkuman_Materi_CPNS_TKP.pdf",
+        "soal/sumber-eksternal/imajinasifas/materi-2026/kisi-kisi.json"
+      ],
+      "sha256": "4e5f3dfc80707156f16b608dd7a07c1fd7b652fa99747b47edc38f9eb3946d63",
+      "notes": [
+        "Tautan folder diberikan pengguna, yang menemukannya di Threads; tautan postingan asal tidak dicatat.",
+        "Diperiksa 23 Desember 2026: tidak ditemukan JavaScript, aksi otomatis, lampiran, atau data tambahan setelah akhir berkas. Bukan pemindaian antivirus.",
+        "Materi penyusun, bukan dokumen resmi BKN."
+      ],
+      "pages": 11
+    },
+    {
+      "provider": "imajinasifas",
+      "kind": "study_schedule_image",
+      "status": "downloaded_and_checked",
+      "source_url": "https://drive.google.com/file/d/1rrq_Uh7t6r_ivDgTcs5685SFAoWBFRNp/view",
+      "source_folder": "https://drive.google.com/drive/folders/1Fg6srmbqh3ThA_O0T0W3gPP3PRRGPaNB",
+      "title": "roadmap tipe 1 kurang motivasi",
+      "material_year": "2026–2027",
+      "checked_on": "2026-12-23",
+      "local_path": "soal/sumber-eksternal/imajinasifas/materi-2026/roadmap-tipe-1-kurang-motivasi.jpg",
+      "local_paths": [
+        "soal/sumber-eksternal/imajinasifas/materi-2026/roadmap-tipe-1-kurang-motivasi.jpg",
+        "soal/sumber-eksternal/imajinasifas/materi-2026/jadwal-transkripsi.txt"
+      ],
+      "sha256": "7cadf406eecb0bd5bee3a5df9c86ce0bf3f6dd7455aab4a2a3b4bbb0b2a129f6",
+      "notes": [
+        "Tautan folder diberikan pengguna, yang menemukannya di Threads; tautan postingan asal tidak dicatat.",
+        "Diperiksa 23 Desember 2026: tidak ditemukan JavaScript, aksi otomatis, lampiran, atau data tambahan setelah akhir berkas. Bukan pemindaian antivirus.",
+        "Materi penyusun, bukan dokumen resmi BKN."
+      ]
+    },
+    {
+      "provider": "imajinasifas",
+      "kind": "study_schedule_image",
+      "status": "downloaded_and_checked",
+      "source_url": "https://drive.google.com/file/d/1kf10YiWGqiW3_R_6WL09L34dQm2xrXv1/view",
+      "source_folder": "https://drive.google.com/drive/folders/1Fg6srmbqh3ThA_O0T0W3gPP3PRRGPaNB",
+      "title": "roadmap tipe 2 bingung",
+      "material_year": "2026–2027",
+      "checked_on": "2026-12-23",
+      "local_path": "soal/sumber-eksternal/imajinasifas/materi-2026/roadmap-tipe-2-bingung.jpg",
+      "local_paths": [
+        "soal/sumber-eksternal/imajinasifas/materi-2026/roadmap-tipe-2-bingung.jpg",
+        "soal/sumber-eksternal/imajinasifas/materi-2026/jadwal-transkripsi.txt"
+      ],
+      "sha256": "bbfa20f8649ca252bed5d984e4d5f8ad8ef4466c7bc01db21f17e49145244715",
+      "notes": [
+        "Tautan folder diberikan pengguna, yang menemukannya di Threads; tautan postingan asal tidak dicatat.",
+        "Diperiksa 23 Desember 2026: tidak ditemukan JavaScript, aksi otomatis, lampiran, atau data tambahan setelah akhir berkas. Bukan pemindaian antivirus.",
+        "Materi penyusun, bukan dokumen resmi BKN."
+      ]
+    },
+    {
+      "provider": "imajinasifas",
+      "kind": "study_schedule_image",
+      "status": "downloaded_and_checked",
+      "source_url": "https://drive.google.com/file/d/1-SPznnaZZ987FcnbMHY-8EgE_VifT5cj/view",
+      "source_folder": "https://drive.google.com/drive/folders/1Fg6srmbqh3ThA_O0T0W3gPP3PRRGPaNB",
+      "title": "roadmap tipe 3 ketinggalan",
+      "material_year": "2026–2027",
+      "checked_on": "2026-12-23",
+      "local_path": "soal/sumber-eksternal/imajinasifas/materi-2026/roadmap-tipe-3-ketinggalan.jpg",
+      "local_paths": [
+        "soal/sumber-eksternal/imajinasifas/materi-2026/roadmap-tipe-3-ketinggalan.jpg",
+        "soal/sumber-eksternal/imajinasifas/materi-2026/jadwal-transkripsi.txt"
+      ],
+      "sha256": "f5f0d6a45ff1936df9b7f194490001d9c2842d65457ddabd82be949fd783ea1b",
+      "notes": [
+        "Tautan folder diberikan pengguna, yang menemukannya di Threads; tautan postingan asal tidak dicatat.",
+        "Diperiksa 23 Desember 2026: tidak ditemukan JavaScript, aksi otomatis, lampiran, atau data tambahan setelah akhir berkas. Bukan pemindaian antivirus.",
+        "Materi penyusun, bukan dokumen resmi BKN."
+      ]
+    },
+    {
+      "provider": "imajinasifas",
+      "kind": "study_schedule_image",
+      "status": "downloaded_and_checked",
+      "source_url": "https://drive.google.com/file/d/1towKHS0zyauAGoq6AWNzJ8RVXS3LB85E/view",
+      "source_folder": "https://drive.google.com/drive/folders/1Fg6srmbqh3ThA_O0T0W3gPP3PRRGPaNB",
+      "title": "roadmap tipe 4 sibuk",
+      "material_year": "2026–2027",
+      "checked_on": "2026-12-23",
+      "local_path": "soal/sumber-eksternal/imajinasifas/materi-2026/roadmap-tipe-4-sibuk.jpg",
+      "local_paths": [
+        "soal/sumber-eksternal/imajinasifas/materi-2026/roadmap-tipe-4-sibuk.jpg",
+        "soal/sumber-eksternal/imajinasifas/materi-2026/jadwal-transkripsi.txt"
+      ],
+      "sha256": "b4b8583a44c81412118d4f5b5536dae6fe1243bd5603870153b88c079413a9c8",
+      "notes": [
+        "Tautan folder diberikan pengguna, yang menemukannya di Threads; tautan postingan asal tidak dicatat.",
+        "Diperiksa 23 Desember 2026: tidak ditemukan JavaScript, aksi otomatis, lampiran, atau data tambahan setelah akhir berkas. Bukan pemindaian antivirus.",
+        "Materi penyusun, bukan dokumen resmi BKN."
+      ]
     }
   ]
 }

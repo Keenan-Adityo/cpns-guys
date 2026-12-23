@@ -1,0 +1,610 @@
+{
+  "provider": "eksam",
+  "title": "Simulasi SKD Sekdin 2025: Lengkap dengan Pembahasan",
+  "year": 2025,
+  "published_on": "2025-08-04",
+  "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+  "checked_on": "2026-12-23",
+  "questions": [
+    {
+      "number": 1,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><p>Sebagai ASN calon Sekdin, menjaga netralitas politik berarti…</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Mendukung partai tertentu</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Profesionalitas ASN</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Suara terbuka di media sosial</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Aktivitas kampanye digital</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Partisipasi penuh politik praktis</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: B</p><p>Pembahasan: Netralitas ASN masuk dalam profesionalitas ASN agar birokrasi tak memihak dalam politik praktis .</p></div>",
+      "answer_index_from_source": "1",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "9758b565c991e4db5151ea69ba4394e7032e5479ec7ee9d61e76e5bb11a4b2f4"
+    },
+    {
+      "number": 2,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><p>Nilai Pancasila mana yang mencerminkan keseimbangan antara hak dan kewajiban?</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>I</span></div>",
+        "<div class=\"opt\"><b>B</b><span>II</span></div>",
+        "<div class=\"opt\"><b>C</b><span>II</span></div>",
+        "<div class=\"opt\"><b>D</b><span>IV</span></div>",
+        "<div class=\"opt\"><b>E</b><span>V</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: E</p><p>Pembahasan: Sila kelima menekankan keadilan sosial dan keseimbangan hak-kewajiban.</p></div>",
+      "answer_index_from_source": "4",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "dcc84be6c961498f1d5d055fc68e4ab2b8895d5afb47cf9596c25786c2fd6e2b"
+    },
+    {
+      "number": 3,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><p>Dalam konteks Wawasan Nusantara, ancaman di perairan Natuna mencerminkan isu bidang…</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Ideologi</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Sosial budaya</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Politik</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Ekonomi</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Pertahanan dan Keamanan</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: E</p><p>Pembahasan: Ancaman wilayah ZEE Natuna adalah masalah pertahanan dan keamanan nasional.</p></div>",
+      "answer_index_from_source": "4",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "31934ae5d24ad4c3df6ab532a0b8108fd3e719defaeebc252834abe890aa9ee4"
+    },
+    {
+      "number": 4,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><p>Pancasila sebagai “ideologi terbuka” berarti…</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Norma baru bisa dibuat tanpa konsensus</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Bebas disesuaikan politikus</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Menolak semua pengaruh luar</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Mengadopsi nilai asing tanpa seleksi</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Hanya berlaku dalam pemerintahan</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: A</p><p>Pembahasan: “Terbuka” tapi tetap memerlukan kesepakatan nasional, bukan perubahan unilateral.</p></div>",
+      "answer_index_from_source": "0",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "4f362a2b1e7e643e5caa46ff5f2876c113a1ade76fc457764495a7f7e5a11fed"
+    },
+    {
+      "number": 5,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><p>Sikap yang paling mencerminkan ‘patriotisme’ adalah…</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Mengikuti arus global</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Bangga terhadap tradisi</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Menolak peluang ke luar negeri untuk membangkitan desa</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Ikut komunitas internasional</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Hanya nasionalisme simbolik</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C</p><p>Pembahasan: Menolak beasiswa demi membangkitkan kampung adalah contoh patriotisme hakiki yang rela berkorban demi bangsa.</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "e61c15911ed36160544a6846440c5633cd7acc83f9b32db3d3a9a35329cac25d"
+    },
+    {
+      "number": 6,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><p>Prinsip toleransi dalam Bhinneka Tunggal Ika paling tepat diwujudkan dengan:</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Gotong royong hanya sesama etnis</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Gotong royong tanpa diskriminasi</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Menghindari kelompok berbeda</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Mengutamakan budaya mayoritas</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Menghilangkan keberagaman</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: B</p><p>Pembahasan: Gotong royong lintas latar memperkuat persatuan dalam keberagaman.</p></div>",
+      "answer_index_from_source": "1",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "eefced9348bb179f41b87f3b0761de44b2ac76c51a1822da52f620f70112ba91"
+    },
+    {
+      "number": 7,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><p>Siapa lembaga yang berwenang menangani pelanggaran HAM berat di Indonesia?</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Mahkamah Konstitusi</span></div>",
+        "<div class=\"opt\"><b>B</b><span>KPK</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Komisi Yudisial</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Komnas HAM</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Mahkamah Agung</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: D</p><p>Pembahasan: Komnas HAM berwenang menyelidiki dan melimpahkan dugaan pelanggaran HAM berat.</p></div>",
+      "answer_index_from_source": "3",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "482828056ceb78249e468703f54939d64f132dd35a9ceaa6fbcec487338d61a3"
+    },
+    {
+      "number": 8,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><p>Makna sila ketiga “Persatuan Indonesia” bukan:</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Toleransi antaragama</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Gotong royong lintas suku</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Menolak keberagaman</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Menolak fanatisme kedaerahan</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Menjaga kebhinekaan</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C</p><p>Pembahasan: Menolak keberagaman justru kontradiktif dengan nilai persatuan dan inklusivitas.</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "75e5ca1f0343c28be3fe040a07120ed802bf9b493e926e2d8fe26a6658438c73"
+    },
+    {
+      "number": 9,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><p>Bentuk pengamalan integritas dalam birokrasi adalah…</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Menyembunyikan kesalahan sistem</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Menyalahkan kolega</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Melaporkan dan memperbaiki kesalahan</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Diam terhadap pelanggaran</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Membiarkan penyimpangan tanpa reaksi</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C</p><p>Pembahasan: Integritas ASN menuntut kejujuran dan tanggung jawab dalam melaporkan kesalahan internal.</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "630fb87397c5531845baf547d3c941e89af42ab3f10377aa705b7dda6e6fcf78"
+    },
+    {
+      "number": 10,
+      "category": "TWK",
+      "question_html": "<div class=\"qs\"><p>Dalam demokrasi Pancasila, musyawarah mufakat mencerminkan nilai…</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Individualisme</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Demokrasi ala liberal</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Asas kekeluargaan</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Sosialisme</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Kapitalisme</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C</p><p>Pembahasan: Demokrasi Pancasila dibangun atas asas kekeluargaan dan musyawarah mufakat, bukan pertentangan elite.</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "3b230d9588aa4202d92a7054565d199f595e10b427a0006ad993b6648735d6fc"
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>1. Sinonim</p><p>KETAKUTAN = …</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Kekhawatiran</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Kegelisahan</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Keberanian</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Ketenteraman</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Keraguan</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: A</p><p>Pembahasan: “Ketakutan” berarti rasa takut berlebihan → sinonimnya “kekhawatiran”.</p></div>",
+      "answer_index_from_source": "0",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "c9f5e183d533b152aa3634a44e5ac21d283b1e307e66eb60e01f0d3ec5db9973"
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>2. Antonim</p><p>ABSURD × …</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Nyata</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Mustahil</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Aneh</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Lucu</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Rasional</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: E</p><p>Pembahasan: “Absurd” berarti tidak masuk akal; lawannya “rasional”.</p></div>",
+      "answer_index_from_source": "4",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "e70ea63a9fe7e3d5eda96ee18e3703d92a16038e9b8f37d4a14303f2149c0a0e"
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>3. Analogi</p><p>PENA : MENULIS = KUAS : …</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Memotong</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Menggambar</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Mewarnai</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Melukis</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Menghapus</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: D</p><p>Pembahasan: Pena digunakan untuk menulis, kuas digunakan untuk melukis.</p></div>",
+      "answer_index_from_source": "3",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "ed376d78c74148a084a39e0d98ca20eec37536cc3f7a169d96a18f089de9c95f"
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>4. Aritmetika</p><p>Harga 5 buku Rp125.000. Jika harga per buku sama, berapa harga 8 buku?</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Rp180.000</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Rp190.000</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Rp200.000</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Rp210.000</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Rp220.000</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C</p><p>Pembahasan: Rp125.000 ÷ 5 = Rp25.000 per buku → 8 × Rp25.000 = Rp200.000.</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "77135db06c41b3fda5a269cec1acd74679e148e7a19f5312e47dbe737257d740"
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>5. Deret Angka</p><p>2, 4, 8, 16, 32, …</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>48</span></div>",
+        "<div class=\"opt\"><b>B</b><span>50</span></div>",
+        "<div class=\"opt\"><b>C</b><span>64</span></div>",
+        "<div class=\"opt\"><b>D</b><span>62</span></div>",
+        "<div class=\"opt\"><b>E</b><span>60</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C</p><p>Pembahasan: Pola deret dikali 2: 2 → 4 → 8 → 16 → 32 → 64.</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "a204b0186daffa7ab599029a4e0790f6df022d989483f345a24b157d410922dc"
+    },
+    {
+      "number": 16,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>6. Logika Matematika</p><p>Rata-rata nilai 4 siswa adalah 75. Jika tiga siswa pertama memiliki nilai 80, 70, 65, berapa nilai siswa keempat?</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>85</span></div>",
+        "<div class=\"opt\"><b>B</b><span>75</span></div>",
+        "<div class=\"opt\"><b>C</b><span>80</span></div>",
+        "<div class=\"opt\"><b>D</b><span>70</span></div>",
+        "<div class=\"opt\"><b>E</b><span>90</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C</p><p>Pembahasan: Total rata-rata 4 siswa = 75 × 4 = 300. Jumlah 3 siswa pertama = 80+70+65 = 215. Maka nilai keempat = 300-215 = 85.</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "5e39c02166718a7cf5f79c50c66237f85f12585084dfbef1c96801cea884290c"
+    },
+    {
+      "number": 17,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>7. Pola Gambar</p><p>Pola:</p><p>◼️ → ◼️◼️ → ◼️◼️◼️ → ?</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>3 kotak</span></div>",
+        "<div class=\"opt\"><b>B</b><span>4 kotak</span></div>",
+        "<div class=\"opt\"><b>C</b><span>5 kotak</span></div>",
+        "<div class=\"opt\"><b>D</b><span>6 kotak</span></div>",
+        "<div class=\"opt\"><b>E</b><span>2 kotak</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: B</p><p>Pembahasan: Pola bertambah 1 kotak tiap tahap: 1 → 2 → 3 → 4.</p></div>",
+      "answer_index_from_source": "1",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "5d1ae1c026159b17c76fd670e0a5dd381a8559d1b37a8f98bb0fa791baa3e665"
+    },
+    {
+      "number": 18,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>8. Analogi Gambar</p><p>Segitiga : 3 sisi = Segi enam : …</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>4 sisi</span></div>",
+        "<div class=\"opt\"><b>B</b><span>5 sisi</span></div>",
+        "<div class=\"opt\"><b>C</b><span>6 sisi</span></div>",
+        "<div class=\"opt\"><b>D</b><span>7 sisi</span></div>",
+        "<div class=\"opt\"><b>E</b><span>8 sisi</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C</p><p>Pembahasan: Segitiga punya 3 sisi, segi enam punya 6 sisi.</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "e6c010b29fdb515aaee429fbd251c7399c05a6f1a40b0e950f4490390909b6e3"
+    },
+    {
+      "number": 19,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>9. Silogisme</p><p>Premis 1: Semua guru adalah pegawai negeri.</p><p>Premis 2: Sebagian pegawai negeri adalah dokter.</p><p>Kesimpulan: …</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Semua dokter adalah guru</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Semua pegawai negeri adalah guru</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Sebagian dokter adalah guru</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Kesimpulan tidak pasti</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Semua guru adalah dokter</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: D</p><p>Pembahasan: Tidak ada hubungan langsung dokter ↔ guru, jadi kesimpulan tidak pasti.</p></div>",
+      "answer_index_from_source": "3",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "1764eb5942114cb3fff7e9adbd7efda73bab53711473d9602031a1fb4bd3ed2c"
+    },
+    {
+      "number": 20,
+      "category": "TIU",
+      "question_html": "<div class=\"qs\"><p>10. Logika Verbal</p><p>Jika hujan maka jalan licin.</p><p>Hari ini tidak hujan.</p><p>Kesimpulan yang benar adalah…</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Jalannya tidak licin</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Pasti kering</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Jalan mungkin licin atau tidak</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Pasti licin</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Jalan becek</span></div>"
+      ],
+      "answer_html": "<div><p>Jawaban: C</p><p>Pembahasan: “Jika hujan maka jalan licin” hanya berarti hujan → licin. Jika tidak hujan, tidak bisa disimpulkan jalan kering; bisa saja licin karena sebab lain.</p></div>",
+      "answer_index_from_source": "2",
+      "scores_from_source": null,
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "97ccaae09ed9f66d8bd5f003f1bbfa8bebbe6bfe021a3c2cadff5b65427b036b"
+    },
+    {
+      "number": 21,
+      "category": "TKP",
+      "question_html": "<div class=\"qs\"><p>1. Pelayanan Publik</p><p>Kamu sedang melayani warga yang marah karena antrean lama. Ia berbicara dengan nada tinggi dan menuntut dilayani lebih dulu. Apa yang kamu lakukan?</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Menjelaskan prosedur dengan tenang dan memintanya mengikuti antrean</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Mengabaikan karena tidak ingin konflik</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Meminta petugas keamanan mengeluarkannya</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Memberi nomor antrean lebih cepat agar masalah selesai</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Menegurnya keras agar tertib</span></div>"
+      ],
+      "answer_html": "<div><p>Skor: A = 5, B = 2, C = 1, D = 3, E = 4</p><p>Pembahasan: Opsi terbaik adalah A karena menempatkan kepentingan publik tanpa melanggar prosedur.</p></div>",
+      "answer_index_from_source": "0",
+      "scores_from_source": [
+        5,
+        2,
+        1,
+        3,
+        4
+      ],
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "c6d0131cc58d2563c970137623ea1eb56481f498649b9dc1d5bdd29bfa351d7a"
+    },
+    {
+      "number": 22,
+      "category": "TKP",
+      "question_html": "<div class=\"qs\"><p>2. Integritas</p><p>Kamu mengetahui rekan kerja memanipulasi data laporan untuk kepentingan pribadinya. Apa yang kamu lakukan?</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Melaporkannya ke atasan disertai bukti</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Membiarkan karena bukan urusanmu</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Menegurnya secara pribadi tanpa melapor</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Ikut-ikutan karena semua melakukannya</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Memberi tahu teman lain agar semua tahu</span></div>"
+      ],
+      "answer_html": "<div><p>Skor: A = 5, B = 1, C = 3, D = 1, E = 2</p><p>Pembahasan: A paling tepat, menunjukkan integritas dan profesionalisme ASN.</p></div>",
+      "answer_index_from_source": "0",
+      "scores_from_source": [
+        5,
+        1,
+        3,
+        1,
+        2
+      ],
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "4d1914768d9f3035afe8a5c486ae3a5c084b84dbed92ab7b61c97868a390aa76"
+    },
+    {
+      "number": 23,
+      "category": "TKP",
+      "question_html": "<div class=\"qs\"><p>3. Kerja Tim</p><p>Dalam rapat, ide kamu ditolak rekan tim tanpa alasan jelas. Bagaimana responsmu?</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Menerima dengan lapang dada dan mendukung ide terbaik</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Memaksa ide tetap dipakai</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Membiarkan tanpa berpendapat lagi</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Mencoba mengajukan alasan logis kenapa idemu baik</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Mengkritik balik rekan yang menolak</span></div>"
+      ],
+      "answer_html": "<div><p>Skor: A = 5, B = 1, C = 2, D = 4, E = 3</p><p>Pembahasan: A menunjukkan kedewasaan, prioritas tim di atas ego pribadi.</p></div>",
+      "answer_index_from_source": "0",
+      "scores_from_source": [
+        5,
+        1,
+        2,
+        4,
+        3
+      ],
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "515446ddf2914d8e80df24e29304963e086bbff5d89364e485b6f66eb5c80746"
+    },
+    {
+      "number": 24,
+      "category": "TKP",
+      "question_html": "<div class=\"qs\"><p>4. Orientasi Pelayanan</p><p>Seorang lansia kesulitan mengisi formulir digital. Tindakanmu?</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Membantu langsung sambil menjelaskan caranya</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Menyerahkan ke petugas lain</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Menyuruhnya belajar sendiri</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Memberikan buku panduan saja</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Mengabaikan karena banyak antrean</span></div>"
+      ],
+      "answer_html": "<div><p>Skor: A = 5, B = 3, C = 1, D = 2, E = 1</p><p>Pembahasan: A terbaik, orientasi pelayanan dan empati.</p></div>",
+      "answer_index_from_source": "0",
+      "scores_from_source": [
+        5,
+        3,
+        1,
+        2,
+        1
+      ],
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "2e8bb0c2c79f0db1327262bb77a4838413c7723d84a09425dc28263c61cc4925"
+    },
+    {
+      "number": 25,
+      "category": "TKP",
+      "question_html": "<div class=\"qs\"><p>5. Manajemen Konflik</p><p>Kamu menemukan dua rekan berdebat keras hingga mengganggu pekerjaan. Kamu…</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Memediasi dan mengarahkan ke solusi bersama</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Membiarkan karena bukan urusanmu</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Ikut berpihak ke salah satu</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Melapor ke atasan tanpa mencoba meredam</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Menegur keduanya dengan keras di depan umum</span></div>"
+      ],
+      "answer_html": "<div><p>Skor: A = 5, B = 1, C = 2, D = 3, E = 4</p><p>Pembahasan: A paling tepat karena mengutamakan penyelesaian damai dan produktif.</p></div>",
+      "answer_index_from_source": "0",
+      "scores_from_source": [
+        5,
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "a2fffe5dbebf350637c9bcc9163b94eb72b8763f009dc02d7d2d8f00ac32443c"
+    },
+    {
+      "number": 26,
+      "category": "TKP",
+      "question_html": "<div class=\"qs\"><p>6. Disiplin</p><p>Kamu datang terlambat karena macet, sementara aturan kantor ketat soal jam masuk. Sikapmu?</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Mengakui kesalahan dan siap menerima sanksi</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Memberi alasan panjang lebar agar dimaklumi</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Mengatakan jamnya salah</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Diam saja berharap tidak ketahuan</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Menyalahkan keadaan dan marah-marah</span></div>"
+      ],
+      "answer_html": "<div><p>Skor: A = 5, B = 3, C = 1, D = 2, E = 1</p><p>Pembahasan: A menunjukkan tanggung jawab pribadi.</p></div>",
+      "answer_index_from_source": "0",
+      "scores_from_source": [
+        5,
+        3,
+        1,
+        2,
+        1
+      ],
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "9f9c8acd4928b76156b1ff36e64122b5104a92762ea61e17e8eb2d506194b969"
+    },
+    {
+      "number": 27,
+      "category": "TKP",
+      "question_html": "<div class=\"qs\"><p>7. Orientasi Hasil</p><p>Kamu diberi tugas mendesak selesai besok, tapi rekan timmu santai dan tidak membantu. Langkahmu?</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Mengerjakan bagianmu sebaik mungkin dan ajak rekan bekerja sama</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Mengeluh terus ke atasan</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Menunda kerja karena semua tidak serius</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Membiarkan mereka tapi tetap menyelesaikan bagianku</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Marah-marah agar mereka ikut kerja</span></div>"
+      ],
+      "answer_html": "<div><p>Skor: A = 5, B = 3, C = 1, D = 4, E = 2</p><p>Pembahasan: A fokus hasil tanpa drama, tetap mengajak kolaborasi.</p></div>",
+      "answer_index_from_source": "0",
+      "scores_from_source": [
+        5,
+        3,
+        1,
+        4,
+        2
+      ],
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "2f9c85fada426943301ed98aaf23c1ab952a207b0db91ea8478b61b83b4afa4f"
+    },
+    {
+      "number": 28,
+      "category": "TKP",
+      "question_html": "<div class=\"qs\"><p>8. Profesionalisme</p><p>Kamu diminta membantu divisi lain di luar tupoksi karena mereka kekurangan orang. Kamu…</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Bersedia membantu selama tidak mengganggu tugas utama</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Menolak karena bukan tugasmu</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Membantu asal ada tambahan insentif</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Membantu tapi sambil mengeluh</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Tidak peduli karena sibuk sendiri</span></div>"
+      ],
+      "answer_html": "<div><p>Skor: A = 5, B = 2, C = 3, D = 2, E = 1</p><p>Pembahasan: A menunjukkan fleksibilitas dan profesionalisme ASN.</p></div>",
+      "answer_index_from_source": "0",
+      "scores_from_source": [
+        5,
+        2,
+        3,
+        2,
+        1
+      ],
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "6e898023fa58d8fce6fb5f336269e3eb6386eb67ca71672845b8aa817a076b88"
+    },
+    {
+      "number": 29,
+      "category": "TKP",
+      "question_html": "<div class=\"qs\"><p>9. Etika Publik</p><p>Seorang warga memberi hadiah sebagai tanda terima kasih setelah kamu membantunya mengurus dokumen. Apa sikapmu?</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Menolak secara sopan dan jelaskan aturan larangan gratifikasi</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Mau menerima karena niatnya baik</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Diterima tapi tidak bilang siapa-siapa</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Menerima untuk dibagi ke tim</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Menolak dengan marah</span></div>"
+      ],
+      "answer_html": "<div><p>Skor: A = 5, B = 2, C = 1, D = 3, E = 4</p><p>Pembahasan: A tepat karena sesuai aturan gratifikasi ASN.</p></div>",
+      "answer_index_from_source": "0",
+      "scores_from_source": [
+        5,
+        2,
+        1,
+        3,
+        4
+      ],
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "0221688e8f37f44ef97fd0a468c2b928b9d1bfed0f5bcb398bbb0e5f7e3d06d7"
+    },
+    {
+      "number": 30,
+      "category": "TKP",
+      "question_html": "<div class=\"qs\"><p>10. Adaptasi</p><p>Kantor kamu mulai menerapkan sistem digital penuh, sementara kamu belum terbiasa. Bagaimana sikapmu?</p></div>",
+      "options_html": [
+        "<div class=\"opt\"><b>A</b><span>Belajar dan beradaptasi secepat mungkin</span></div>",
+        "<div class=\"opt\"><b>B</b><span>Mengeluh karena sulit</span></div>",
+        "<div class=\"opt\"><b>C</b><span>Meminta orang lain mengerjakan</span></div>",
+        "<div class=\"opt\"><b>D</b><span>Menunda belajar hingga terpaksa</span></div>",
+        "<div class=\"opt\"><b>E</b><span>Hanya belajar jika disuruh atasan</span></div>"
+      ],
+      "answer_html": "<div><p>Skor: A = 5, B = 2, C = 1, D = 2, E = 3</p><p>Pembahasan: A terbaik, menunjukkan kesiapan adaptasi perubahan.</p></div>",
+      "answer_index_from_source": "0",
+      "scores_from_source": [
+        5,
+        2,
+        1,
+        2,
+        3
+      ],
+      "source_url": "https://eksam.id/blog/simulasi-skd-sekdin-2025-lengkap-dengan-pembahasan/",
+      "options_in_image": false,
+      "fingerprint": "004394e43d90bd31e2141099f9a71c4fbd0c6fa36b38b1c8b3f40e3f34ed8daa"
+    }
+  ]
+}

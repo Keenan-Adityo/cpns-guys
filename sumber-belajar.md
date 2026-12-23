@@ -4,7 +4,7 @@ Pemeriksaan sumber: 16 Desember 2026. Alfaiz dan Viracun ditambahkan atas saran 
 
 ## Arsip soal dan materi offline
 
-[Katalog lengkap](soal/sumber-eksternal/KATALOG.md) berisi tautan 528 butir soal dalam arsip eksternal: JadiASN 400, AYOCPNS 87, Alfaiz 28, dan Viracun 13. Jumlah tersebut belum menghapus kemiripan antarartikel/paket; versi PDF/HTML/Markdown dari materi yang sama tidak dihitung ulang.
+[Katalog lengkap](soal/sumber-eksternal/KATALOG.md) berisi tautan 711 butir soal dalam arsip eksternal: 528 dari koleksi awal (JadiASN 400, AYOCPNS 87, Alfaiz 28, dan Viracun 13) dan 183 dari artikel terbitan 2025. Jumlah tersebut belum menghapus kemiripan antarartikel/paket; versi PDF/HTML/Markdown dari materi yang sama tidak dihitung ulang.
 
 Tambahan koleksi mencakup 24 paket latihan JadiASN per topik, tiga PDF asli JadiASN, materi induktif, pembahasan publik AYOCPNS, artikel latihan 2023, serta gambar kanal Alfaiz/Viracun. HTML offline mempertahankan diagram; PDF tersedia untuk dibaca/cetak. Status masing-masing sumber tercatat dalam manifest.
 
@@ -100,6 +100,19 @@ Arsip lokal: [PDF asli TWK](soal/sumber-eksternal/jadiasn/pdf/latihan-twk.pdf), 
 - Aplikasi web: https://app.jadiasn.id/
 - Halaman aplikasi yang dapat dibaca menampilkan materi, latihan, drilling soal, tryout, dan live class; beberapa fitur memerlukan login/paket.
 - Cocok untuk dibandingkan bila menginginkan latihan melalui aplikasi dan kelas terjadwal.
+
+## Artikel soal terbitan 2025
+
+Diambil 23 Desember 2026: JadiASN 107 (8 artikel), Detik 46 (2 artikel), dan Eksam.id 30 (1 artikel). Tautan asal, tanggal terbit, dan berkas lokal tiap artikel ada di [daftar paket 2025](soal/README.md#paket-terbitan-2025). Soal detikEdu dikutip dari buku terbitan 2020 dan 2024 menurut artikelnya. Semua ini soal latihan, bukan soal resmi BKN.
+
+## ImajinasiFAS Learning: kisi-kisi dan jadwal
+
+Folder Google Drive "Materi SKD CPNS 2026" yang ditemukan pengguna di Threads: https://drive.google.com/drive/folders/1Fg6srmbqh3ThA_O0T0W3gPP3PRRGPaNB
+
+- Tersimpan 23 Desember 2026: [TWK](soal/sumber-eksternal/imajinasifas/materi-2026/Rangkuman_Materi_CPNS_TWK.pdf) (67 subab), [TIU](soal/sumber-eksternal/imajinasifas/materi-2026/Rangkuman_Materi_CPNS_TIU.pdf) (58), [TKP](soal/sumber-eksternal/imajinasifas/materi-2026/Rangkuman_Materi_CPNS_TKP.pdf) (40), dan empat gambar jadwal 42 hari.
+- Isinya judul, tujuan, dan pokok bahasan; penjelasan lengkapnya tidak ada di PDF.
+- TWK Bab 4 Bagian B berisi 17 subab yang sama dengan Bagian A subab 1–17, jadi topik uniknya 148.
+- Ini susunan pihak ketiga. Kisi-kisi resmi tetap [KepmenPANRB 674/2026](soal/sumber-eksternal/resmi/pdf/kepmenpanrb-674-2026.pdf).
 
 ## Cara memilih
 

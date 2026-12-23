@@ -34,6 +34,7 @@ TITLE = ParagraphStyle("SourceTitle", parent=BODY, fontSize=20, leading=27, spac
 HEADING = ParagraphStyle("SourceHeading", parent=BODY, fontSize=13, leading=18, spaceBefore=12, spaceAfter=9, keepWithNext=True)
 SMALL = ParagraphStyle("SourceSmall", parent=BODY, fontSize=8, leading=11)
 WIDTH = A4[0] - 84
+TANGGAL = "16 Desember 2026"
 
 
 def para(text, style=BODY):
@@ -112,7 +113,7 @@ def footer(canvas, doc):
     canvas.saveState()
     canvas.setFont("ExternalUnicode", 8)
     canvas.setFillColor(colors.HexColor("#506170"))
-    canvas.drawString(42, 24, "ARSIP SUMBER EKSTERNAL | Isi dari penyedia | Diambil 16 Desember 2026")
+    canvas.drawString(42, 24, "ARSIP SUMBER EKSTERNAL | Isi dari penyedia | Diambil " + TANGGAL)
     canvas.drawRightString(A4[0] - 42, 24, str(doc.page))
     canvas.restoreState()
 
@@ -169,7 +170,8 @@ def main():
     manifest_path = ROOT / "soal/manifest-unduhan.json"
     manifest = json.loads(manifest_path.read_text())
     for item in manifest["items"]:
-        if item["kind"] not in {"scraped_public_questions", "scraped_public_article"}:
+        # Arsip 2025 diekspor oleh kumpulkan-soal-2025.py dengan tanggal pengambilannya sendiri.
+        if item["kind"] not in {"scraped_public_questions", "scraped_public_article"} or item.get("year") == 2025:
             continue
         target = export_page(item)
         rel = str(target.relative_to(ROOT))

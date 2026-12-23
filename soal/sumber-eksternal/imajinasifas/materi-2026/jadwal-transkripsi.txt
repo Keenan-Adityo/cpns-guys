@@ -1,0 +1,175 @@
+# Transkripsi empat gambar roadmap ImajinasiFAS Learning (kolom AKTIVITAS dan TARGET).
+# Satu baris = satu hari, mulai H-1 (22 Desember 2026). Kolom batas waktu tidak ditranskripsi; lihat gambar asli.
+# Kode: M=Materi & Latihan Soal, T=Tugas Soal, F=Flashcard & Review / Review Pembahasan, S=Simulasi CAT CASN, P=Penguatan Materi, U=Persiapan Ujian
+@1 Kurang motivasi
+M TKP Bab 1 Pelayanan Publik (Subab 1–4)
+M TKP Bab 2 Jejaring Kerja (Subab 1–4)
+M TIU Bab 3 Figural (Subab 1–4)
+T 10 soal acak: TKP Bab 1–2 & TIU Figural
+M TWK Bab 1 Nasionalisme (Subab 1–4)
+M TWK Bab 1 Nasionalisme (Subab 5–7) & TKP Bab 3 Sosbud (Subab 1–2)
+F Latihan Flashcard 15 soal & review Tugas Minggu 1
+M TKP Bab 3 Sosial Budaya (Subab 3–4) & TKP Bab 4 TIK (Subab 1–2)
+M TKP Bab 4 TIK (Subab 3–4) & TWK Bab 2 Integritas (Subab 1–3)
+M TWK Bab 2 Integritas (Subab 4–7)
+T 15 soal acak: TWK Bab 1–2 & TKP Bab 3–4
+M TIU Bab 1 Verbal (Subab 6–9)
+M TIU Bab 1 Verbal (Subab 10–13)
+F Latihan Flashcard 20 soal & review Tugas Minggu 2
+M TIU Bab 1 Verbal (Subab 14–17)
+M TIU Bab 2 Numerik (Subab 1–4)
+M TIU Bab 2 Numerik (Subab 5–8)
+T 15 soal acak: TIU Verbal & TIU Numerik (Subab 1–8)
+M TWK Bab 3 Bela Negara (Subab 1–4) & TKP Bab 5 Profesionalisme (Subab 1–2)
+M TWK Bab 3 Bela Negara (Subab 5–7) & TKP Bab 5 Profesionalisme (Subab 3–6)
+F Latihan Flashcard 20 soal & review Tugas Minggu 3
+M TWK Bab 4 Empat Konsensus Kebangsaan (Subab 1–5)
+M TIU Bab 2 Numerik (Subab 9–13)
+M TWK Bab 4 Empat Konsensus Kebangsaan (Subab 6–10)
+M TIU Bab 2 Numerik (Subab 14–18)
+M TKP Bab 5 Profesionalisme (Subab 7–12)
+T 25 soal acak: TWK Bab 3–4, TIU Numerik, & TKP Bab 5
+S 1x Simulasi CAT CASN (110 soal, 100 menit)
+M TWK Bab 4 Empat Konsensus (Subab 11–15) & TIU Numerik (Subab 19–22)
+M TWK Bab 4 Empat Konsensus (Subab 16–20) & TIU Numerik (Subab 23–26)
+M TWK Bab 4 Pilar Negara (Subab 1–6) & TIU Numerik (Subab 27–30)
+M TWK Bab 4 Pilar Negara (Subab 7–12) & TIU Numerik (Subab 31–33)
+M TWK Bab 4 Pilar Negara (Subab 13–17) & TIU Figural (Subab 7–11)
+M TWK Bab 5 Bahasa Indonesia (Subab 1–9) & TIU Figural (Subab 12–15)
+M TKP Bab 6 Anti Radikalisme (Subab 1–6)
+M TKP Bab 6 Anti Radikalisme (Subab 7–12)
+T 30 soal acak: TWK Pilar & B. Indonesia, TIU Figural, & TKP Bab 6
+S 1x Simulasi CAT CASN (110 soal, 100 menit)
+P Ulang 3–4 subab nilai terendah di Analisa Kelemahan
+T 25 soal acak: Evaluasi bab prioritas TWK, TIU, & TKP
+S 1x Simulasi CAT CASN gladi bersih
+U Review ringkasan catatan, cek jadwal & kelengkapan berkas, istirahat cukup
+@2 Bingung mulai dari mana
+M TWK Bab 1 Nasionalisme (Subab 1–7)
+M TWK Bab 2 Integritas (Subab 1–7)
+M TWK Bab 3 Bela Negara (Subab 1–7)
+M TWK Bab 4 Empat Konsensus Kebangsaan (Subab 1–7)
+M TWK Bab 4 Empat Konsensus Kebangsaan (Subab 8–14)
+T 25 soal acak: TWK Bab 1–4 (bagian awal)
+F Review pembahasan Tugas Minggu 1 & Flashcard TWK (20 soal)
+M TWK Bab 4 Empat Konsensus Kebangsaan (Subab 15–20)
+M TWK Bab 4 Pilar Negara (Subab 1–6)
+M TWK Bab 4 Pilar Negara (Subab 7–12)
+M TWK Bab 4 Pilar Negara (Subab 13–17)
+M TWK Bab 5 Bahasa Indonesia (Subab 1–9)
+T 30 soal acak: Evaluasi menyeluruh TWK (Bab 1–5)
+F Review pembahasan TWK & ulang latihan subab dengan skor < 80
+M TIU Bab 1 Verbal (Subab 6–11)
+M TIU Bab 1 Verbal (Subab 12–17)
+M TIU Bab 2 Numerik (Subab 1–6)
+M TIU Bab 2 Numerik (Subab 7–12)
+M TIU Bab 2 Numerik (Subab 13–18)
+T 30 soal acak: TIU Verbal & Numerik (Subab 1–18)
+F Review pembahasan TIU & ulang latihan subab dengan skor < 80
+M TIU Bab 2 Numerik (Subab 19–24)
+M TIU Bab 2 Numerik (Subab 25–30)
+M TIU Bab 2 Numerik (Subab 31–33) & TIU Bab 3 Figural (Subab 1–4)
+M TIU Bab 3 Figural (Subab 7–11)
+M TIU Bab 3 Figural (Subab 12–15)
+T 35 soal acak: Evaluasi menyeluruh TIU (Verbal, Numerik, Figural)
+S 1x Simulasi CAT CASN (110 soal, 100 menit)
+M TKP Bab 1 Pelayanan Publik (Subab 1–4) & Bab 2 Jejaring Kerja (Subab 1–4)
+M TKP Bab 3 Sosial Budaya (Subab 1–4) & Bab 4 TIK (Subab 1–4)
+M TKP Bab 5 Profesionalisme (Subab 1–6)
+M TKP Bab 5 Profesionalisme (Subab 7–12)
+M TKP Bab 6 Anti Radikalisme (Subab 1–6)
+M TKP Bab 6 Anti Radikalisme (Subab 7–12)
+T 35 soal acak: Evaluasi menyeluruh TKP (Bab 1–6)
+S 1x Simulasi CAT CASN (110 soal, 100 menit)
+P Ulang 4–5 subab TWK/TIU dengan akurasi terendah di Analisa Kelemahan
+T 40 soal acak campuran TWK, TIU, & TKP
+S 1x Simulasi CAT CASN (110 soal, 100 menit)
+T 30 soal acak: Penguatan bab prioritas dari hasil simulasi
+S 1x Simulasi CAT CASN gladi bersih
+U Review ringkasan catatan, cek jadwal & kelengkapan berkas, istirahat cukup
+@3 Lama tidak belajar / ketinggalan
+M TKP Bab 1 Pelayanan Publik (Subab 1–4)
+M TWK Bab 1 Nasionalisme (Subab 1–4)
+M TIU Bab 2 Numerik (Subab 1–3)
+M TIU Bab 2 Numerik (Subab 4–6)
+M TWK Bab 1 Nasionalisme (Subab 5–7) & TKP Bab 2 Jejaring Kerja (Subab 1–4)
+T 15 soal acak: TWK Bab 1, TKP Bab 1–2, & TIU Numerik (Subab 1–6)
+F Pelajari pembahasan Tugas Minggu 1 & ulang latihan subab dengan skor < 75
+M TIU Bab 2 Numerik (Subab 7–10)
+M TIU Bab 2 Numerik (Subab 11–14)
+M TWK Bab 2 Integritas (Subab 1–7)
+M TIU Bab 1 Verbal (Subab 6–9)
+M TIU Bab 1 Verbal (Subab 10–13)
+T 20 soal acak: TIU Numerik (Subab 7–14) & TIU Verbal (Subab 6–13)
+M TIU Bab 1 Verbal (Subab 14–17) & TKP Bab 3 Sosial Budaya (Subab 1–4)
+M TIU Bab 2 Numerik (Subab 15–18)
+M TIU Bab 2 Numerik (Subab 19–22)
+M TWK Bab 3 Bela Negara (Subab 1–7)
+M TIU Bab 2 Numerik (Subab 23–26)
+M TIU Bab 2 Numerik (Subab 27–30)
+T 25 soal acak: TIU Numerik (Subab 15–30) & TWK Bab 2–3
+M TIU Bab 2 Numerik (Subab 31–33) & TKP Bab 4 TIK (Subab 1–4)
+M TIU Bab 3 Figural (Subab 1–4, 7–8)
+M TIU Bab 3 Figural (Subab 9–15)
+M TWK Bab 4 Empat Konsensus Kebangsaan (Subab 1–7)
+M TWK Bab 4 Empat Konsensus Kebangsaan (Subab 8–14)
+M TWK Bab 4 Empat Konsensus Kebangsaan (Subab 15–20)
+T 30 soal acak: TIU Figural & TWK Empat Konsensus Kebangsaan
+M TWK Bab 4 Pilar Negara (Subab 1–6)
+M TWK Bab 4 Pilar Negara (Subab 7–12)
+M TWK Bab 4 Pilar Negara (Subab 13–17)
+M TWK Bab 5 Bahasa Indonesia (Subab 1–9)
+M TKP Bab 5 Profesionalisme (Subab 1–6)
+M TKP Bab 5 Profesionalisme (Subab 7–12)
+M TKP Bab 6 Anti Radikalisme (Subab 1–12)
+S 1x Simulasi CAT CASN (110 soal, 100 menit)
+P Ulang 4–5 subab TIU Numerik/Verbal dari menu Analisa Kelemahan
+T 30 soal acak: Penguatan bab prioritas TWK & TIU
+S 1x Simulasi CAT CASN (110 soal, 100 menit)
+P Ulang 3–4 subab TKP/TWK dari menu Analisa Kelemahan
+T 30 soal acak campuran TWK, TIU, & TKP
+S 1x Simulasi CAT CASN gladi bersih
+U Review ringkasan rumus dasar, cek kelengkapan berkas, istirahat cukup
+@4 Sibuk
+M TWK Bab 4 Pilar Negara (Subab 1–3)
+M TIU Bab 2 Numerik (Subab 1–3)
+M TKP Bab 5 Profesionalisme (Subab 1–3)
+T 15 soal acak: TWK Pilar Negara, TIU Numerik, & TKP Profesionalisme
+M TWK Bab 4 Pilar Negara (Subab 4–10)
+M TIU Bab 2 Numerik (Subab 4–10) & TKP Bab 5 Profesionalisme (Subab 4–6)
+M TWK Bab 4 Pilar Negara (Subab 11–13)
+M TIU Bab 2 Numerik (Subab 11–13)
+M TKP Bab 5 Profesionalisme (Subab 7–9)
+M TWK Bab 4 Pilar Negara (Subab 14–17)
+M TKP Bab 5 Profesionalisme (Subab 10–12)
+M TWK Bab 5 Bahasa Indonesia (Subab 1–9)
+T 30 soal acak: TWK Pilar & B. Indonesia, TIU Numerik, & TKP Bab 5
+M TKP Bab 6 Anti Radikalisme (Subab 1–3)
+M TIU Bab 2 Numerik (Subab 14–16)
+M TKP Bab 6 Anti Radikalisme (Subab 4–6)
+M TIU Bab 2 Numerik (Subab 17–19)
+M TKP Bab 6 Anti Radikalisme (Subab 7–9)
+M TIU Bab 2 Numerik (Subab 20–26) & TKP Bab 6 Anti Radikalisme (Subab 10–12)
+M TIU Bab 2 Numerik (Subab 27–33) & TIU Bab 3 Figural (Subab 1–4)
+T 15 soal acak: TIU Numerik & TKP Anti Radikalisme
+M TIU Bab 3 Figural (Subab 7–9)
+M TIU Bab 3 Figural (Subab 10–12)
+M TIU Bab 3 Figural (Subab 13–15)
+M TIU Bab 1 Verbal (Subab 6–8)
+M TIU Bab 1 Verbal (Subab 9–17)
+S 1x Simulasi CAT CASN (110 soal, 100 menit)
+M TWK Bab 1 Nasionalisme (Subab 1–3)
+M TWK Bab 1 Nasionalisme (Subab 4–7)
+M TWK Bab 2 Integritas (Subab 1–4)
+M TWK Bab 2 Integritas (Subab 5–7)
+M TWK Bab 3 Bela Negara (Subab 1–3)
+M TWK Bab 3 Bela Negara (Subab 4–7) & Bab 4 Empat Konsensus (Subab 1–8)
+M TWK Bab 4 Empat Konsensus Kebangsaan (Subab 9–20)
+M TKP Bab 1 Pelayanan Publik (Subab 1–4)
+M TKP Bab 2 Jejaring Kerja (Subab 1–4)
+M TKP Bab 3 Sosial Budaya (Subab 1–4)
+M TKP Bab 4 TIK (Subab 1–4)
+T 20 soal acak campuran khusus bab dengan akurasi < 75%
+S 1x Simulasi CAT CASN (110 soal, 100 menit) & review pembahasan
+S 1x Simulasi CAT CASN gladi bersih & penguatan 2–3 subab prioritas
+U Review ringkasan catatan, cek jadwal & kelengkapan berkas, istirahat cukup
